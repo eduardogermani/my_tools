@@ -1,0 +1,75 @@
+
+----------------------------------------------------------------------
+A runtime error was detected at time 1.0674351 at the following block:
+
+ *    1 2$              CREATE,1,NSEXPO(Schedule 1),Entity 1:
+                            NSEXPO(Schedule 1),40000:
+                            NEXT(3$);
+
+Maximum of 150 entities exceeded.
+Possible causes:
+- A logic problem in your model is creating too many entities or not
+  disposing them. The run controller may be helpful in finding the problem.
+- You are in demo mode and have exceeded the entity limit. The commercial
+  version is required to run large models.
+- You have set an entity limit on the DISCRETE element that is too small.
+  Remove the limit or set it to a larger number.
+- You have exceeded the standard array s 
+pace for models. Use the Array Sizes
+  page in the Run/Setup dialog to increase the RSET space allocated and
+  recheck your model.
+----------------------------------------------------------------------
+
+
+SIMAN Run Controller.
+
+1.0674351 Hours>
+                                      ARENA Simulation Results
+                                    Eduardo - License:           
+
+                                  Summary for Replication 1 of 1
+
+Project: Unnamed Project                                             Run execution date : 6/ 2/2011
+Analyst: Eduardo                                                     Model revision date: 6/ 2/2011
+
+Replication ended at time      : 1.0674351 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                             .00000     .00000     .00000     .00000      12960    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      12960    
+Entity 1.WaitTime                           .00237     (Corr)     .00203     .00944      12960    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      12960    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      12960    
+Entity 1.TotalTime                          .00237     (Corr)     .00203     .00944      12960    
+Process 1.Queue.WaitingTime                 3.5922E-04 (Corr)     .00000     .00741      12990    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                29.364     (Insuf)    .00000     147.00     147.00    
+Resource 1.NumberBusy                       24.644     (Insuf)    .00000     30.000     30.000    
+Resource 1.NumberScheduled                  30.000     (Insuf)    30.000     30.000     30.000    
+Resource 1.Utilization                      .82150     (Insuf)    .00000     1.0000     1.0000    
+Process 1.Queue.NumberInQueue               4.7196     (Insuf)    .00000     117.00     117.00    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           13107.    
+Entity 1.NumberOut                          12960.    
+Resource 1.NumberSeized                     12990.    
+Resource 1.ScheduledUtilization             .82150    
+System.NumberOut                            12960.    
+
+
+Simulation run time: 11.88 minutes.
+Simulation run completed with 1 error(s) and 0 warning(s).

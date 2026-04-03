@@ -1,0 +1,70 @@
+import pandas as pd
+import numpy as np
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import r2_score
+import itertools
+
+# Load the CSV file into a Pandas DataFrame
+file_path = 'your_file.csv'  # Replace with the path to your CSV file
+df = pd.read_csv(r"D:\DATA\TTC Engenharia\ET - Equipe - General\GEPR_02_ET_CONCER\TEC\Projecoes\Regional\DadosCONCER_anuais.csv", delimiter=";", parse_dates=['DATE'], dayfirst=True)
+
+# Convert the DATE column to datetime and set it as the index
+#df['DATE'] = pd.to_datetime(df['DATE'])
+df.set_index('DATE', inplace=True)
+
+# Define the explanatory variables (X) and the target variable (Y)
+X_columns = ['PIBBR', 'PIBRJ', 'ABCRBRL', 'ABCRBRP', 'ABCRRJL', 'ABCRRJP']
+Y_column = 'P1A'
+
+# Split the data into training and testing sets
+X = df[X_columns]
+y = df[Y_column]
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+# Initialize variables to store the best model and its performance
+best_r2 = -np.inf
+best_combination = None
+best_model = None
+
+# Generate all possible combinations of explanatory variables
+for r in range(1, len(X_columns) + 1):
+    for combination in itertools.combinations(X_columns, r):
+
+        # Select the current combination of columns
+        X_train_subset = X_train[list(combination)]
+        X_test_subset = X_test[list(combination)]
+
+        # Fit the linear regression model
+        model = LinearRegression()
+        model.fit(X_train_subset, y_train)
+
+        # Predict on the test set
+        y_pred = model.predict(X_test_subset)
+
+        # Calculate the R-squared value
+        r2 = r2_score(y_test, y_pred)
+        #compute adjusted R-squared
+        r2adj = 1 - ( 1-r2 ) * ( len(y) - 1 ) / ( len(y) - X.shape[1] - 1 )
+
+        print("Combination:", combination, "Adjusted R-squared:", r2adj)
+
+        # Update the best model if the current one is better
+        if r2 > best_r2:
+            best_r2 = r2
+            best_combination = combination
+            best_model = model
+
+# Output the best combination and its R-squared value
+print(f"Best combination of variables: {best_combination}")
+print(f"Best R-squared value: {best_r2}")
+
+# Print the coefficients of the best model
+print("Coefficients of the best model:")
+for feature, coef in zip(best_combination, best_model.coef_):
+    print(f"{feature}: {coef}")
+print(f"Intercept: {best_model.intercept_}")
+
+# Optional: Save the best model to a file (e.g., using joblib or pickle)
+# import joblib
+# joblib.dump(best_model, 'best_linear_regression_model.pkl')

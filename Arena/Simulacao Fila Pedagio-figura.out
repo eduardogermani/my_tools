@@ -1,0 +1,109 @@
+
+                            ARENA Simulation Results
+                              TTC-26 - License: 123
+
+                        Summary for Replication 1 of 1
+
+Project:Unnamed Project                          Run execution date :12/ 2/2002
+Analyst:TTC-26                                   Model revision date:12/ 2/2002
+
+Replication ended at time      : 1305.044
+
+                                 TALLY VARIABLES
+
+Identifier              Average   Half Width  Minimum    Maximum   Observations
+_______________________________________________________________________________
+
+Entity 1.VATime         20.809     (Insuf)    .00000     187.93        189    
+Entity 1.NVATime        .00000     (Insuf)    .00000     .00000        189    
+Entity 1.WaitTime       174.55     (Insuf)    .00000     420.78        189    
+Entity 1.TranTime       .00000     (Insuf)    .00000     .00000        189    
+Entity 1.OtherTime      .00000     (Insuf)    .00000     .00000        189    
+Entity 1.TotalTime      195.36     (Insuf)    .00000     425.37        189    
+Cabine.Queue.WaitingTi  129.61     (Insuf)    .00000     233.10        107    
+Atendente 5.Queue.Wait  2.5723     (Insuf)    .00000     142.49        122    
+Atendente 1.Queue.Wait  2.6634     (Insuf)    .00000     62.148        122    
+Atendente 6.Queue.Wait  1.1690     (Insuf)    .00000     82.972        122    
+Atendente 2.Queue.Wait  4.6835     (Insuf)    .00000     86.910        122    
+Atendente 7.Queue.Wait  .00000     (Insuf)    .00000     .00000        122    
+Atendente 3.Queue.Wait  6.1476     (Insuf)    .00000     116.22        122    
+Atendente 4.Queue.Wait  4.9266     (Insuf)    .00000     85.135        122    
+RepresaVeiculos.Queue.  161.49     (Insuf)    37.361     284.85        129    
+
+                           DISCRETE-CHANGE VARIABLES
+
+Identifier              Average   Half Width  Minimum    Maximum   Final Value
+_______________________________________________________________________________
+
+DiretoCabine Value      3.1682     (Corr)     .00000     15.000     4.0000    
+QtdALiberar Value       9.0845     (Insuf)    7.0000     12.000     11.000    
+QtdLiberada Value       9.2780     (Corr)     .00000     21.000     11.000    
+NumLimiteFila Value     15.000     (Insuf)    15.000     15.000     15.000    
+Entity 1.WIP            33.401     (Corr)     .00000     45.000     37.000    
+RecursoRepresaVeiculo.  .00000     (Insuf)    .00000     .00000     .00000    
+RecursoRepresaVeiculo.  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+RecursoRepresaVeiculo.  .00000     (Insuf)    .00000     .00000     .00000    
+AtendeCabine.NumberBus  .88506     (Insuf)    .00000     1.0000     1.0000    
+AtendeCabine.NumberSch  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeCabine.Utilizati  .88506     (Corr)     .00000     1.0000     1.0000    
+AtendeNaFila1.NumberBu  .29047     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila1.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila1.Utilizat  .29047     .11893     .00000     1.0000     .00000    
+AtendeNaFila2.NumberBu  .34835     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila2.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila2.Utilizat  .34835     (Corr)     .00000     1.0000     .00000    
+AtendeNaFila3.NumberBu  .38679     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila3.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila3.Utilizat  .38679     (Corr)     .00000     1.0000     .00000    
+AtendeNaFila4.NumberBu  .36436     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila4.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila4.Utilizat  .36436     (Corr)     .00000     1.0000     .00000    
+AtendeNaFila5.NumberBu  .29857     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila5.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila5.Utilizat  .29857     (Corr)     .00000     1.0000     .00000    
+AtendeNaFila6.NumberBu  .25114     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila6.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila6.Utilizat  .25114     (Corr)     .00000     1.0000     .00000    
+AtendeNaFila7.NumberBu  .47188     (Insuf)    .00000     1.0000     .00000    
+AtendeNaFila7.NumberSc  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+AtendeNaFila7.Utilizat  .47188     (Corr)     .00000     1.0000     .00000    
+Cabine.Queue.NumberInQ  11.213     (Corr)     .00000     18.000     15.000    
+Atendente 5.Queue.Numb  .24047     (Insuf)    .00000     2.0000     .00000    
+Atendente 1.Queue.Numb  .24899     (Insuf)    .00000     4.0000     .00000    
+Atendente 6.Queue.Numb  .10929     (Insuf)    .00000     1.0000     .00000    
+Atendente 2.Queue.Numb  .43784     (Insuf)    .00000     5.0000     .00000    
+Atendente 7.Queue.Numb  .00000     (Insuf)    .00000     .00000     .00000    
+Atendente 3.Queue.Numb  .57470     (Insuf)    .00000     4.0000     .00000    
+Atendente 4.Queue.Numb  .46056     (Insuf)    .00000     3.0000     .00000    
+RepresaVeiculos.Queue.  16.819     (Insuf)    .00000     21.000     14.000    
+
+                                   OUTPUTS
+
+                    Identifier                      Value
+                    _________________________________________
+
+                    Entity 1.NumberIn              226.00    
+                    Entity 1.NumberOut             189.00    
+                    RecursoRepresaVeiculo.T        .00000    
+                    RecursoRepresaVeiculo.S        .00000    
+                    AtendeCabine.TimesUsed         107.00    
+                    AtendeCabine.ScheduledU        .88506    
+                    AtendeNaFila1.TimesUsed        122.00    
+                    AtendeNaFila1.Scheduled        .29047    
+                    AtendeNaFila2.TimesUsed        122.00    
+                    AtendeNaFila2.Scheduled        .34835    
+                    AtendeNaFila3.TimesUsed        122.00    
+                    AtendeNaFila3.Scheduled        .38679    
+                    AtendeNaFila4.TimesUsed        122.00    
+                    AtendeNaFila4.Scheduled        .36436    
+                    AtendeNaFila5.TimesUsed        122.00    
+                    AtendeNaFila5.Scheduled        .29857    
+                    AtendeNaFila6.TimesUsed        122.00    
+                    AtendeNaFila6.Scheduled        .25114    
+                    AtendeNaFila7.TimesUsed        122.00    
+                    AtendeNaFila7.Scheduled        .47188    
+                    System.NumberOut               189.00    
+
+
+Simulation run time: 0.10 minutes.
+Simulation run complete.

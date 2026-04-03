@@ -1,0 +1,228 @@
+note como passar varios argumentos para o apply:
+db_lin.apply(_nearest,  df1=db_lin['first'], gu=geom_union, df2=db_lpp, 
+                                  geom1='geometry', geom2='geometry', 
+                                  df2_column='LAND_ID', axis=1)
+
+
+
+https://spatialthoughts.com/2020/02/22/snap-to-roads-qgis-and-osrm/
+
+Rodar do WSL:
+
+cd /mnt/d/TTC/ProjetosAtivos/QFMP/Surveys/TTS
+mkdir data
+cd data
+cp ...../*.pbf .      #copiar o arquivo de OSM.PBF do Windows para o Linux
+cd ..
+
+
+cd /mnt/wsl/docker-desktop-bind-mounts/Ubuntu/a13023fb35e50a1be84af88776cd4e944b4446e1d98c01987b977e36b53eb7b0
+
+
+docker run -t -v "${PWD}:/data" osrm/osrm-backend:latest osrm-extract -p /opt/car.lua /data/gcc-states-latest.osm.pbf
+docker run -t -v "${PWD}:/data" osrm/osrm-backend:latest osrm-partition /data/gcc-states-latest.osm
+docker run -t -v "${PWD}:/data" osrm/osrm-backend:latest osrm-customize /data/gcc-states-latest.osm
+docker run -t -i -p 5000:5000 -v "${PWD}:/data" osrm/osrm-backend osrm-routed --algorithm mld --max-matching-size 300000 /data/gcc-states-latest.osrm
+
+para testar:
+http://127.0.0.1:5000/match/v1/driving/51.51162,25.08084;51.52009,25.08835
+
+http://127.0.0.1:5000/tile/v1/car/tile(51.51162,25.08084;51.52009,25.08835,13).mvt
+
+http://map.project-osrm.org/?z=18&center=25.069990%2C51.563929&loc=25.069205%2C51.565125&loc=25.068574%2C51.563612&hl=en&alt=0&srv=0
+
+http://127.0.0.1:5000/match/v1/driving/51.565125,25.069205;51.563612,25.068574
+
+No site deles:
+http://map.project-osrm.org/?z=16&center=25.069653%2C51.567335&loc=25.064414%2C51.577592&loc=25.062276%2C51.560984&hl=en&alt=0&srv=0
+
+Ao abrir o Qgis, certifique que a projeção está em EPSG:4326
+
+Preparndo o ShapeFile da Rede OSM
+No Emme
+Shapefile to Emme
+oneway (1)
+Snapping tolerance: 0,00001 coordenate units
+O arquivo que interessa é o Shapefile de saída. 
+
+No Qgis
+Shape do GIS: Saido do OSRM (docker)
+Shape da rede: Saido do Emme
+Fazer indices para rede e GPS: Vector->Data Management tools->create spatial index
+Criar  Buffer do GPS  0,00001
+Fazer indice para o Buffer: Vector->Data Management tools->create spatial index
+Join attributes by location: Rede, are in, Buffered, Summary to calculate: count
+
+No QGIS, de id2 para ID:
+substr("id2",1, strpos( replace("id2",'DB-','DB='),'-')-1)
+
+
+Script do QGis:
+import requests
+from PyQt5.QtCore import QCoreApplication, QVariant
+from qgis.core import (QgsProcessing, QgsProcessingAlgorithm, 
+    QgsProcessingParameterFeatureSource, QgsProcessingParameterFeatureSink,
+    QgsProcessingParameterString, QgsProcessingParameterNumber, QgsWkbTypes,
+    QgsGeometry, QgsFeatureSink, QgsField, QgsFields, QgsPoint, QgsFeature, QgsProcessingParameterField,
+    QgsMessageLog, Qgis)
+from PyQt5.QtXml import QDomDocument
+class ExportLayoutAlgorithm(QgsProcessingAlgorithm):
+    """Exports the current map view to PDF"""
+    INPUT = 'INPUT'
+    OUTPUT = 'OUTPUT'
+    SERVICE = 'SERVICE'
+    TOLERANCE = 'TOLERANCE'
+    ID_FIELD = 'id_field'
+    #FIRST_DT = 'first_dt'
+    
+     
+    def flags(self):
+          return super().flags() | QgsProcessingAlgorithm.FlagNoThreading
+
+    def initAlgorithm(self, config=None):
+        self.addParameter(
+            QgsProcessingParameterFeatureSource(
+                'INPUT',
+                self.tr('Input vector layer'),
+                types=[QgsProcessing.TypeVectorPoint]
+            )
+        )
+        self.addParameter(
+            QgsProcessingParameterField(
+                self.ID_FIELD,
+                'Choose ID Field',
+                '',
+                self.INPUT))
+        self.addParameter(
+            QgsProcessingParameterString(
+                self.SERVICE,
+                self.tr('OSRM Service URL'),
+                'http://127.0.0.1:5000'
+            )
+        )
+         
+        self.addParameter(
+            QgsProcessingParameterNumber(
+                self.TOLERANCE,
+                self.tr('Snapping Tolerance (meters)'),
+                QgsProcessingParameterNumber.Integer,
+                10
+            )
+        )
+         
+        self.addParameter(
+            QgsProcessingParameterFeatureSink(
+                self.OUTPUT,
+                'Snapped Line',
+                QgsProcessing.TypeVectorLine
+            )
+        )
+    def processAlgorithm(self, parameters, context, feedback):
+        source = self.parameterAsSource(parameters, self.INPUT, context)
+        id_field = self.parameterAsString( parameters, self.ID_FIELD, context)
+        #first_dt = self.parameterAsString( parameters, self.FIRST_DT, context)
+        #last_dt = self.parameterAsString( parameters, self.LAST_DT, context)
+        service = self.parameterAsString(parameters, self.SERVICE, context)
+        tolerance = self.parameterAsInt(parameters, self.TOLERANCE, context)
+
+        fields = QgsFields()
+        fields.append(QgsField(id_field, QVariant.String))
+        #fields.append(QgsField(first_dt, QVariant.String))
+        
+        (sink, dest_id) = self.parameterAsSink(
+            parameters,
+            self.OUTPUT,
+            context,
+            fields,
+            QgsWkbTypes.LineString,
+            source.sourceCrs()
+            )
+         
+        # Compute the number of steps to display within the progress bar and
+        # get features from source
+        total = 100.0 / source.featureCount() if source.featureCount() else 0
+        features = source.getFeatures()
+        
+        coordinate_list = []
+        verrors=[]
+        idAnt=''
+        mfirstdt=''
+        mlastdt=''
+        for current, f in enumerate(features):
+            # Stop the algorithm if cancel button has been clicked
+            if feedback.isCanceled():
+                break
+            if f["id2"] != idAnt:
+                if idAnt!='':
+                    coordinate_str = ';'.join(coordinate_list)
+                    radius = ['{}'.format(tolerance)]
+                    radius_str = ';'.join(radius*len(coordinate_list))
+                    service_url = '/match/v1/driving/{}'.format(coordinate_str)
+                    request_url = service + service_url
+                    payload = {'geometries': 'geojson', 'steps': 'false', 'radiuses': radius_str, 'overview':'full'}
+                    r = requests.get(request_url, params=payload)
+                    results = r.json()
+                     
+                    point_list = []
+                    try:
+                        for match in results['matchings']:
+                            coords = match['geometry']['coordinates']
+                            point_list += [QgsPoint(coord[0], coord[1]) for coord in coords]
+                    except:
+                        verrors.append(idAnt)
+                    
+                    out_f = QgsFeature()
+                    out_f.setGeometry(QgsGeometry.fromPolyline(point_list))
+                    out_f.setAttributes([idAnt])
+                    sink.addFeature(out_f, QgsFeatureSink.FastInsert)
+                    coordinate_list = []
+
+                idAnt=f["id2"]
+                firstdt = f["dt"]
+            else:
+                if not current%1:
+                    geom = f.geometry().asPoint()
+                    coordinates = '{},{}'.format(geom.x(), geom.y())
+                    coordinate_list.append(coordinates)
+                    feedback.setProgress(int(current * total))
+                    lastdt = f["dt"]
+        QgsMessageLog.logMessage(",".join(verrors), 'ExportLayoutAlgorithm', level=Qgis.Info)
+        if len(coordinate_list)>=2:
+            coordinate_str = ';'.join(coordinate_list)
+            radius = ['{}'.format(tolerance)]
+            radius_str = ';'.join(radius*len(coordinate_list))
+            service_url = '/match/v1/driving/{}'.format(coordinate_str)
+            request_url = service + service_url
+            payload = {'geometries': 'geojson', 'steps': 'false', 'radiuses': radius_str, 'overview':'full'}
+            r = requests.get(request_url, params=payload)
+            results = r.json()
+             
+            point_list = []
+            try:
+                for match in results['matchings']:
+                    coords = match['geometry']['coordinates']
+                    point_list += [QgsPoint(coord[0], coord[1]) for coord in coords]
+            except:
+                verrors.append(idAnt)
+            
+            out_f = QgsFeature()
+            out_f.setGeometry(QgsGeometry.fromPolyline(point_list))
+            out_f.setAttributes([idAnt])
+            sink.addFeature(out_f, QgsFeatureSink.FastInsert)
+            coordinate_list = []
+        return {self.OUTPUT: dest_id} 
+    def name(self):
+        return 'snap_to_roads'
+    def displayName(self):
+        return self.tr('Snap to Roads')
+         
+    def shortHelpString(self):
+        return self.tr('Snaps GPS Trackpoints to OSM roads using OSRM service')
+    def group(self):
+        return self.tr(self.groupId())
+    def groupId(self):
+        return ''
+    def tr(self, string):
+        return QCoreApplication.translate('Processing', string)
+    def createInstance(self):
+        return ExportLayoutAlgorithm()

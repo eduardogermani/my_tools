@@ -1,0 +1,646 @@
+**************
+regex usado no notepad++
+,\r\n.+"results": {\r\n\s+"link_volumes": "@c..?",\r\n\s+"turn_volumes": null,\r\n\s+"od_travel_times": {\r\n\s+"shortest_paths": null\r\n\s+}\r\n\s+},\r\n\s+"path_analyses": \[\]
+**************
+
+{
+    "type": "SOLA_TRAFFIC_ASSIGNMENT",
+    "classes": [
+        {
+            "mode": "a",
+            "demand": "mf1",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c1",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf2",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c2",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf3",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c3",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf4",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c4",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf5",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c5",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf6",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c6",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf7",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c7",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf8",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c8",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c9",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c10",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c11",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c12",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c13",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c14",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c15",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c16",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c17",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c18",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c19",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c20",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c21",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c22",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c23",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c24",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custc",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c25",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custc",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c26",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custc",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c27",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custc",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c28",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c29",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c30",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c31",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf9",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c32",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf2",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c33",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf3",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c34",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf4",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c35",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf4",
+            "generalized_cost": {
+                "link_costs": "@custk",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c36",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf2",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c37",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf3",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c38",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        },
+        {
+            "mode": "a",
+            "demand": "mf4",
+            "generalized_cost": {
+                "link_costs": "@custo",
+                "perception_factor": 1
+            },
+            "results": {
+                "link_volumes": "@c39",
+                "turn_volumes": null,
+                "od_travel_times": {
+                    "shortest_paths": null
+                }
+            },
+            "path_analyses": []
+        }
+    ],
+    "performance_settings": {
+        "number_of_processors": "max",
+        "network_acceleration": false,
+        "u_turns_allowed": false
+    },
+    "background_traffic": null,
+    "stopping_criteria": {
+        "max_iterations": 3,
+        "relative_gap": 0.0001,
+        "best_relative_gap": 0.01,
+        "normalized_gap": 0.005
+    }
+}

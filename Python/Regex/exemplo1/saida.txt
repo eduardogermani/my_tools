@@ -1,0 +1,58 @@
+SP-029 - Implantação de Duplicação do km 39,99 km ao km  44,41;SP-029;Duplicação;39,99;44,41
+Municipais de Cotia - Implantação de Duplicação do km 1,35 km ao km  15,52;Municipais de Cotia;Duplicação;1,35;15,52
+SP-079 - Implantação de Duplicação do km 98,01 km ao km  103,17;SP-079;Duplicação;98,01;103,17
+SP-079 - Implantação de Duplicação do km 103,17 km ao km  104,06;SP-079;Duplicação;103,17;104,06
+SP-079 - Implantação de Duplicação do km 104,06 km ao km  116,11;SP-079;Duplicação;104,06;116,11
+SP-079 - Implantação de Duplicação do km 116,11 km ao km  120,00;SP-079;Duplicação;116,11;120,00
+SP-079 - Implantação de Duplicação do km 120,00 km ao km  122,04;SP-079;Duplicação;120,00;122,04
+SP-250 - Implantação de Duplicação do km 68,70 km ao km  74,00;SP-250;Duplicação;68,70;74,00
+SP-250 - Implantação de Duplicação do km 74,00 km ao km  97,59;SP-250;Duplicação;74,00;97,59
+SP-264 - Implantação de Duplicação do km 119,30 km ao km  123,46;SP-264;Duplicação;119,30;123,46
+SPA 103-079 - Implantação de Duplicação do km 0,00 km ao km  2,51;SPA 103-079;Duplicação;0,00;2,51
+SPA 104-079 - Implantação de Duplicação do km 0,00 km ao km  11,63;SPA 104-079;Duplicação;0,00;11,63
+SP-270 - Implantação de Faixas do km 035 ao km 040;SP-270;Faixas;035;040
+SP-270 - Implantação de Faixas do km 040 ao km 043;SP-270;Faixas;040;043
+SP-270 - Implantação de Faixas do km 043 ao km 046;SP-270;Faixas;043;046
+SP-270 - Implantação de Faixas do km 039 ao km 039;SP-270;Faixas;039;039
+SP-270 - Implantação de Faixas do km 040 ao km 040;SP-270;Faixas;040;040
+SP-270 - Implantação de Faixas do km 040 ao km 043;SP-270;Faixas;040;043
+SP-270 - Implantação de Faixas do km 043 ao km 046;SP-270;Faixas;043;046
+SP-075 - Implantação de Faixas do km 000 ao km 016;SP-075;Faixas;000;016
+SP-075 - Implantação de Faixas do km 000 ao km 016;SP-075;Faixas;000;016
+SP-075 - Implantação de Faixas do km 000 ao km 016;SP-075;Faixas;000;016
+SP-075 - Implantação de Faixas do km 000 ao km 016;SP-075;Faixas;000;016
+SP-079 - Implantação de Faixas do km 123 ao km 124;SP-079;Faixas;123;124
+SP-079 - Implantação de Faixas do km 134 ao km 136;SP-079;Faixas;134;136
+SP-079 - Implantação de Faixas do km 140 ao km 144;SP-079;Faixas;140;144
+SP-079 - Implantação de Faixas do km 147 ao km 147;SP-079;Faixas;147;147
+SP-079 - Implantação de Faixas do km 150 ao km 151;SP-079;Faixas;150;151
+SP-079 - Implantação de Faixas do km 151 ao km 152;SP-079;Faixas;151;152
+SP-079 - Implantação de Faixas do km 156 ao km 184;SP-079;Faixas;156;184
+SP-250 - Implantação de Faixas do km 104 ao km 106;SP-250;Faixas;104;106
+SP-250 - Implantação de Faixas do km 113 ao km 115;SP-250;Faixas;113;115
+SP-250 - Implantação de Faixas do km 121 ao km 124;SP-250;Faixas;121;124
+SP-250 - Implantação de Faixas do km 127 ao km 128;SP-250;Faixas;127;128
+SP-250 - Implantação de Faixas do km 128 ao km 134;SP-250;Faixas;128;134
+SP-250 - Implantação de Faixas do km 135 ao km 137;SP-250;Faixas;135;137
+SP-250 - Implantação de Faixas do km 138 ao km 141;SP-250;Faixas;138;141
+SP-250 - Implantação de Faixas do km 143 ao km 144;SP-250;Faixas;143;144
+SP-250 - Implantação de Faixas do km 146 ao km 152;SP-250;Faixas;146;152
+SP-250 - Implantação de Faixas do km 152 ao km 156;SP-250;Faixas;152;156
+SP-250 - Implantação de Faixas do km 161 ao km 162;SP-250;Faixas;161;162
+SP-250 - Implantação de Faixas do km 162 ao km 163;SP-250;Faixas;162;163
+SP-250 - Implantação de Faixas do km 163 ao km 166;SP-250;Faixas;163;166
+SP-250 - Implantação de Faixas do km 168 ao km 169;SP-250;Faixas;168;169
+SP-250 - Implantação de Faixas do km 173 ao km 174;SP-250;Faixas;173;174
+SP-250 - Implantação de Faixas do km 174 ao km 175;SP-250;Faixas;174;175
+SP-270 - Implantação de Faixas do km 093 ao km 099;SP-270;Faixas;093;099
+SP-270 - Implantação de Faixas do km 099 ao km 103;SP-270;Faixas;099;103
+SP-270 - Implantação de Faixas do km 103 ao km 106;SP-270;Faixas;103;106
+SP-270 - Implantação de Faixas do km 106 ao km 107;SP-270;Faixas;106;107
+SP-270 - Implantação de Faixas do km 093 ao km 099;SP-270;Faixas;093;099
+SP-270 - Implantação de Faixas do km 099 ao km 103;SP-270;Faixas;099;103
+SP-270 - Implantação de Faixas do km 103 ao km 106;SP-270;Faixas;103;106
+SP-270 - Implantação de Faixas do km 106 ao km 107;SP-270;Faixas;106;107
+SP-280 - Implantação de Faixas do km 054 ao km 069;SP-280;Faixas;054;069
+SP-280 - Implantação de Faixas do km 069 ao km 080;SP-280;Faixas;069;080
+SP-280 - Implantação de Faixas do km 054 ao km 069;SP-280;Faixas;054;069
+SP-280 - Implantação de Faixas do km 069 ao km 080;SP-280;Faixas;069;080

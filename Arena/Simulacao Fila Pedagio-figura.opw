@@ -1,0 +1,41 @@
+[RESOURCES]
+RecursoRepresaVeiculo
+AtendeCabine
+AtendeNaFila1
+AtendeNaFila2
+AtendeNaFila3
+AtendeNaFila4
+AtendeNaFila5
+AtendeNaFila6
+AtendeNaFila7
+[VARIABLES]
+Atendente 2.NumberIn
+Cabine.NumberOut
+Dispose 5.NumberOut
+Decide 2.NumberOut False
+Atendente 1.NumberOut
+Atendente 4.NumberOut
+DiretoCabine
+Atendente 4.NumberIn
+Atendente 6.NumberIn
+NumNaFila
+QtdALiberar
+QtdLiberada
+Chega Veiculo.NumberOut
+Cabine.NumberIn
+Atendente 3.NumberOut
+Atendente 6.NumberOut
+Create 4.NumberOut
+Atendente 1.NumberIn
+Atendente 3.NumberIn
+SaiVeiculo.NumberOut
+NumAtendentes
+Atendente 5.NumberIn
+Atendente 7.NumberIn
+Dispose 6.NumberOut
+Atendente 5.NumberOut
+Decide 2.NumberOut True
+Atendente 2.NumberOut
+NumLimiteFila
+TamMaxLote
+Atendente 7.NumberOut

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        <meta charset="UTF-8">
+        <title>API de Consulta Tabela FIPE</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="google-site-verification" content="7mwKQ1yOIdSsDipIRl4_U_payDrfxriuiEobQlh1_PA">
+        <link rel="stylesheet" href="API%20de%20Consulta%20Tabela%20FIPE_arquivos/bootstrap.css">
+        <link rel="stylesheet" href="API%20de%20Consulta%20Tabela%20FIPE_arquivos/prettify.css">
+        <style type="text/css">
+        <!--
+        body {
+            padding: 60px 0 40px;
+        }
+        pre,
+        pre.prettyprint {
+            padding: 8px;
+            background-color: #f7f7f9;
+            border: 1px solid #e1e1e8;
+        }
+        -->
+        </style>
+        <link rel="stylesheet" href="API%20de%20Consulta%20Tabela%20FIPE_arquivos/bootstrap-responsive.css">
+    </head>
+
+    <body>
+        <div class="navbar navbar-inverse navbar-fixed-top">
+            <div class="navbar-inner">
+                <div class="container">
+                    <button type="button" class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="brand" href="#">API de Consulta Tabela FIPE</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+
+            <p>A <strong>API de Consulta Tabela FIPE</strong> foi 
+desenvolvida para facilitar o acesso aos dados disponíveis na Tabela 
+FIPE, como marcas nacionais e modelos de Carro, Motos e Caminhões.</p>
+
+<script src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/ga.js" async="" type="text/javascript"></script><script src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/ca-pub-8774910692699553.js"></script><script async="" src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/adsbygoogle.js"></script>
+<!-- Fipe API -->
+<ins data-adsbygoogle-status="done" class="adsbygoogle" style="display:inline-block;width:970px;height:90px" data-ad-client="ca-pub-8774910692699553" data-ad-slot="3084848067"><ins id="aswift_0_expand" style="display:inline-table;border:none;height:90px;margin:0;padding:0;position:relative;visibility:visible;width:970px;background-color:transparent"><ins id="aswift_0_anchor" style="display:block;border:none;height:90px;margin:0;padding:0;position:relative;visibility:visible;width:970px;background-color:transparent"><iframe marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allowfullscreen="true" onload="var i=this.id,s=window.google_iframe_oncopy,H=s&amp;&amp;s.handlers,h=H&amp;&amp;H[i],w=this.contentWindow,d;try{d=w.document}catch(e){}if(h&amp;&amp;d&amp;&amp;(!d.body||!d.body.firstChild)){if(h.call){setTimeout(h,0)}else if(h.match){try{h=s.upd(h,i)}catch(e){}w.location.replace(h)}}" id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;" frameborder="0" height="90" width="970"></iframe></ins></ins></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+            <h3>Como Funciona</h3>
+
+            <p>Através de técnicas de <em>scrapping</em> em tempo real, utilizamos os resultados fornecidos de forma aberta na própria <a href="http://www.fipe.org.br/pt-br/indices/veiculos/">página da FIPE</a> para montagem da estrutura utilizada na API.</p>
+            <p>Nenhum dado é armazenado em banco de dados, também não 
+existem rotinas programáticas para "baixar a tabela" completamente. Toda
+ a comunicação é feita <strong>em tempo real</strong>, como um <em>proxy</em>, toda resultado de consulta vem diretamente do site da Fundação FIPE.</p>
+
+            <h3>Como Utilizar</h3>
+
+            <p>A API disponibiliza seus dados de busca no formato <a href="http://pt.wikipedia.org/wiki/JSON">JSON</a>. Confira a URL base de acesso a API:</p>
+
+            <pre class="prettyprint"><span class="pln">http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/[tipo]/[acao]/[parametros].json</span></pre>
+
+            <p>O parametro <strong>[tipo]</strong> aceita três possíveis valores: <em>carros, motos ou caminhoes</em>.</p>
+            <p>O parametro <strong>[acao]</strong> está relacionado ao tipo de dados que você deseja obter.</p>
+            <p>Primeiro liste as marcas do tipo de veiculo que você deseja, através da ação <strong>marcas</strong> e sem nenhum parâmetro:</p>
+
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/marcas.json</span></pre>
+
+            <p>A resposta será um array de dados no formato JSON:</p>
+
+            <pre class="prettyprint"><span class="pun">[</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"audi-6"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="lit">6</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Audi"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"AUDI"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"bmw-7"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="lit">7</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"BMW"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"BMW"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"gm-chevrolet-23"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="lit">23</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"GM - Chevrolet"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"CHEVROLET"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"fiat-21"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="lit">21</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Fiat"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"FIAT"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">...</span><span class="pln">
+</span><span class="pun">]</span></pre>
+
+            <p>Na sequencia você poderá obter a listagem de veículos de uma determinada marca, através da ação <strong>veiculos</strong> juntamente com o código (id) da marca desejada.<br>Por exemplo a marca <strong>Fiat (21)</strong>:</p>
+
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/veiculos/21.json</span></pre>
+
+            <p>E a resposta:</p>
+
+            <pre class="prettyprint"><span class="pun">[</span><span class="pln">
+    </span><span class="pun">...</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"palio-4826"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 Celebr. ECONOMY F.Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"4826"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 Celebr. ECONOMY F.Flex 8V 4p"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"palio-4827"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 2p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"4827"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 2p"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"palio-4828"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"4828"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"palio-505"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0/ Trofeo 1.0 Fire/ Fire Flex 2p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"505"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"fipe_name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0/ Trofeo 1.0 Fire/ Fire Flex 2p"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">...</span><span class="pln">
+</span><span class="pun">]</span></pre>
+
+            <p>Após escolher o veículo desejado é possível consultar os 
+modelos e os anos disponíveis para uma futura consulta de preços. 
+Através da ação <strong>veiculo</strong> (no singular) juntamente com o código da marca e o código (id) do veículo.<br>Por exemplo <strong>Palio 1.0 ECONOMY Fire Flex 8V 4p</strong>:</p>
+
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/veiculo/21/4828.json</span></pre>
+
+            <p>E a resposta:</p>
+
+            <pre class="prettyprint"><span class="pun">[</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"fipe_codigo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"32000-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Zero KM Gasolina"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"32000-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"veiculo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"32000-1"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"fipe_codigo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2014-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2014 Gasolina"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2014-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"veiculo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2014-1"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"fipe_codigo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013 Gasolina"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"veiculo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013-1"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">{</span><span class="str">"fipe_codigo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2012-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2012 Gasolina"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2012-1"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"veiculo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln"> </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2012-1"</span><span class="pun">},</span><span class="pln">
+    </span><span class="pun">...</span><span class="pln">
+</span><span class="pun">]</span></pre>
+
+            <p>Por fim adicionando mais um parâmetro a ação <strong>veiculo</strong>
+ será possível visualizar o preço corrente da Tabela FIPE para este 
+veículo/modelo/ano. Continuando com o exemplo a cima para obter o valor 
+de um veículo do ano 2013 a Gasolina utilizaremos o id <strong>2013-1</strong>:</p>
+
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/veiculo/21/4828/2013-1.json</span></pre>
+
+            <p>E a resposta será o objeto JSON relacionado aos dados deste veículo:</p>
+
+            <pre class="prettyprint"><span class="pun">{</span><span class="pln">
+    </span><span class="str">"id"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"ano_modelo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"2013"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"marca"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Fiat"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"name"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"veiculo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Palio 1.0 ECONOMY Fire Flex 8V 4p"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"preco"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"R$ 23.055,00"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"combustivel"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"Gasolina"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"referencia"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"agosto de 2015"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"fipe_codigo"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"001267-0"</span><span class="pun">,</span><span class="pln">
+    </span><span class="str">"key"</span><span class="pun">:</span><span class="pln"> </span><span class="str">"palio-2013"</span><span class="pln">
+</span><span class="pun">}</span></pre>
+
+            <p>Com isto descubrimos os detalhes do veículo Palio 1.0 ECONOMY Fire Flex 8V 4p ano 2013 a Gasolina.</p>
+
+            <h3>Utilizando Códigos da FIPE</h3>
+
+            <p>Se você possui algum código FIPE para consulta, também é possível efetuar as consultas.</p>
+
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/veiculo/21/001267-0.json</span></pre>
+            <pre class="prettyprint"><span class="pln">GET</span><span class="pun">:</span><span class="pln"> http</span><span class="pun">:</span><span class="com">//fipeapi.appspot.com/api/1/carros/veiculo/21/001267-0/2013-1.json</span></pre>
+
+            <div class="hero-unit" style="padding: 16px 26px; margin-top: 24px;">
+                <h2>Saiba mais sobre a Tabela FIPE</h2>
+                <div style="font-size: 14px; line-height: 18px; overflow: auto; zoom: 1;">
+                    <img class="pull-left" src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/tabela-fipe.gif" alt="" style="margin-right: 12px;">
+                    <p>A Fundação Instituto de Pesquisas Econômicas - 
+Fipe é uma entidade de direito privado, sem fins lucrativos, criada em 
+1973 para apoiar o Departamento de Economia da Faculdade de Economia, 
+Administração e Contabilidade da Universidade de São Paulo (FEA-USP), 
+com destacada atuação nas áreas de pesquisa e ensino.</p>
+                    <p>A tabela FIPE se baseia em pesquisas de preços 
+médios praticados em 24 estados brasileiros: AC, AL, AP, BA, CE, ES, GO,
+ MA, MT, MS, PA, PB, PR, PE, PI, RJ, RN, RS, RO, RR, SC, SP, SE e TO, 
+descartando valores muito abaixo ou acima da média.</p>
+                    <p>Os preços são atualizados mensalmente.</p>
+                    <p>A Tabela FIPE é a mais popular e confiável tabela
+ de preços médios de veículos, não deixe de consultá-la antes de comprar
+ ou vender.</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <footer>
+                <p class="pull-left">Dados dos veículos de propriedade do Fundação Instituto de Pesquisas Econômicas - FIPE ©</p>
+                <p class="pull-right">powered by <a href="http://apps.burnweb.com.br/">burn web.apps</a></p>
+            </footer>
+
+        </div>
+
+        <script type="text/javascript" src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/jquery.js"></script>
+        <script type="text/javascript" src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/bootstrap.js"></script>
+        <script type="text/javascript" src="API%20de%20Consulta%20Tabela%20FIPE_arquivos/prettify.js"></script>
+        <script type="text/javascript">
+        <!--
+        $(function() {
+            prettyPrint();
+        });
+        //-->
+        </script>
+        <script type="text/javascript">
+          var _gaq = _gaq || [];
+          _gaq.push(['_setAccount', 'UA-18042128-6']);
+          _gaq.push(['_setDomainName', 'fipeapi.appspot.com']);
+          _gaq.push(['_setAllowLinker', true]);
+          _gaq.push(['_trackPageview']);
+
+          (function() {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+          })();
+        </script>
+    
+
+<iframe style="display: none; width: 0px; height: 0px;" name="google_osd_static_frame" id="google_osd_static_frame_2912426098776"></iframe></body></html>

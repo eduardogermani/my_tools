@@ -1,0 +1,2364 @@
+0,1,marca
+038003-2,Integra GS 1.8,Acura
+038002-4,Legend 3.2/3.5,Acura
+038001-6,NSX 3.0,Acura
+060001-6,MARRUÁ 2.8 12V 132cv TDI Diesel,Agrale
+060003-2,MARRUÁ AM 100 2.8 CS TDI Diesel,Agrale
+060004-0,MARRUÁ AM 100 2.8 CD TDI Diesel,Agrale
+060005-9,MARRUÁ AM 150 2.8 CS TDI Diesel,Agrale
+060006-7,MARRUÁ AM 150 2.8 CD TDI Diesel,Agrale
+060008-3,MARRUÁ AM 200 2.8 CD TDI Diesel,Agrale
+060007-5,MARRUÁ AM 200 2.8 CS TDI Diesel,Agrale
+060014-8,MARRUÁ AM 200 Esc. 2.8 TDI Die.Aut. (E6),Agrale
+060011-3,MARRUÁ AM 200 Escolar 2.8 TDI Die. (E6),Agrale
+060010-5,MARRUÁ AM 200 Escolar 2.8 TDI Diesel,Agrale
+060009-1,MARRUÁ AM 200 Microbus 2.8 TDI Diesel,Agrale
+060013-0,MARRUÁ AM 250 3.8 CD TDI Die. Aut. (E6),Agrale
+060012-1,MARRUÁ AM 250 3.8 CD TDI Diesel (E6),Agrale
+060016-4,MARRUÁ AM 250 3.8 CS TDI Die. Aut. (E6),Agrale
+060015-6,MARRUÁ AM 250 3.8 CS TDI Diesel (E6),Agrale
+060002-4,MARRUÁ AM 50 2.8 140cv TDI Diesel,Agrale
+006009-7,145 Elegant 1.7/1.8 16V,Alfa-Romeo
+006001-1,145 Elegant 2.0 16V,Alfa-Romeo
+006002-0,145 Quadrifoglio 2.0,Alfa-Romeo
+006008-9,145 QV,Alfa-Romeo
+006017-8,147 2.0 16V 148cv 4p Semi-Aut.,Alfa-Romeo
+006003-8,155,Alfa-Romeo
+006004-6,155 Super,Alfa-Romeo
+006015-1,156 2.5 V6 24V 190cv 4p Aut.,Alfa-Romeo
+006014-3,156 Sport Wagon 2.0 16V,Alfa-Romeo
+006016-0,156 Sport Wagon 2.5 V6 24V 4p Aut.,Alfa-Romeo
+006010-0,156 TS/Sport/Elegant 2.0 16V,Alfa-Romeo
+006005-4,164 3.0 V6,Alfa-Romeo
+006006-2,164 Super V6 24V,Alfa-Romeo
+006011-9,166 3.0 V6 24V,Alfa-Romeo
+006013-5,2300 TI/TI-4,Alfa-Romeo
+006007-0,Spider 2.0/3.0,Alfa-Romeo
+037001-0,Hummer Hard-Top 6.5 4x4 Diesel TB,AM-Gen
+037002-9,Hummer Open-Top 6.5 4x4 Diesel TB,AM-Gen
+037003-7,Hummer Wagon 6.5 4x4 Diesel TB,AM-Gen
+007018-1,AM-825 Luxo 4.0 Diesel,Asia-Motors
+007019-0,AM-825 Super Luxo 4.0 Diesel,Asia-Motors
+007001-7,Hi-Topic SLX/SDX/DLX Full Diesel,Asia-Motors
+007002-5,Hi-Topic STD Diesel,Asia-Motors
+007017-3,Hi-Topic Van 2.7 Diesel (furgão),Asia-Motors
+007020-3,Jipe Rocsta GT 4x4 2.2 Diesel,Asia-Motors
+007016-5,Topic Carga 2.7 Diesel (furgão),Asia-Motors
+007014-9,Topic Luxo Diesel,Asia-Motors
+007015-7,Topic Super Luxo Diesel,Asia-Motors
+007003-3,Towner Coach Full,Asia-Motors
+007009-2,Towner Furgão,Asia-Motors
+007004-1,Towner Glass Van,Asia-Motors
+007012-2,Towner Luxo,Asia-Motors
+007011-4,Towner Multiuso 5p,Asia-Motors
+007005-0,Towner Panel Van,Asia-Motors
+007008-4,Towner Pick-Up,Asia-Motors
+007006-8,Towner SDX / DLX/ STD,Asia-Motors
+007013-0,Towner Super Luxo,Asia-Motors
+007007-6,Towner Truck,Asia-Motors
+085011-0,DB9 Coupe 6.0 V12 510cv,Aston-Martin
+085006-3,DB9 Volante 6.0 V12 470cv,Aston-Martin
+085014-4,DBS Coupe 5.2 V12 725cv,Aston-Martin
+085015-2,DBX 4.0 V8 550cv,Aston-Martin
+085016-0,DBX707 4.0 V8 707cv,Aston-Martin
+085007-1,Rapide 6.0 V12 477cv,Aston-Martin
+085009-8,Rapide S 6.0 V12 550cv,Aston-Martin
+085010-1,Vanquish V12 6.0 565cv,Aston-Martin
+085004-7,Vantage 6.0 V12 510cv,Aston-Martin
+085002-0,Vantage Coupe 4.7 V8 425cv,Aston-Martin
+085012-8,Vantage Cupê 4.0 V8 510cv,Aston-Martin
+085013-6,Vantage Cupê F1 Edition 4.0 V8 535cv,Aston-Martin
+085003-9,Vantage Roadster 4.7 V8 420cv,Aston-Martin
+085017-9,Vantage Roadster F1 Edition 4.0 V8 535cv,Aston-Martin
+085008-0,Vantage S 6.0 V12 565cv,Aston-Martin
+085001-2,Vantage S Coupe 4.7 V8 430cv,Aston-Martin
+085005-5,Virage Coupe 6.0 V12 490cv,Aston-Martin
+008030-6,100 2.8 V6,Audi
+008076-4,100 2.8 V6 Avant,Audi
+008031-4,100 S-4 2.2 Avant Turbo,Audi
+008001-2,80 2.0,Audi
+008077-2,80 2.0 Avant,Audi
+008080-2,80 2.6/ 2.8,Audi
+008002-0,80 2.6/2.8 Avant,Audi
+008003-9,80 2.8 Cabriolet,Audi
+008004-7,80 S2 Avant,Audi
+008153-1,A1 1.4 TFSI 122cv S-tronic 3p,Audi
+008177-9,A1 2.0 TFSI Quattro 256cv 3p,Audi
+008172-8,A1 Sport 1.4 TFSI 185cv 3p S-tronic,Audi
+008210-4,A1 Sport. S Edition 1.4 TFSI 5p S-tronic,Audi
+008174-4,A1 Sportback 1.4 TFSI 185cv 5p S-tronic,Audi
+008173-6,A1 Sportback 1.4 TFSI 5p S-tronic,Audi
+008204-0,A1 Sportback 1.8 TFSI 192cv 5p S-tronic,Audi
+008032-2,A3 1.6 3p,Audi
+008056-0,A3 1.6 3p Aut.,Audi
+008040-3,A3 1.6 5p,Audi
+008057-8,A3 1.6 5p Aut.,Audi
+008116-7,A3 1.6 8V 102cv 3p,Audi
+008005-5,A3 1.8 3p,Audi
+008043-8,A3 1.8 3p Aut.,Audi
+008042-0,A3 1.8 5p Aut.,Audi
+008041-1,A3 1.8 5p Mec.,Audi
+008073-0,A3 1.8 Turbo 180cv 3p Aut./ Tip.,Audi
+008074-8,A3 1.8 Turbo 180cv 3p Mec.,Audi
+008071-3,A3 1.8 Turbo 180cv 5p Aut./ Tip.,Audi
+008072-1,A3 1.8 Turbo 180cv 5p Mec.,Audi
+008046-2,A3 1.8 Turbo 3p Aut.,Audi
+008006-3,A3 1.8 Turbo 3p Mec.,Audi
+008045-4,A3 1.8 Turbo 5p Aut.,Audi
+008044-6,A3 1.8 Turbo 5p Mec.,Audi
+008195-7,A3 Cabriolet 1.8 16V TFSI 180cv S-tronic,Audi
+008223-6,A3 Cabriolet Ambition 2.0 TFSI S-tronic,Audi
+008236-8,A3 Cabriolet Perfor. 2.0 TFSI S-tronic,Audi
+008205-8,A3 Sed. Ambition 2.0 TSFI 220cv S-tronic,Audi
+008255-4,A3 Sed. P. Plus Tech 1.4 Flex TFSI Tip.,Audi
+008252-0,A3 Sed. P.Plus 1.4 25Anos Flex TFSI Tip.,Audi
+008190-6,A3 Sed.1.8/1.8 Ambit.16V TB FSI S-tronic,Audi
+008256-2,A3 Sed.Perf. Black 2.0 TFSI S-tr. (Hib.),Audi
+008203-1,A3 Sedan 1.4 TFSI Flex Tiptronic 4p,Audi
+008192-2,A3 Sedan 1.4/ Attra. 16V TB FSI S-tronic,Audi
+008237-6,A3 Sedan Performance 2.0 TFSI S-tronic,Audi
+008234-1,A3 Sedan Prestige 1.4 TFSI Flex Tip.,Audi
+008235-0,A3 Sedan Prestige Plus 1.4 TFSI Flex Tip,Audi
+008279-1,A3 Sedan S-Line 2.0 TFSI S-Tron.(Híb.),Audi
+008277-5,A3 Sedan S-Line Limited 1.4 TFSI Tiptro.,Audi
+008181-7,A3 Sport 1.8 16V TFSI S-tronic 3p,Audi
+008138-8,A3 Sport 2.0 16V TFSI S- tronic,Audi
+008275-9,A3 Sportb. Perf. Black 2.0 S-tron.(Híb.),Audi
+008233-3,A3 Sportb. Prestige Plus 1.4 TFSI S-tron,Audi
+008278-3,A3 Sportb. S-Line 2.0 TFSI S-Tron.(Híb.),Audi
+008276-7,A3 Sportb. S-Line Limited 1.4 TFSI Tip.,Audi
+008184-1,A3 Sportback 1.4 TFSI S-tronic,Audi
+008117-5,A3 Sportback 1.6 8V 102cv 5p,Audi
+008185-0,A3 Sportback 1.8 16V TFSI S-tronic 5p,Audi
+008118-3,A3 Sportback 2.0 16V TFSI Mec.,Audi
+008119-1,A3 Sportback 2.0 16V TFSI S-tronic,Audi
+008047-0,A4 1.8 Aut.,Audi
+040001-7,Buggy 1.6 2-Lug.,Baby
+040002-5,Buggy 1.6/ TST/ RS 1.6 4-Lug.,Baby
+040003-3,Buggy RS Evolution 1.8 8V,Baby
+009171-5,116iA 1.6 TB 16V 136cv 5p,BMW
+009298-3,118i M Sport 1.5 TB 12V Aut. 5p,BMW
+009258-4,118i Sport 1.5 TB 12V Aut. 5p,BMW
+009152-9,118iA 2.0 16V 136cv 3p,BMW
+009136-7,118iA 2.0 16V 136cv 5p,BMW
+009169-3,118iA Full 1.6 TB 16V 170cv 5p,BMW
+009159-6,118iA/ Urban/Sport 1.6 TB 16V 170cv 5p,BMW
+009106-5,120i 2.0 16V 150cv/ 156cv 5p,BMW
+009105-7,120iA 2.0 16V 150cv/ 156cv 5p,BMW
+009129-4,120iA 2.0 16V 156cv 3p,BMW
+009130-8,120iA Cabrio 2.0 16V 156cv 2p,BMW
+009212-6,120iA Sport 2.0/ActiveFlex 16V Aut.,BMW
+009176-6,125i M Sport/Active Flex 2.0 TB Aut. 5p,BMW
+009109-0,130i 3.0 24V 265cv 5p,BMW
+009126-0,130iA 3.0 24V 265cv 3p,BMW
+009117-0,130iA 3.0 24V 265cv 5p,BMW
+009135-9,135iA Coupé 3.0 24V 306cv,BMW
+009264-9,218i Gran Coupe Sport GP 1.5 Bi-Turbo,BMW
+009217-7,220i Tourer Active Flex 2.0 TB Aut.,BMW
+009208-8,225i Active Tourer Sport 2.0 TB Aut.,BMW
+009059-0,316 (todas),BMW
+009189-8,316i 1.6 TB 16V 136cv 4p,BMW
+009062-0,318i Cabrio 1.8 16V,BMW
+009001-8,318i/iA 1.8 16V,BMW
+009061-1,318i/iA Compact 1.8 16V,BMW
+009155-3,318iA 2.0 16V 136cv 5p,BMW
+009002-6,318iS/ISA 1.9 16V,BMW
+009003-4,318Ti Compact Mec,BMW
+009060-3,318Ti/TiA Compact 1.9 16V,BMW
+009038-7,320i,BMW
+009039-5,320iA,BMW
+009213-4,320iA 2.0 TB M Sport A.Flex/M.Sport 4p,BMW
+009164-2,320iA 2.0 Turbo/ActiveFlex 16V/GP 4p,BMW
+009185-5,320iA GT Sport 2.0 Turbo 16V 184cv 5p,BMW
+009165-0,320iA Modern/Sport TB 2.0/A.Flex/GP 4p,BMW
+009057-3,323Ci Coupê,BMW
+009058-1,323CiA Coupê,BMW
+009063-8,323i 2.5 24V,BMW
+009040-9,323i Confort,BMW
+009083-2,323i Sport,BMW
+009030-1,323i Touring,BMW
+009042-5,323i/iA Exclusive,BMW
+009064-6,323iA 2.5 24V,BMW
+009041-7,323iA Confort,BMW
+009054-9,323iA Entry Sedan,BMW
+009043-3,323iA Sport,BMW
+009056-5,323iA Top Sedan,BMW
+009044-1,323iA Touring,BMW
+009031-0,323Ti Compact,BMW
+009032-8,323Ti Compact Sport,BMW
+009033-6,323TiA Compact Top,BMW
+009004-2,325i,BMW
+009005-0,325i/iA Cabrio,BMW
+009036-0,325iA,BMW
+009094-8,325iA 2.5 24V Protection,BMW
+009091-3,325iA Coupé 2.5 24V 2p,BMW
+009112-0,325iA Touring,BMW
+009066-2,328i Exclusive 2.8 24V,BMW
+009034-4,328i Touring/Sport,BMW
+009006-9,328i/iA (modelo antigo),BMW
+039002-0,Buggy W. Turing/Luxo/M-11 Absolut 1.6 8V,BRM
+039001-1,Buggy/M-8/M-8 Long 1.6,BRM
+062001-7,Buggy IV e V,Bugre
+062002-5,Buggy VII/VII BIG/VII Flex,Bugre
+094001-1,Stark Mountaim 2.3 AWD TDI Diesel 3p,CAB-Motors
+094002-0,Stark Superação 2.3 AWD 2.3 TDI Die. 3p,CAB-Motors
+041001-2,Deville/Eldorado 4.9,Cadillac
+041002-0,Seville 4.6,Cadillac
+093003-2,ARRIZO 6 PRO 1.5 Turbo Flex Aut.,Caoa-Chery
+093012-1,ARRIZO 6 PRO 1.5 Turbo (Híbrido),Caoa-Chery
+093007-5,iCar EQ1 TECH (Elétrico),Caoa-Chery
+093001-6,Tiggo 3X Plus 1.0 Turbo Flex Aut.,Caoa-Chery
+093002-4,Tiggo 3X Pro 1.0 Turbo Flex Aut.,Caoa-Chery
+093008-3,Tiggo 5X PRO 1.5 Turbo (Híbrido),Caoa-Chery
+093005-9,Tiggo 5X PRO 1.5 Turbo Flex Aut.,Caoa-Chery
+093015-6,Tiggo 5X PRO Max Drive1.5 TB (Híbrido),Caoa-Chery
+093014-8,Tiggo 5X SPORT 1.5 Turbo Flex Aut.,Caoa-Chery
+093009-1,Tiggo 7 PRO 1.5 Turbo (Híbrido),Caoa-Chery
+093004-0,Tiggo 7 Pro 1.6 Turbo 16V Aut.,Caoa-Chery
+093016-4,Tiggo 7 Pro Max Drive 1.5 TB (Hibrido),Caoa-Chery
+093011-3,Tiggo 7 Pro Max Drive 1.6 Turbo 16V Aut.,Caoa-Chery
+093006-7,Tiggo 8 FOUNDER S EDITION 1.6 TGDi Aut.,Caoa-Chery
+093013-0,Tiggo 8 Max Drive 1.6 Turbo Aut.,Caoa-Chery
+093010-5,Tiggo 8 PRO 1.5 Turbo (Híbrido),Caoa-Chery
+042001-8,Javali 3.0 4x4 Diesel,CBT-Jipe
+064002-6,Cargo 1.0 8V 53cv (Pick-Up),Chana
+064004-2,Cargo CD 1.0 8V 53cv (Pick-Up),Chana
+064003-4,Cargo CE 1.0 8V 53cv (Pick-Up),Chana
+064001-8,Family 1.0 8V 53cv (Perua),Chana
+064005-0,Utility 1.0 8V 53cv (Furgão),Chana
+081004-5,MINI STAR CD 1.0 8V 53cv (Pick-Up),Changan
+081003-7,MINI STAR CE 1.0 8V 53cv (Pick-Up),Changan
+081001-0,MINI STAR CS 1.0 8V 53cv (Pick-Up),Changan
+081002-9,MINI STAR CSB 1.0 8V 53cv (Pick-Up Báu),Changan
+081006-1,MINI STAR Family 1.0 8V 53cv (MiniVan),Changan
+081005-3,MINI STAR Utility 1.0 8V 53cv (Furgão),Changan
+073026-2,ARRIZO 5 RT 1.5 Turbo Flex Aut.,Chery
+073027-0,ARRIZO 5 RTS 1.5 Turbo Flex Aut.,Chery
+073020-3,ARRIZO 5 RX 1.5 16V Turbo Flex Aut.,Chery
+073031-9,ARRIZO 5 RXS 1.5 Turbo Flex Aut.,Chery
+073021-1,ARRIZO 5 RXT 1.5 16V Turbo Flex Aut.,Chery
+073032-7,ARRIZO 5e (Elétrico),Chery
+073028-9,ARRIZO 6 GSX 1.5 Turbo Flex Aut.,Chery
+073007-6,Celer Hatch 1.5 16V Flex 5p,Chery
+073012-2,Celer Hatch ACT 1.5 16V Flex 5p,Chery
+073008-4,Celer Sedan 1.5 16V Flex 5p,Chery
+073013-0,Celer Sedan ACT 1.5 16V Flex 5p,Chery
+073003-3,CIELO 1.6 16V 119cv 5p,Chery
+073004-1,CIELO Sedan 1.6 16V 119cv 4p,Chery
+073002-5,Face 1.3 16V/1.3 16V Flex.Mec.,Chery
+073014-9,QQ 1.0 ACT FL 12V/1.0 12V Flex 5p,Chery
+073010-6,QQ 1.0 ACT 12V 69cv 5p,Chery
+073011-4,QQ 1.0 Look FL 12V/1.0 12V Flex 5p,Chery
+073015-7,QQ 1.0 SMILE 12V Flex 5p,Chery
+073005-0,QQ 1.1/1.0 12V 69cv 5p,Chery
+073006-8,S-18 1.3 16V Flex Mec. 5p,Chery
+073018-1,Tiggo 2 ACT 1.5 16V Flex Aut.5p,Chery
+073016-5,Tiggo 2 ACT 1.5 16V Flex Mec. 5p,Chery
+073030-0,Tiggo 2 EX 1.5 16V Flex Aut. 5p,Chery
+073019-0,Tiggo 2 Look 1.5 16V Flex Aut.5p,Chery
+073017-3,Tiggo 2 Look 1.5 16V Flex Mec. 5p,Chery
+073033-5,Tiggo 2 SMILE 1.5 16V Flex Aut.,Chery
+073009-2,Tiggo 2.0 16V Aut. 5p,Chery
+073001-7,Tiggo 2.0 16V Mec. 5p,Chery
+073023-8,Tiggo 5X T 1.5 16V Turbo Flex Aut.,Chery
+073022-0,Tiggo 5X TXS 1.5 16V Turbo Flex Aut.,Chery
+073024-6,Tiggo 7 T 1.5 16V Turbo Flex Aut.,Chery
+073025-4,Tiggo 7 TXS 1.5 16V Turbo Flex Aut.,Chery
+073029-7,Tiggo 8 TXS 1.6 16V TGDi Aut.,Chery
+004113-0,A-10 2.5/4.1,GM---CHEVROLET
+004114-9,A-10 De Luxe 2.5/4.1,GM---CHEVROLET
+004126-2,A-20 Custom Std. CD/ De Luxe CD,GM---CHEVROLET
+004024-0,A-20 Custom/ C-20 Luxe 4.1,GM---CHEVROLET
+004023-1,A-20 Custom/ C-20 S 4.1,GM---CHEVROLET
+004362-1,AGILE LT 1.4 MPFI 8V FlexPower 5p,GM---CHEVROLET
+004363-0,AGILE LTZ 1.4 MPFI 8V FlexPower 5p,GM---CHEVROLET
+004427-0,AGILE LTZ EASYTRONIC 1.4 8V FlexPower 5p,GM---CHEVROLET
+004446-6,AGILE LTZ EFFECT 1.4 8V FlexPower 5p Mec,GM---CHEVROLET
+004447-4,AGILE LTZ EFFECT EASYTR.1.4 8V FlexP. 5p,GM---CHEVROLET
+004382-6,AGILE LTZ WI-FI 1.4 8V FlexPower 5p,GM---CHEVROLET
+004232-3,Astra 2.0 8V/ CD 2.0 8V Hatchback 5p Aut,GM---CHEVROLET
+004231-5,Astra 2.0 8V/ CD 2.0 8V Hatchback 5p Mec,GM---CHEVROLET
+004223-4,Astra 2.0/ CD 2.0 8V 3p Aut.,GM---CHEVROLET
+004169-6,Astra 2.0/ CD/ GLS 2.0 MPFI 16V 3p,GM---CHEVROLET
+004082-7,Astra 2.0/ CD/ Sunny/ GLS 2.0 8V 3p,GM---CHEVROLET
+004194-7,Astra 500 Sedan 2.0 MPFI 16V 4p,GM---CHEVROLET
+004330-3,Astra Advant. 2.0 MPFI 8V FlexP. 5p Aut.,GM---CHEVROLET
+004328-1,Astra Advantage 2.0 MPFI 8V FlexPower 5p,GM---CHEVROLET
+004312-5,Astra Advantage 2.0 MPFI FlexPower 8V 3p,GM---CHEVROLET
+004252-8,Astra Comfort 2.0 MPFI FlexPower 8V 3p,GM---CHEVROLET
+004254-4,Astra Comfort 2.0 MPFI FlexPower 8V 5p,GM---CHEVROLET
+004256-0,Astra Eleg. 2.0 MPFI FlexPower 8V 5p Aut,GM---CHEVROLET
+004253-6,Astra Elegance 2.0 MPFI FlexPower 8V 3p,GM---CHEVROLET
+004255-2,Astra Elegance 2.0 MPFI FlexPower 8V 5p,GM---CHEVROLET
+004310-9,Astra Elite 2.0 MPFI Flex Pow. 8V 5p Aut,GM---CHEVROLET
+004257-9,Astra Elite 2.0 MPFI FlexPower 8V 5p Mec,GM---CHEVROLET
+004081-9,Astra GL 1.8 MPFI 3p,GM---CHEVROLET
+004120-3,Astra GL Milenium 1.8 MPFI 4p,GM---CHEVROLET
+004072-0,Astra GLS 2.0 MPFI,GM---CHEVROLET
+004073-8,Astra GLS 2.0 MPFI SW,GM---CHEVROLET
+004230-7,Astra GSi 2.0 16V 136cv Hatchback 5p,GM---CHEVROLET
+004195-5,Astra S.Sport 2.0 F.Pow. 5p/Sport 2.0 3p,GM---CHEVROLET
+004329-0,Astra Sed. Advant. 2.0 8V MPFI FlexP. 4p,GM---CHEVROLET
+004331-1,Astra Sed.Advan. 2.0 8V MPFI FlexP. Aut.,GM---CHEVROLET
+004258-7,Astra Sed.Comf. 2.0 MPFI FlexPower 8V 4p,GM---CHEVROLET
+004313-3,Astra Sed.Comf.2.0 MPFI MultiPower 8V 4p,GM---CHEVROLET
+004260-9,Astra Sed.Eleg. 2.0 MPFI FlexP.8V Aut.,GM---CHEVROLET
+004259-5,Astra Sed.Eleg.2.0 MPFI FlexPower 8V 4p,GM---CHEVROLET
+004314-1,Astra Sed.Eleg.2.0 MPFI MultiPower 8V 4p,GM---CHEVROLET
+004262-5,Astra Sed.Elite 2.0 MPFI FlexP.8V Aut.,GM---CHEVROLET
+004261-7,Astra Sed.Elite 2.0 MPFI FlexPower 8V 4p,GM---CHEVROLET
+004216-1,Astra Sedan 1.8 MPFI 8V 4p,GM---CHEVROLET
+004215-3,Astra Sedan 2.0/ CD 2.0 MPFI 8V 4p Aut.,GM---CHEVROLET
+004168-8,Astra Sedan 2.0/CD/ Expres.GLS 2.0 8V 4p,GM---CHEVROLET
+004083-5,Astra Sedan 2.0/CD/ GLS/ Adv. 2.0 16V 4p,GM---CHEVROLET
+004263-3,Astra Sedan Comfort 1.8 MPFI 8V 4p,GM---CHEVROLET
+004084-3,Astra Sedan GL 1.8 MPFI 4p,GM---CHEVROLET
+004158-0,Blazer Jimmy 4.3 V6,GM---CHEVROLET
+004159-9,Blazer S-10 4.3 V6,GM---CHEVROLET
+004160-2,Blazer SS-10 4.3 V6,GM---CHEVROLET
+004545-4,BOLT EUV Premier 203cv (Elétrico),GM---CHEVROLET
+004520-9,BOLT EV Premier 203cv (Elétrico),GM---CHEVROLET
+004026-6,Bonanza S / Luxe 4.0 Diesel Turbo,GM---CHEVROLET
+004025-8,Bonanza S / Luxe 4.1,GM---CHEVROLET
+004183-1,Brasinca Blazer CD 4.0 Diesel,GM---CHEVROLET
+004117-3,Brasinca Blazer CD 4.1,GM---CHEVROLET
+004115-7,C-10 2.5/4.1,GM---CHEVROLET
+004127-0,C-10 CD 2.5/ 4.1,GM---CHEVROLET
+004116-5,C-10 De Luxe 2.5/4.1,GM---CHEVROLET
+010029-3,300 C 3.5 V6 249cv,Chrysler
+010033-1,300 C 3.6 V6 Aut.,Chrysler
+010024-2,300 C 5.7 V8 16V 340cv Aut.,Chrysler
+010027-7,300 C SRT8 6.1 V8 16V 431cv Aut,Chrysler
+010026-9,300 C Touring 5.7 V8 16V 340cv Aut.,Chrysler
+010014-5,300 M 3.5,Chrysler
+010008-0,Caravan LE 3.3,Chrysler
+010023-4,Caravan LX 3.3 V6 182cv,Chrysler
+010009-9,Caravan LX 3.8,Chrysler
+010001-3,Caravan SE 2.4/3.3,Chrysler
+010015-3,Cirrus LXi 2.5 V6 24V,Chrysler
+010007-2,Grand Caravan LE 3.3 Aut,Chrysler
+010021-8,Grand Caravan Limited 3.3 V6 12V 182cv,Chrysler
+010010-2,Grand Caravan LX 3.8,Chrysler
+010016-1,Grand Caravan SE 3.3 V6,Chrysler
+010017-0,LE Baron 3.0 V6,Chrysler
+010018-8,LE Baron 3.0 V6 Conv.,Chrysler
+010011-0,Neon LE 1.8,Chrysler
+010002-1,Neon LE/Highline 2.0,Chrysler
+010012-9,Neon Sport 1.8/2.0,Chrysler
+010028-5,PT Cruiser Cabrio 2.4 16V 143cv 2p,Chrysler
+010025-0,PT Cruiser Classic 2.4 16V 143cv 4p,Chrysler
+010019-6,PT Cruiser Limited 2.0 16V 4p,Chrysler
+010022-6,PT Cruiser Limited 2.4 16V 143cv 4p,Chrysler
+010031-5,PT Cruiser Touring DEC. EDITION 2.4 16V,Chrysler
+010020-0,Sebring LX 2.7 V6 24V 204cv,Chrysler
+010003-0,Stratus LE 2.0,Chrysler
+010004-8,Stratus LX 2.0 Mec,Chrysler
+010005-6,Stratus LX 2.5 Aut,Chrysler
+010006-4,Stratus LX 2.5 Conversível Aut,Chrysler
+010030-7,TOWN & COUNTRY Limited 3.8 /3.6 V6 Aut.,Chrysler
+010032-3,TOWN & COUNTRY Touring 3.6 V6 Aut.,Chrysler
+010013-7,Vision 3.5 24V,Chrysler
+011205-4,AIRCROSS 100 Anos 1.6 Flex 16V Aut.,Citroën
+011184-8,AIRCROSS BUSINESS 1.6 Flex 16V 5p Mec.,Citroën
+011126-0,AIRCROSS Exc. ATACA. 1.6 Flex 16V 5p Aut,Citroën
+011122-8,AIRCROSS Exc. ATACA. 1.6 Flex 16V 5p Mec,Citroën
+011109-0,AIRCROSS Exclusive 1.6 Flex 16V 5p Aut.,Citroën
+011103-1,AIRCROSS Exclusive 1.6 Flex 16V 5p Mec.,Citroën
+011164-3,AIRCROSS Feel 1.6 Flex 16V 5p Aut.,Citroën
+011165-1,AIRCROSS Feel 1.6 Flex 16V 5p Mec.,Citroën
+011101-5,AIRCROSS GL 1.6 Flex 16V 5p Mec.,Citroën
+011108-2,AIRCROSS GLX 1.6 Flex 16V 5p Aut.,Citroën
+011102-3,AIRCROSS GLX 1.6 Flex 16V 5p Mec.,Citroën
+011124-4,AIRCROSS GLX ATACAMA 1.6 Flex 16V 5p Aut,Citroën
+011123-6,AIRCROSS GLX ATACAMA 1.6 Flex 16V 5p Mec,Citroën
+011162-7,AIRCROSS Live 1.5 Flex 8V 5p Mec.,Citroën
+011163-5,AIRCROSS Live 1.6 Flex 16V 5p Aut.,Citroën
+011180-5,AIRCROSS Live 1.6 Flex 16V 5p Mec.,Citroën
+011191-0,AIRCROSS Live Bus. 1.6 Flex 5p Aut.,Citroën
+011179-1,AIRCROSS SALOMON 1.5 Flex 8V 5p Mec.,Citroën
+011178-3,AIRCROSS SALOMON 1.6 Flex 16V 5p Aut.,Citroën
+011153-8,AIRCROSS SALOMON EXCLUSIVE 1.6 Flex Aut.,Citroën
+011152-0,AIRCROSS SALOMON EXCLUSIVE 1.6 Flex Mec.,Citroën
+011150-3,AIRCROSS SALOMON TENDANCE 1.6 Flex Aut.,Citroën
+011151-1,AIRCROSS SALOMON TENDANCE 1.6 Flex Mec.,Citroën
+011166-0,AIRCROSS Shine 1.6 Flex 16V 5p Aut.,Citroën
+011161-9,AIRCROSS Start 1.5 Flex 8V 5p Mec.,Citroën
+011182-1,AIRCROSS Start 1.6 Flex 16V 5p Mec.,Citroën
+011143-0,AIRCROSS TENDANCE 1.6 Flex 16V 5p Aut.,Citroën
+011144-9,AIRCROSS TENDANCE 1.6 Flex 16V 5p Mec.,Citroën
+011001-9,AX GTi,Citroën
+011194-5,Berlingo Furgão 1.6 16V Flex 5P,Citroën
+011078-7,Berlingo MultSpace GLX 1.6 16V 110cv 4p,Citroën
+011026-4,Berlingo MultSpace GLX 1.8i 3p,Citroën
+011033-7,Berlingo MultSpace GLX 1.8i 4p,Citroën
+011002-7,BX 1.6S 16V,Citroën
+011039-6,BX GTi 1.9,Citroën
+011207-0,C3 100 Anos 1.6 16V Flex Aut.,Citroën
+011145-7,C3 Attra/Origine Pack 1.5 Flex 8V 5p Mec,Citroën
+011181-3,C3 Attraction 1.6 Flex 16V 5p Aut.,Citroën
+011170-8,C3 Attraction Pure Tech 1.2 Flex 12V Mec,Citroën
+011119-8,C3 Excl. 1.6 VTi Flex Start 16V 5p Aut.,Citroën
+011118-0,C3 Excl. 1.6 VTi Flex Start 16V 5p Mec.,Citroën
+011091-4,C3 Excl./Excl.Solar./Sonora 1.6 Flex Aut,Citroën
+011071-0,C3 Exclus./Excl.Solaris 1.6 Flex 16V Mec,Citroën
+011083-3,C3 Exclusive 1.4 Flex 8V 5p,Citroën
+011142-2,C3 Exclusive 1.5 Flex 8V 5p Mec.,Citroën
+011192-9,C3 Exclusive Bus. 1.6 Flex 5p Aut.,Citroën
+011224-0,C3 Feel 1.0 Flex 6V 5p Mec.,Citroën
+011225-9,C3 Feel 1.6 Flex 16V 5p Mec.,Citroën
+011226-7,C3 Feel Pack 1.6 Flex 16V 5p Aut.,Citroën
+011227-5,C3 First Edition 1.0 Flex 6V 5p Mec.,Citroën
+011228-3,C3 First Edition 1.6 Flex 16V 5p Aut.,Citroën
+011072-8,C3 GLX 1.4/ GLX Sonora 1.4 Flex 8V 5p,Citroën
+011090-6,C3 GLX 1.6 Flex 16V 5p Aut.,Citroën
+011070-1,C3 GLX 1.6/ 1.6 Flex 16V 5p,Citroën
+011222-4,C3 Live 1.0 Flex 6V 5p Mec.,Citroën
+011223-2,C3 Live Pack 1.0 Flex 6V 5p Mec.,Citroën
+011076-0,C3 Ocimar Versolato 1.6 16V 110cv 5p,Citroën
+011116-3,C3 Origine 1.5 Flex 8V 5p Mec.,Citroën
+011171-6,C3 Origine Pure Tech 1.2 Flex 12V Mec,Citroën
+011111-2,C3 Picasso Excl. 1.6 Flex 16V 5p Aut.,Citroën
+059001-0,CL-244 2.8 132cv 4x4 TB Int. Diesel,Cross-Lander
+059002-9,CL-330 2.8 132cv 4x4 TB Int. Diesel,Cross-Lander
+097001-8,Buggy SKY 1.6 Flex 16V Mec.,D2D
+097002-6,Buggy SKY GT 1.6 Flex 16V Mec.,D2D
+030017-9,Espero 2.0,Daewoo
+030001-2,Espero CD / DLX 2.0,Daewoo
+030010-1,Lanos Hatch SX 1.6 16V,Daewoo
+030005-5,Lanos SX 1.6 16V,Daewoo
+030009-8,Lanos SX 1.6 16V Aut.,Daewoo
+030012-8,Leganza CDX 2.0 16V Aut.,Daewoo
+030006-3,Leganza CDX 2.0 16V Mec.,Daewoo
+030013-6,Nubira CDX 2.0 16V Aut.,Daewoo
+030007-1,Nubira CDX 2.0 16V Mec.,Daewoo
+030014-4,Nubira SW CDX 2.0 16V Aut.,Daewoo
+030008-0,Nubira SW CDX 2.0 16V Mec.,Daewoo
+030002-0,Prince Ace 2.0,Daewoo
+030011-0,Racer GTi 1.5 16V,Daewoo
+030004-7,Super Salon Ace,Daewoo
+030003-9,Tico,Daewoo
+012012-0,Applause 1.6 16V,Daihatsu
+012011-1,Applause DLX 1.6 16V,Daihatsu
+012015-4,Charade CX/TS 1.0,Daihatsu
+012006-5,Charade Sedan 1.3i 16V,Daihatsu
+012001-4,Charade Sedan 1.5/DLX 1.3,Daihatsu
+012002-2,Charade TS/TSi 1.3/LSi 1.5 16V,Daihatsu
+012010-3,Charade TX 1.3 16V,Daihatsu
+012013-8,Cuore 0/TS0 85i,Daihatsu
+012003-0,Cuore CS/CSL,Daihatsu
+012004-9,Cuore TS/TSL,Daihatsu
+012009-0,Feroza DX 1.6 16V,Daihatsu
+012005-7,Feroza SX 1.6i 16V,Daihatsu
+012007-3,Gran Move 1.5/1.6 16V,Daihatsu
+012014-6,Move Van,Daihatsu
+012008-1,Terios 1.3 16V,Daihatsu
+013010-9,Avenger ES 2.0/2.5 16V,Dodge
+013004-4,Dakota 2.5,Dodge
+013013-3,Dakota Club 2.5,Dodge
+013015-0,Dakota Durango 5.9 4x4 V8,Dodge
+013016-8,Dakota Durango SLT 5.2 4x4 V8,Dodge
+013018-4,Dakota RT 5.2 Aut.,Dodge
+013019-2,Dakota RT 5.2 CE Aut.,Dodge
+013014-1,Dakota Sport 2.5 4x4,Dodge
+013022-2,Dakota Sport 2.5 CD Diesel,Dodge
+013006-0,Dakota Sport 2.5 Diesel,Dodge
+013005-2,Dakota Sport 3.9 V6,Dodge
+013021-4,Dakota Sport 3.9 V6 CD Aut.,Dodge
+013020-6,Dakota Sport 3.9 V6 CD Mec.,Dodge
+013011-7,Dakota Sport 5.2 V8,Dodge
+013023-0,Dakota Sport 5.2 V8 CD Aut.,Dodge
+013008-7,Dakota Sport CE 2.5 Diesel,Dodge
+013007-9,Dakota Sport CE 3.9 V6,Dodge
+013034-6,Durango Citadel 3.6 24V 4x4 Aut.,Dodge
+013035-4,Durango Crew 3.6 24V 4x4 Aut.,Dodge
+013038-9,Durango Limited 3.6 24V 4x4 Aut.,Dodge
+013017-6,Intrepid 3.3 V6,Dodge
+013037-0,JOURNEY Crossroad 3.6 V6 Aut.,Dodge
+013031-1,JOURNEY RT 3.6 V6 Aut.,Dodge
+013029-0,JOURNEY RT 2.7 V6 185cv Aut.,Dodge
+013036-2,JOURNEY RT 3.6 AWD V6 Aut.,Dodge
+013030-3,JOURNEY SE 2.7 V6 185cv Aut.,Dodge
+013027-3,JOURNEY SXT 2.7 V6 185cv Aut.,Dodge
+013032-0,JOURNEY SXT 3.6 V6 Aut.,Dodge
+013024-9,Ram 2500 H.DUTY 5.9 SLT 24V CD 4x4 Dies.,Dodge
+013025-7,Ram 2500 H.DUTY 5.9 SLT TDI CS 4x4 Dies.,Dodge
+013033-8,Ram 2500 LARAMIE 6.7 TDI CD 4x4 Dies,Dodge
+013028-1,Ram 2500 TROPIVAN 5.9 SLT Exec.TDI Dies.,Dodge
+013026-5,Ram 2500 TROPIVAN 5.9 SLT TDI 4x4 Dies.,Dodge
+013003-6,Ram Laramie 5.9 V8,Dodge
+013002-8,Ram Laramie/SLT 5.2 V8,Dodge
+013001-0,Ram Sport 5.9 V8,Dodge
+013009-5,Stealth 3.0 MPI,Dodge
+066012-4,K01 Pick-up CS 1.0 8V 2p,Effa
+066013-2,K02 Pick-up CD 1.0 8V 4p,Effa
+066001-9,M-100 1.0 8V 5p,Effa
+066011-6,Plutus 3.2 8V 4x2 CD Turbo Diesel,Effa
+066010-8,Start Picape CD 1.0 8V 5p,Effa
+066008-6,Start Picape L 1.0 8V 2p,Effa
+066009-4,Start Van 1.0 8V 4p,Effa
+066002-7,ULC FURGÃO 1.0 8V 5p,Effa
+066004-3,ULC PICAPE 1.0 8V 2p,Effa
+066007-8,ULC PICAPE CD 1.0 8V 4p,Effa
+066006-0,ULC PICAPE Longa 1.0 8V 2p,Effa
+066005-1,ULC PICAPE Longa Bau 1.0 8V 2p,Effa
+066003-5,ULC VAN 1.0 8V 5p,Effa
+066014-0,V21 Pick-up CS 1.3 16V 2p,Effa
+066015-9,V22 Pick-up CD 1.3 16V 4p,Effa
+066016-7,V25 Furgão 1.3 16V 5p,Effa
+043001-3,Engesa 4x4 2.5/4.1,Engesa
+043002-1,Engesa 4x4 4.0 Diesel,Engesa
+044001-9,Camper 2.5/GL/GLS/Master 4.1,Envemo
+044003-5,Camper 4x4 2.5 Diesel,Envemo
+044002-7,Camper GL/GLS 4x4 4.0 Diesel,Envemo
+044004-3,Master 4.0 Diesel,Envemo
+031054-9,296 GTB (Hibrido),Ferrari
+031055-7,296 GTS (Híbrido),Ferrari
+031014-0,348 GTS 3.4,Ferrari
+031013-1,348 Spider 3.4,Ferrari
+031008-5,348 TS/TB 3.4,Ferrari
+031001-8,355 Berlinetta,Ferrari
+031002-6,355 Berlinetta F1,Ferrari
+031009-3,355 GTS,Ferrari
+031010-7,355 GTS F1,Ferrari
+031015-8,355 GTS Spider,Ferrari
+031016-6,355 GTS Targa,Ferrari
+031004-2,355 Spider F1,Ferrari
+031024-7,360 Challenge Stradale,Ferrari
+031011-5,360 Modena,Ferrari
+031012-3,360 Modena F1,Ferrari
+031021-2,360 Spider 400cv,Ferrari
+031022-0,360 Spider F1 400cv,Ferrari
+031005-0,456 GT,Ferrari
+031006-9,456 GTA,Ferrari
+031019-0,456 M-GT 5.5 V12,Ferrari
+031040-9,458 Speciale A,Ferrari
+031037-9,488 GTB 3.9 V8 670cv,Ferrari
+031046-8,488 Pista 3.9 V8 720cv,Ferrari
+031045-0,488 Pista Spider 3.9 V8 720cv,Ferrari
+031039-5,488 Spider 3.9 V8 670cv,Ferrari
+031007-7,550 Maranello,Ferrari
+031023-9,575M Maranello F1 V12 515cv,Ferrari
+031026-3,612 Scaglietti F1 V12 540cv,Ferrari
+031050-6,812 GTS 6.5 V12 800cv,Ferrari
+031042-5,812 SUPERFAST V12 800cv,Ferrari
+031036-0,California 3.9 Turbo F1 V8 560cv,Ferrari
+031030-1,California F1 V8 460cv/ California 30,Ferrari
+031034-4,F12 Berlinetta 740cv,Ferrari
+031038-7,F12 TDF 780cv,Ferrari
+031025-5,F430 F1,Ferrari
+031029-8,F430 SCUDERIA F1,Ferrari
+031027-1,F430 Spider F1,Ferrari
+031031-0,F458 Italia F1 4.5 V8 570cv,Ferrari
+031035-2,F458 Speciale F1 4.5 V8,Ferrari
+031033-6,F458 Spider F1 4.5 V8 570cv,Ferrari
+031028-0,F599 GTB Fiorano F1 6.0 V12 620cv,Ferrari
+031048-4,F8 Spider 3.9 V8 Bi-Turbo 720cv,Ferrari
+031047-6,F8 TRIBUTO 3.9 V8 720cv,Ferrari
+031032-8,FF F1 6.3 V12 660cv,Ferrari
+031041-7,GTC4 LUSSO 6.3 V12 690cv,Ferrari
+031043-3,GTC4 LUSSO T V8 610cv,Ferrari
+031044-1,PORTOFINO 3.9 V8 600cv,Ferrari
+031052-2,PORTOFINO M 3.9 V8 620cv,Ferrari
+031051-4,Roma 3.9 V8 620cv,Ferrari
+031053-0,SF 90 SPIDER 4.0 V8 Bi-Turbo (Híbrido),Ferrari
+031049-2,SF 90 STRADALE 4.0 V8 Bi-Turbo (Híbrido),Ferrari
+001124-0,147 C/ CL,Fiat
+001138-0,147 Furgão (todos),Fiat
+001123-1,147 Pick-Up (todas),Fiat
+001429-0,500 ABARTH MULTIAIR 1.4 TB 16V 3p,Fiat
+001420-6,500 Cabrio Dualogic Flex 1.4 8V,Fiat
+001421-4,500 Cabrio Flex 1.4 8V Mec.,Fiat
+001392-7,500 Cabrio/500 Coupe Gucci/Flex 1.4 Aut.,Fiat
+001362-5,500 Cult 1.4 Flex 8V EVO Dualogic,Fiat
+001361-7,500 Cult 1.4 Flex 8V EVO Mec.,Fiat
+001296-3,500 LOUNGE 1.4 16V 100cv Mec.,Fiat
+001297-1,500 LOUNGE 1.4 16V 100cv Dualogic,Fiat
+001360-9,500 Lounge Air 1.4/ 1.4 Flex 16V Aut.,Fiat
+001295-5,500 SPORT 1.4 16V 100cv Dualogic,Fiat
+001290-4,500 SPORT 1.4 16V 100cv Mec.,Fiat
+001359-5,500 Sport Air 1.4 16V/1.4 Flex 16V Aut.,Fiat
+001358-7,500 Sport Air 1.4 16V/1.4 Flex Mec.,Fiat
+001541-5,500e ICON (Elétrico),Fiat
+001509-1,ARGO 1.0 6V Flex.,Fiat
+001494-0,ARGO DRIVE 1.0 6V Flex,Fiat
+001493-1,ARGO DRIVE 1.3 8V Flex,Fiat
+001561-0,ARGO DRIVE 1.3 8V Flex Aut.,Fiat
+001492-3,ARGO DRIVE GSR 1.3 8V Flex,Fiat
+001540-7,ARGO DRIVE S-DESIGN 1.3 8V Flex,Fiat
+001488-5,ARGO HGT 1.8 16V Flex Aut.,Fiat
+001490-7,ARGO HGT 1.8 16V Flex Mec.,Fiat
+001489-3,ARGO PRECISION 1.8 16V Flex Aut.,Fiat
+001491-5,ARGO PRECISION 1.8 16V Flex Mec.,Fiat
+001519-9,ARGO TREKKING 1.3 8V Flex,Fiat
+001562-8,ARGO TREKKING 1.3 8V Flex Aut.,Fiat
+001524-5,ARGO TREKKING 1.8 16V Flex Aut.,Fiat
+001110-0,Brava ELX 1.6 16V 4p,Fiat
+001140-1,Brava HGT 1.8 mpi 16V 4p,Fiat
+001109-6,Brava SX 1.6 16V 4p,Fiat
+001339-0,Bravo ABSOLUTE 1.8 Flex 16V 5p,Fiat
+001340-4,Bravo ABSOLUTE Dualogic 1.8 Flex 16V 5p,Fiat
+001435-4,Bravo BlackMotion 1.8 Dualogic Flex 5p,Fiat
+001434-6,Bravo BlackMotion 1.8 Flex 16v 5p,Fiat
+001337-4,Bravo ESSENCE 1.8 Flex 16V 5p,Fiat
+001338-2,Bravo ESSENCE Dualogic 1.8 Flex 16V 5p,Fiat
+001385-4,Bravo SPORTING 1.8 Dualogic Flex 16V 5p,Fiat
+001384-6,Bravo SPORTING 1.8 Flex 16V 5p,Fiat
+001127-4,Bravo SX 1.6,Fiat
+001356-0,Bravo T-JET 1.4 16V Turbo 5p,Fiat
+001403-6,Bravo WOLVERINE 1.8 Dualogic Flex 16V 5p,Fiat
+001402-8,Bravo WOLVERINE 1.8 Flex 16V 5p,Fiat
+001128-2,Cinquecento 0.7,Fiat
+001057-0,Coupe 16V,Fiat
+001552-0,CRONOS 1.0 6V Flex,Fiat
+001506-7,CRONOS 1.3 8V Flex,Fiat
+001523-7,CRONOS 1.8 16V Flex Aut.,Fiat
+001553-9,CRONOS DRIVE 1.0 6V Flex,Fiat
+001505-9,CRONOS DRIVE 1.3 8V Flex,Fiat
+001554-7,CRONOS DRIVE 1.3 8V Flex Aut.,Fiat
+001517-2,CRONOS DRIVE 1.8 16V Flex Aut.,Fiat
+001504-0,CRONOS DRIVE GSR 1.3 8V Flex,Fiat
+001522-9,CRONOS HGT 1.8 16V Flex Aut.,Fiat
+001555-5,CRONOS PRECISION 1.3 8V Flex Aut.,Fiat
+001502-4,CRONOS PRECISION 1.8 16V Flex Aut.,Fiat
+001503-2,CRONOS PRECISION 1.8 16V Flex Mec.,Fiat
+001300-5,Doblo 1.4 mpi Fire Flex 8V 4p,Fiat
+067005-7,Buggy Off Road 1.6 8V,Fibravan
+067004-9,Buggy Off Road 1.8 8V,Fibravan
+067001-4,Buggy Plus 1.6 8V,Fibravan
+067003-0,Buggy Vip 1.6 8V Total Flex,Fibravan
+067002-2,Buggy Vip 1.8 8V,Fibravan
+003118-6,Aerostar Mini-Van 3.8,Ford
+003152-6,Aspire 1.3,Ford
+003021-0,Belina GL 1.8 / 1.6,Ford
+003020-1,Belina L 1.8/ 1.6,Ford
+003481-9,Bronco Sport Wildtrak 2.0 Tb 16V AWD Aut,Ford
+003119-4,Club Wagon V8,Ford
+003120-8,Club Wagon XLT 4.9 V6,Ford
+003121-6,Contour SE/ GL/ LX 2.0 16V,Ford
+003122-4,Contour SE/GL/ LX 2.5 24V,Ford
+003129-1,Corcel II GL/GT,Ford
+003128-3,Corcel II L,Ford
+003001-5,Courier 1.3i/Furgão,Ford
+003139-9,Courier 1.6 L/ 1.6 Flex,Ford
+003002-3,Courier CLX 1.4i 16V,Ford
+003003-1,Courier Si 1.4i 16V,Ford
+003231-0,Courier Sport 1.6 8v,Ford
+003312-0,Courier Van 1.6/ 1.6 Flex 8V (Carga),Ford
+003140-2,Courier XL/XL-RS 1.6/ XL 1.6 Flex,Ford
+003153-4,Crown Victoria LX 4.6,Ford
+003135-6,Del Rey Belina Ghia,Ford
+003133-0,Del Rey Belina GL,Ford
+003134-8,Del Rey Belina GLX,Ford
+003132-1,Del Rey Belina L,Ford
+003025-2,Del Rey Ghia 1.8 / 1.6 2p e 4p,Ford
+003024-4,Del Rey GLX 1.6/1.8 / GL 1.6/1.8 2p e 4p,Ford
+003023-6,Del Rey L 1.8 / 1.6 2p e 4p,Ford
+003472-0,EcoSport 100 Anos 1.5 Flex 5p Aut.,Ford
+003285-9,EcoSport 4WD 2.0/ 2.0 Flex 16V 5p,Ford
+003438-0,EcoSport FREESTYLE 1.5 12V Flex 5p Aut.,Ford
+003439-8,EcoSport FREESTYLE 1.5 12V Flex 5p Mec.,Ford
+003367-7,EcoSport FREESTYLE 1.6 16V Flex 5p,Ford
+003420-7,EcoSport FREESTYLE 1.6 16V Flex 5p Aut.,Ford
+003391-0,EcoSport FREESTYLE 2.0 16V 4WD Flex 5p,Ford
+003369-3,EcoSport FREESTYLE 2.0 16V Flex 5p,Ford
+003407-0,EcoSport FREESTYLE 2.0 16V Flex 5p Aut.,Ford
+003452-5,EcoSport FREESTYLE PLUS 1.5 Flex 5p Aut.,Ford
+003365-0,EcoSport S 1.6 16V Flex 5p,Ford
+003440-1,EcoSport SE 1.5 12V Flex 5p Aut.,Ford
+003441-0,EcoSport SE 1.5 12V Flex 5p Mec.,Ford
+003419-3,EcoSport SE 1.6 16V Flex 5p Aut.,Ford
+003366-9,EcoSport SE 1.6 16V Flex 5p Mec.,Ford
+003373-1,EcoSport SE 2.0 16V Flex 5p Aut.,Ford
+003455-0,EcoSport SE Direct 1.5 Flex 5p Aut.,Ford
+003427-4,EcoSport SE Direct 1.6 16V Flex 5p Aut.,Ford
+003451-7,EcoSport STORM 2.0 4WD 16V Flex 5p Aut.,Ford
+003470-3,EcoSport TITANIUM 1.5 12V Flex 5p Aut.,Ford
+003368-5,EcoSport TITANIUM 1.6 16V Flex 5p,Ford
+003370-7,EcoSport TITANIUM 2.0 16V Flex 5p,Ford
+003374-0,EcoSport TITANIUM 2.0 16V Flex 5p Aut.,Ford
+003268-9,EcoSport XL 1.6/ 1.6 Flex 8V 5p,Ford
+003267-0,EcoSport XL Supercharger 1.0 8V 95cv 5p,Ford
+003269-7,EcoSport XLS 1.6/ 1.6 Flex 8V 5p,Ford
+003319-7,EcoSport XLS 2.0/2.0 Flex 16V 5p Aut.,Ford
+003303-0,EcoSport XLS FREESTYLE 1.6 Flex 8V 5p,Ford
+003270-0,EcoSport XLT 1.6/ 1.6 Flex 8V 5p,Ford
+003320-0,EcoSport XLT 2.0/ 2.0 Flex 16V 5p Aut.,Ford
+003271-9,EcoSport XLT 2.0/ 2.0 Flex 16V 5p Mec.,Ford
+003318-9,EcoSport XLT FREESTYLE 1.6 Flex 8V 5p,Ford
+003330-8,EcoSport XLT FREESTYLE 2.0 Flex 16V 5p,Ford
+003344-8,EDGE LIMITED 3.5 V6 24V AWD Aut.,Ford
+086003-4,AUMARK 3.5 - 11DT 2.8 4x2 TB Diesel,Foton
+086002-6,AUMARK 3.5 - 11ST 2.8 4x2 TB Diesel,Foton
+086004-2,AUMARK 3.5 - 14ST 2.8 4x2 TB Diesel,Foton
+086001-8,AUMARK 3.50AK 2.8 4x2 TB Diesel,Foton
+086009-3,MINITRUCK 3.5 11DT 4x2 diesel (E5),Foton
+086006-9,MINITRUCK 3.5 14DT 4x2 Diesel(E5),Foton
+086007-7,MINITRUCK 3.5-12DT 4x2 Diesel(E5),Foton
+086008-5,MINITRUCK 3.5-12ST 4X2 Diesel (E5),Foton
+086005-0,MINITRUCK 3.5-14ST 4x2 Diesel(E5),Foton
+079002-8,Buggy 2000W 1.6 8V,Fyber
+079001-0,Buggy 2000W 1.8 8V/ 1.8 8V Flex,Fyber
+079003-6,Buggy FyberX 1.6 8V,Fyber
+088001-9,EC7 1.8 16V 130cv 4p Mec.,Geely
+088002-7,GC2 1.0 12V 68cv 5p,Geely
+069002-3,HOVER CUV 2.4 16V 4WD 5p Mec.,Great-Wall
+069001-5,HOVER CUV 2.4 16V 5p Mec.,Great-Wall
+045003-0,BR-800 (todos)/Supermini,Gurgel
+045002-2,Carajas Diesel,Gurgel
+045001-4,Carajas/Tocantis/Xavante/Vip,Gurgel
+096003-9,Haval H6 GT PHEV AWD (Hibrido),GWM
+096005-5,Haval H6 HEV (Hibrido),GWM
+096004-7,Haval H6 PHEV AWD (Hibrido),GWM
+096001-2,Haval H6 Premium HEV (Hibrido),GWM
+096002-0,Haval H6 Premium PHEV AWD (Hibrido),GWM
+068002-8,Towner Furgão 1.0 8V 48cv 5p,Hafei
+068005-2,Towner Jr. Pick-up 1.0 8V 48cv CD 4p,Hafei
+068004-4,Towner Jr. Pick-up 1.0 8V 48cv CS 2p,Hafei
+068007-9,Towner Jr. Pick-up Baú 1.0 8V 48cv 2p,Hafei
+068008-7,Towner Jr. Pick-up Baú 1.0 8V 48cv CD 4p,Hafei
+068001-0,Towner Passageiro 1.0 8V 48cv 7L 5p,Hafei
+068003-6,Towner Pick-Up 1.0 8V 48cv 2p,Hafei
+068006-0,Towner Pick-Up Baú 1.0 8V 48cv 2p,Hafei
+091006-6,e.co Cargo 10kW (Elétrico),Hitech-Electric
+091010-4,e.co Cargo 15.7kWh (Elétrico),Hitech-Electric
+091004-0,"e.co Cargo 7,5kW (Elétrico)",Hitech-Electric
+091008-2,"e.co Delivery 15,7kWh (Elétrico)",Hitech-Electric
+091007-4,"e.co Delivery 7,7kWh (Elétrico)",Hitech-Electric
+091001-5,e.co Tech2 6kW (Elétrico),Hitech-Electric
+091002-3,e.co Tech4 6kW (Elétrico),Hitech-Electric
+091005-8,e.co Truck 10kW (Elétrico),Hitech-Electric
+091009-0,"e.co Truck 15,7kWh (Elétrico)",Hitech-Electric
+091003-1,"e.co Truck 7,5kW (Elétrico)",Hitech-Electric
+014001-5,Accord Coupe EX,Honda
+014105-4,Accord Sedan 2.0 TB 16V Aut. (Híbrido),Honda
+014066-0,Accord Sedan EX 2.0 16V 156cv Aut.,Honda
+014014-7,Accord Sedan EX 2.4/2.3/ 2.2 16V,Honda
+014023-6,Accord Sedan EX 2.7/3.0 24V,Honda
+014055-4,Accord Sedan EX 3.5 V6 24V,Honda
+014015-5,Accord Sedan EXR,Honda
+014002-3,Accord Sedan LX 2.2/2.4 16V,Honda
+014047-3,Accord Sedan LX 2.0 16V 150/156cv Aut.,Honda
+014101-1,Accord Sedan Touring 2.0 TB 16V Aut.,Honda
+014020-1,Accord SW EX,Honda
+014021-0,Accord SW LX,Honda
+014108-9,CITY Hatchback EXL 1.5 Flex 16V Aut.,Honda
+014107-0,CITY Hatchback Touring 1.5 Flex 16V Aut,Honda
+014067-8,CITY Sedan DX 1.5 Flex 16V Aut.,Honda
+014068-6,CITY Sedan DX 1.5 Flex 16V Mec.,Honda
+014061-9,CITY Sedan EX 1.5 Flex 16V 4p Aut.,Honda
+014060-0,CITY Sedan EX 1.5 Flex 16V 4p Mec.,Honda
+014063-5,CITY Sedan EXL 1.5 Flex 16V 4p Aut.,Honda
+014062-7,CITY Sedan EXL 1.5 Flex 16V 4p Mec.,Honda
+014059-7,CITY Sedan LX 1.5 Flex 16V 4p Aut.,Honda
+014058-9,CITY Sedan LX 1.5 Flex 16V 4p Mec.,Honda
+014098-8,CITY Sedan Personal 1.5 Flex 16V Aut.,Honda
+014077-5,CITY Sedan SPORT 1.5 FLEX 16V 4p Mec.,Honda
+014106-2,CITY Sedan Touring 1.5 Flex 16V 4p Aut.,Honda
+014019-8,Civic Coupe EX/ EXS 1.6 16V 2p,Honda
+014099-6,Civic Coupe Si 1.5 TB 16V 208cv Mec. 2p,Honda
+014084-8,Civic Coupe Si 2.4 16V 206cv Mec. 2p,Honda
+014004-0,Civic CRX/ Targa VTi,Honda
+014005-8,Civic Hatch DX,Honda
+014008-2,Civic Hatch LSi,Honda
+014006-6,Civic Hatch LX Aut.,Honda
+014011-2,Civic Hatch Si,Honda
+014007-4,Civic Hatch VTi,Honda
+014051-1,Civic Sed LX 1.8 Aut 4p,Honda
+014065-1,Civic Sed. LXL/ LXL SE 1.8 Flex 16V Aut.,Honda
+014064-3,Civic Sed. LXL/LXL SE 1.8 Flex 16V Mec.,Honda
+014112-7,Civic Sed.Touring 2.0 16V Aut. (Híbrido),Honda
+014030-9,Civic Sedan EX 1.6 16V Aut. 4p (nacion.),Honda
+014029-5,Civic Sedan EX 1.6 16V Mec. 4p (nacion.),Honda
+014033-3,Civic Sedan EX 1.7 16V 130cv Aut. 4p,Honda
+014034-1,Civic Sedan EX 1.7 16v 130cv Mec. 4p,Honda
+014091-0,Civic Sedan EX 2.0 Flex 16V Aut.4p,Honda
+014009-0,Civic Sedan EX/ EXS 1.6 Mec. 4p,Honda
+014003-1,Civic Sedan EX/ EXS Aut. 4p/ Del-Sol 2p,Honda
+014090-2,Civic Sedan EXL 2.0 Flex 16V Aut.4p,Honda
+014075-9,Civic Sedan EXR 2.0 Flexone 16V Aut. 4p,Honda
+014050-3,Civic Sedan EXS 1.8/1.8 Flex 16V Aut. 4p,Honda
+014010-4,Civic Sedan LX 1.5/1.6,Honda
+014028-7,Civic Sedan LX 1.6 16V Aut. 4p,Honda
+014017-1,Civic Sedan LX 1.6 16V Mec. 4p,Honda
+014036-8,Civic Sedan LX 1.7 16V 115cv Mec. 4p,Honda
+014103-8,Civic Sedan LX 2.0 Flex 16V Aut. 4p,Honda
+014035-0,Civic Sedan LX/LXL 1.7 16V 115cv Aut. 4p,Honda
+014016-3,Civic Sedan LXB 1.6 16V 4p,Honda
+014037-6,Civic Sedan LXB 1.7 16V 115cv,Honda
+014044-9,Civic Sedan LXL 1.7 16V 130cv Aut 4p,Honda
+014043-0,Civic Sedan LXL 1.7 16V 130cv Mec 4p,Honda
+014074-0,Civic Sedan LXR 2.0 Flexone 16V Aut. 4p,Honda
+014049-0,Civic Sedan LXS 1.8/1.8 Flex 16V Aut. 4p,Honda
+014048-1,Civic Sedan LXS 1.8/1.8 Flex 16V Mec. 4p,Honda
+014052-0,Civic Sedan Si 2.0 16V 192cv 4p,Honda
+014092-9,Civic Sedan SPORT 2.0 Flex 16V Aut.4p,Honda
+014093-7,Civic Sedan SPORT 2.0 Flex 16V Mec.4p,Honda
+014089-9,Civic Sedan TOURING 1.5 Turbo 16V Aut.4p,Honda
+014113-5,Civic Type-R 2.0 Turbo 16V,Honda
+014032-5,CR-V 2.0 16V Aut.,Honda
+014031-7,CR-V 2.0 16V Mec.,Honda
+014038-4,CR-V 2.4 16V 156cv Aut. 4p,Honda
+014053-8,CR-V EXL 2.0 16V 4WD/2.0 Flexone Aut.,Honda
+014076-7,CR-V EXL 2.0 Flexone 16V 2WD Aut.,Honda
+014071-6,CR-V LX 2.0 16V 2WD Mec.,Honda
+014054-6,CR-V LX 2.0 16V 2WD/2.0 Flexone Aut.,Honda
+014100-3,CR-V Touring 1.5 16V 4WD 5p Aut.,Honda
+014079-1,Fit CX 1.4 Flex 16V 5p Aut.,Honda
+014078-3,Fit CX 1.4 Flex 16V 5p Mec.,Honda
+014070-8,Fit DX 1.4 Flex 16V 5p Aut.,Honda
+014069-4,Fit DX 1.4 Flex 16V 5p Mec.,Honda
+014082-1,Fit DX 1.5 Flexone 16V 5p Aut.,Honda
+014083-0,Fit DX 1.5 Flexone 16V 5p Mec.,Honda
+014046-5,Fit EX/ S 1.5/ EX 1.5 Flex 16V 5p Mec.,Honda
+014045-7,Fit EX/S 1.5 Flex/Flexone 16V 5p Aut.,Honda
+014057-0,Fit EXL 1.5 Flex 16V 5p Mec,Honda
+014056-2,Fit EXL 1.5 Flex/Flexone 16V 5p Aut,Honda
+014040-6,Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut.,Honda
+014039-2,Fit LX 1.4/ 1.4 Flex 8V/16V 5p Mec.,Honda
+014081-3,Fit LX 1.5 Flexone 16V 5p Aut.,Honda
+014080-5,Fit LX 1.5 Flexone 16V 5p Mec.,Honda
+014042-2,Fit LXL 1.4/ 1.4 Flex 8V/16V 5p Aut.,Honda
+014041-4,Fit LXL 1.4/ 1.4 Flex 8V/16V 5p Mec.,Honda
+014097-0,Fit Personal 1.5 Flexone 16V 5p Aut.,Honda
+014073-2,Fit Twist 1.5 Flex 16V 5p Aut.,Honda
+014072-4,Fit Twist 1.5 Flex 16V 5p Mec.,Honda
+014111-9,HR-V Advance 1.5 Flex TB 16V 5p Aut.,Honda
+014109-7,HR-V EX 1.5 Flex Sensing 16V 5p Aut.,Honda
+014087-2,HR-V EX 1.8 Flexone 16V 5p Aut.,Honda
+014110-0,HR-V EXL 1.5 Sensing 16V 5p Aut.,Honda
+014088-0,HR-V EXL 1.8 Flexone 16V 5p Aut.,Honda
+014086-4,HR-V LX 1.8 Flexone 16V 5p Aut.,Honda
+014085-6,HR-V LX 1.8 Flexone 16V 5p Mec.,Honda
+014102-0,HR-V Touring 1.5 Flex TB 16V 5p Aut.,Honda
+014096-1,HR-V Touring 1.8 Flexone 16V 5p Aut.,Honda
+014012-0,Odyssey EX Van Aut (6 lug.),Honda
+014022-8,Odyssey Van LX Aut (6 lug.),Honda
+014024-4,Passport EX,Honda
+014025-2,Passport LX,Honda
+014026-0,Passport PIck-Up 4x2,Honda
+014027-9,Prelude Coupê S 2.2,Honda
+014013-9,Prelude Si,Honda
+014094-5,WR-V EX 1.5 Flexone 16V 5p Aut.,Honda
+014095-3,WR-V EXL 1.5 Flexone 16V 5p Aut.,Honda
+014104-6,WR-V LX 1.5 Flexone 16V 5p Aut.,Honda
+015032-0,Accent GLS 1.5 12V/16V Aut.,Hyundai
+015001-0,Accent GLS 1.5 12V/16V Mec.,Hyundai
+015002-9,Accent GS 3p Mec.,Hyundai
+015003-7,Accent L/ LR 1.5 2/4p,Hyundai
+015004-5,Accent LS 4p,Hyundai
+015048-7,Atos Prime GL 1.0 Mec.,Hyundai
+015035-5,Atos Prime GLS 1.0 Aut.,Hyundai
+015033-9,Atos Prime GLS 1.0 Mec.,Hyundai
+015034-7,Atos Prime GLS 1.0 Semi-Aut.,Hyundai
+015083-5,AZERA 3.0 V6 24V 4p Aut.,Hyundai
+015069-0,AZERA GLS 3.3 V6 24V 4p Aut.,Hyundai
+015037-1,Coupe FX 2.0 Aut.,Hyundai
+015036-3,Coupe FX 2.0 Mec.,Hyundai
+015054-1,Coupe FX 2.7 V6 24V 180cv Aut.,Hyundai
+015053-3,Coupe FX 2.7 V6 24V 180cv Mec.,Hyundai
+015159-9,Creta 1 Million 1.6 16V Flex Aut.,Hyundai
+015190-4,Creta Action 1.6 16V Flex Aut.,Hyundai
+015157-2,Creta Attitude 1.6 16V Flex Aut.,Hyundai
+015142-4,Creta Attitude 1.6 16V Flex Mec.,Hyundai
+015181-5,Creta Attitude Plus 1.6 16V Flex Aut.,Hyundai
+015200-5,Creta Comfort 1.0 TB 12V Flex Aut.,Hyundai
+015244-7,Creta Comfort Plus 1.0 TB 12V Flex Aut.,Hyundai
+015163-7,Creta Launch Edition 1.6 16V Flex Aut.,Hyundai
+015243-9,Creta Limit. Safety 1.0 TB 12V Flex Aut.,Hyundai
+015203-0,Creta Limited 1.0 TB 12V Flex Aut.,Hyundai
+015189-0,Creta Limited Edition 1.6 16V Flex Aut.,Hyundai
+015212-9,Creta N Line 1.0 TB 12V Flex Aut.,Hyundai
+015228-5,Creta N Line Night Ed. 2.0 16V Flex Aut.,Hyundai
+015237-4,Creta Plat. Safety 1.0 TB 12V Flex Aut.,Hyundai
+015202-1,Creta Platinum 1.0 TB 12V Flex Aut.,Hyundai
+015144-0,Creta Prestige 2.0 16V Flex Aut.,Hyundai
+015141-6,Creta Pulse 1.6 16V Flex Aut.,Hyundai
+015140-8,Creta Pulse 1.6 16V Flex Mec.,Hyundai
+015143-2,Creta Pulse 2.0 16V Flex Aut.,Hyundai
+015151-3,Creta Pulse Plus 1.6 16V Flex Aut.,Hyundai
+015162-9,Creta Smart 1.6 16V Flex Aut.,Hyundai
+015188-2,Creta Smart Plus 1.6 16V Flex Aut.,Hyundai
+015153-0,Creta Sport 2.0 16V Flex Aut.,Hyundai
+015201-3,Creta Ultimate 2.0 16V Flex Aut.,Hyundai
+015015-0,Cupê 2.0,Hyundai
+015136-0,Elantra 2.0 16V Flex Aut.,Hyundai
+015005-3,Elantra GL,Hyundai
+015030-4,Elantra GLS 1.6,Hyundai
+015006-1,Elantra GLS 1.8 16V,Hyundai
+015081-9,Elantra GLS 1.8 16V Aut.,Hyundai
+015080-0,Elantra GLS 1.8 16V Mec.,Hyundai
+015050-9,Elantra GLS 2.0 16V Aut.,Hyundai
+015104-1,Elantra GLS 2.0 16V Flex Aut.,Hyundai
+015049-5,Elantra GLS 2.0 16V Mec.,Hyundai
+015135-1,Elantra Special Edit. 2.0 16V Flex Aut.,Hyundai
+015016-9,Elantra Wagon 1.8 16V,Hyundai
+015087-8,EQUUS 4.6 V8 32V 366cv 4p Aut.,Hyundai
+015007-0,Excel GLS,Hyundai
+015026-6,Excel GS,Hyundai
+015027-4,Excel L,Hyundai
+015008-8,Excel LS/ GL,Hyundai
+015022-3,Galloper 2.5 Luxo Turbo Diesel,Hyundai
+015021-5,Galloper 2.5 Super Luxo Turbo Diesel,Hyundai
+015023-1,Galloper 3.0 V6 Luxo,Hyundai
+015025-8,Galloper 3.0 V6 Super Luxo Aut,Hyundai
+046001-0,Amigo 2.3 4x2/4x4,Isuzu
+046002-8,Hombre 2 WD XS 2.2,Isuzu
+046003-6,Rodeo 3.2 V6,Isuzu
+089051-0,Daily 45-160 Vetrato 3.0 (Diesel) (E6),Iveco
+089030-8,Daily 45-170 Vetrato 3.0 (Diesel),Iveco
+089052-9,Daily 50-180 Vetrato 3.0 (Diesel) (E6),Iveco
+089008-1,DAILY CH. 65-170 CD Curto 3.0 (Diesel),Iveco
+089009-0,DAILY CH. 65-170 CD Longo 3.0 (Diesel),Iveco
+089004-9,DAILY CHASSI 35-150 Curto 3.0 (Diesel),Iveco
+089005-7,DAILY CHASSI 35-150 Longo 3.0 (Diesel),Iveco
+089032-4,DAILY CHASSI 35-160 Curto 3.0 (Die.)(E6),Iveco
+089029-4,DAILY CHASSI 35-160 Curto 3.0 (Diesel),Iveco
+089033-2,DAILY CHASSI 35-160 Longo 3.0 (Die.)(E6),Iveco
+089028-6,DAILY CHASSI 35-160 Longo 3.0 (Diesel),Iveco
+089036-7,DAILY CHASSI 45-160 CD 3.0 4p (Die.)(E6),Iveco
+089034-0,DAILY CHASSI 45-160 Curto 3.0 (Die.)(E6),Iveco
+089035-9,DAILY CHASSI 45-160 Longo 3.0 (Die.)(E6),Iveco
+089010-3,DAILY CHASSI 45-170 3.0 (Diesel),Iveco
+089012-0,DAILY CHASSI 45-170 CD 3.0 (Diesel),Iveco
+089011-1,DAILY CHASSI 55-170 3.0 (Diesel),Iveco
+089013-8,DAILY CHASSI 55-170 CD 3.0 (Diesel),Iveco
+089040-5,DAILY CHASSI 55-180 CD 3.0 4p (Die.)(E6),Iveco
+089038-3,DAILY CHASSI 55-180 Curto 3.0 (Die.)(E6),Iveco
+089039-1,DAILY CHASSI 55-180 Longo 3.0 (Die.)(E6),Iveco
+089027-8,DAILY CHASSI 60-170 3.0 (Diesel),Iveco
+089045-6,DAILY CHASSI 60-180 3.0 2p (Die.)(E6),Iveco
+089006-5,DAILY CHASSI 65-170 Curto 3.0 (Diesel),Iveco
+089007-3,DAILY CHASSI 65-170 Longo 3.0 (Diesel),Iveco
+089043-0,DAILY CHASSI 65-180 3.0 2p (Diesel)(E6),Iveco
+089044-8,DAILY CHASSI 65-180 CD 3.0 4p (Die.)(E6),Iveco
+089014-6,DAILY CHASSI 70-170 3.0 (Diesel),Iveco
+089031-6,DAILY CITY CHASSI 30-160 3.0 (Diesel),Iveco
+089001-4,DAILY CITY 30S13 Chassi 2p (Diesel),Iveco
+089002-2,DAILY CITY 30S13 Furgão 2p (Diesel),Iveco
+089003-0,DAILY CITY 30S13 Gran Furgone (Diesel),Iveco
+089021-9,DAILY CITY CH. 30-130 Longo 2.3 (Diesel),Iveco
+089046-4,DAILY CITY CHASSI 30-160 3.0 (Die.)(E6),Iveco
+089018-9,"DAILY FURGÃO 30-130 2.3 10,8m³ (Diesel)",Iveco
+089017-0,DAILY FURGÃO 30-130 2.3 12m³ (Diesel),Iveco
+089020-0,"DAILY FURGÃO 30-130 2.3 7,3m³ (Diesel)",Iveco
+089019-7,DAILY FURGÃO 30-130 2.3 9m³ (Diesel),Iveco
+089037-5,DAILY FURGÃO 45-160 3.0 12m³ (Die.)(E6),Iveco
+089022-7,DAILY FURGÃO 45-170 3.0 12m³ (Diesel),Iveco
+089015-4,DAILY FURGÃO 55-170 3.0 12m³ (Diesel),Iveco
+089016-2,DAILY FURGÃO 55-170 3.0 16m³ (Diesel),Iveco
+089041-3,DAILY FURGÃO 55-180 3.0 12m³ (Dies.)(E6),Iveco
+089042-1,DAILY FURGÃO 55-180 3.0 16m³ (Dies.)(E6),Iveco
+089050-2,DAILY Minibus 45-160 Fretam.(Diesel)(E6),Iveco
+089049-9,DAILY Minibus 45-160 Turismo(Diesel)(E6),Iveco
+089023-5,DAILY Minibus 45-170 Fretam. (Diesel),Iveco
+089025-1,DAILY Minibus 45-170 Turismo (Diesel),Iveco
+089024-3,DAILY Minibus 50-170 Fretam. (Diesel),Iveco
+089026-0,DAILY Minibus 50-170 Turismo (Diesel),Iveco
+089048-0,DAILY Minibus 50-180 Fretam.(Diesel)(E6),Iveco
+089047-2,DAILY Minibus 50-180 Turismo(Diesel)(E6),Iveco
+080035-0,E-J7 193cv 5p Aut. (Elético),Jac
+080031-7,e-JS1 62cv 5p Aut. (Elétrico),Jac
+080034-1,e-JS1 Extreme 62cv 5p Aut. (Elétrico),Jac
+080030-9,e-JS4 150CV 5p Aut. (Elétrico),Jac
+080036-8,E-JV5.5 Aut. (Elétrico),Jac
+080032-5,iEV 750V 163cv 4p Aut. (Elétrico),Jac
+080025-2,iEV 20 68cv 5p Aut. (Elétrico),Jac
+080023-6,iEV 330P CD 150cv Aut. (Elétrico),Jac
+080033-3,iEV 350T 150cv Aut. (Elétrico),Jac
+080022-8,iEV 40 115cv 5p. (Elétrico),Jac
+080007-4,J2 1.4 16V 5p Mec.,Jac
+080012-0,J2 1.4 JET Flex 16V 5p Mec,Jac
+080001-5,J3 1.4 16V 5p Mec.,Jac
+080004-0,J3 Brasil 1.4 16V 5p Mec.,Jac
+080008-2,J3 S 1.5 JET Flex 16V VVT 5p,Jac
+080011-2,J3 S turin 1.5 JET Flex 16V 4p Mec.,Jac
+080002-3,J3 turin Sedan 1.4 16V 4p Mec.,Jac
+080005-8,J3 turin Sedan Brasil 1.4 16V 4p Mec.,Jac
+080006-6,J5 Sedan 1.5 16V 4p Mec.,Jac
+080003-1,J6 2.0 16V 5p Mec.,Jac
+080014-7,J6 2.0 JET Flex 5p Mec.,Jac
+080009-0,T 140 2.8 2p (diesel),Jac
+080017-1,T40 1.5 JET Flex 16V 5p Mec.,Jac
+080019-8,T40 1.6 16V 5p Aut.,Jac
+080026-0,T40 PLUS 1.5 JET Flex 16V 5p Mec.,Jac
+080027-9,T40 PLUS 1.6 16V 5p Aut.,Jac
+080016-3,T5 1.5 JET Flex 16V 5p Aut.,Jac
+080015-5,T5 1.5 JET Flex 16V 5p Mec.,Jac
+080020-1,T50 1.6 16V 5p Aut.,Jac
+080028-7,T50 PLUS 1.6 16V 5p Aut.,Jac
+080013-9,T6 2.0 JET Flex 5p Mec.,Jac
+080024-4,T60 1.5 Turbo 16V Aut.,Jac
+080029-5,T60 PLUS 1.5 TURBO 16V 5p Aut.,Jac
+080010-4,T8 2.0 16V 5p Mec.,Jac
+080021-0,T80 2.0 Turbo 16V 5p Aut.,Jac
+080018-0,V260 2.0 16V Diesel,Jac
+016006-7,Daimler LWB 4.0,Jaguar
+016057-1,E-Pace 2.0 AWD 249cv Aut/Flex,Jaguar
+016060-1,E-Pace FIRST EDITION 2.0 AWD 249cv Aut.,Jaguar
+016068-7,E-Pace R-Dyn. SE 2.0 AWD 250cv Aut/Flex.,Jaguar
+016062-8,E-Pace R-Dynamic HSE 2.0 AWD 300cv Aut.,Jaguar
+016058-0,E-Pace R-Dynamic S 2.0 AWD 249cv/ Flex,Jaguar
+016059-8,E-Pace R-Dynamic SE 2.0 AWD 300cv Aut.,Jaguar
+016071-7,E-Pace S 2.0 AWD 249cv Flex Aut.,Jaguar
+016052-0,F-Pace 2.0 Prestige 180cv Diesel Aut.,Jaguar
+016055-5,F-Pace 2.0 Prestige 250cv Aut.,Jaguar
+016081-4,F-Pace 2.0 R-Dynamic S 404cv (Híbrido),Jaguar
+016079-2,F-Pace 2.0 R-Dynamic SE 404cv (Hibrido),Jaguar
+016056-3,F-Pace 2.0 R-Sport 250cv Aut.,Jaguar
+016074-1,F-Pace 3.0 AWD R-Dynamic S 340cv Aut.,Jaguar
+016053-9,F-Pace 3.0 FIRST EDITION 380cv Aut.,Jaguar
+016075-0,F-Pace 3.0 R-Dynamic SE AWD 340cv Aut.,Jaguar
+016051-2,F-Pace 3.0 R-Sport 340cv Aut.,Jaguar
+016050-4,F-Pace 3.0 S 380cv Aut.,Jaguar
+016077-6,F-Pace 3.0 S AWD 340 cv Aut.,Jaguar
+016073-3,F-PACE SVR Supercharged 5.0 V8,Jaguar
+016078-4,F-Type 2.0 R-Dyn.Black Cabriolet Ed.Esp.,Jaguar
+016067-9,F-Type 2.0 R-Dynamic Cabriolet 300cv Aut,Jaguar
+016064-4,F-Type 2.0 R-Dynamic Coupe 300cv Aut.,Jaguar
+016065-2,F-Type 3.0 R-Dynamic Cabrio. 380cv Aut.,Jaguar
+016066-0,F-Type 3.0 R-Dynamic Coupe 380cv Aut.,Jaguar
+016082-2,F-Type 75 Cabrio 2.0 300cv Aut.,Jaguar
+016046-6,F-Type R AWD Supercharged Coupe 5.0 V8,Jaguar
+016040-7,F-Type R Supercharged Coupe 5.0 V8,Jaguar
+016032-6,F-Type S Supercharged Conversivel 3.0 V6,Jaguar
+016033-4,F-Type S Supercharged Conversivel 5.0 V8,Jaguar
+016038-5,F-Type S Supercharged Coupe 3.0 V6,Jaguar
+016031-8,F-Type Supercharged Conversivel 3.0 V6,Jaguar
+016039-3,F-Type Supercharged Coupe 3.0 V6,Jaguar
+016061-0,F-Type SVR AWD Supercharged Coupe 5.0 V8,Jaguar
+016076-8,I-Pace BLACK EV 400 AWD Aut. (Elétrico),Jaguar
+016080-6,I-Pace HSE EV400 AWD Aut. (Elétrico),Jaguar
+016069-5,I-Pace SE EV400 AWD Aut. (Elétrico),Jaguar
+016009-1,S-Type 3.0/ 3.0 SE V6,Jaguar
+016015-6,S-Type 4.2/4.2 SE/4.0 V8 32V,Jaguar
+016019-9,S-Type R 4.2 V8 32V 400cv,Jaguar
+016020-2,X-Type ESTATE 3.0 24V 230cv,Jaguar
+016013-0,X-Type SE 2.5 V6 194cv,Jaguar
+016014-8,X-Type SE 3.0 V6 231cv,Jaguar
+016072-5,XE 2.0 R-Dynamic S 250cv Aut.,Jaguar
+016070-9,XE 2.0 Turbocharged Edition Aut.,Jaguar
+016043-1,XE 2.0 Turbocharged Pure 240cv Aut.,Jaguar
+016044-0,XE 2.0 Turbocharged R-Sport Aut.,Jaguar
+016045-8,XE 3.0 Supercharged S 380cv Aut.,Jaguar
+016047-4,XF 2.0 GTDi Prestige 16V Aut.,Jaguar
+016041-5,XF 2.0 GTDI SPORT LUXURY 240cv Aut.,Jaguar
+016042-3,XF 2.0 GTDI SPORT PREMIUM TECH 240cv Aut,Jaguar
+016048-2,XF 2.0 R-SPORT Aut.,Jaguar
+016029-6,XF 2.0 Turbo 16V 240cv Aut.,Jaguar
+016063-6,XF 2.0 Turbocharged Pure 250cv Aut.,Jaguar
+016030-0,XF 3.0 Portfolio Supercharged V6 Aut.,Jaguar
+016049-0,XF 3.0 S V6 380cv Aut.,Jaguar
+016023-7,XF 3.0 V6 24V 240cv Aut.,Jaguar
+016024-5,XF 4.2 V8 32V 300cv Aut.,Jaguar
+016027-0,XF 5.0 32V V8 385cv Aut.,Jaguar
+016025-3,XF SV8 4.2 V8 32V 420cv Aut.,Jaguar
+016026-1,XFR Supercharged 5.0 V8 510cv Aut.,Jaguar
+016036-9,XFR-S Supercharged 5.0 V8 550cv Aut.,Jaguar
+016035-0,XJ 2.0 Turbo 16V 240cv Aut.,Jaguar
+016034-2,XJ 3.0 Portfolio Supercharged V6 Aut.,Jaguar
+016054-7,XJ 3.0 R-Sport Supercharged V6 Aut.,Jaguar
+016028-8,XJ S.Sport Supercharged 5.0 V8 32V Aut.,Jaguar
+016018-0,XJ Super 4.2 V8 32V 400cv 4p,Jaguar
+016002-4,XJ-12,Jaguar
+016010-5,XJ-12 Conv.,Jaguar
+016001-6,XJ-6,Jaguar
+016003-2,XJ-8 Daimler,Jaguar
+016004-0,XJ-8 Executive/ Centenary 4.0,Jaguar
+016016-4,XJ-8 Executive/ SE 4.2 V8 32V 300cv 4p,Jaguar
+016005-9,XJ-8 Sovereign LWB 4.0,Jaguar
+016017-2,XJR 4.2 V8 32V 400cv 4p,Jaguar
+016011-3,XJS 4.0 24V,Jaguar
+016012-1,XJS-C 6.0 V12,Jaguar
+016008-3,XK-8 BR Conversível / XK-8 Conversível,Jaguar
+016007-5,XK-8 BR Coupe/ XK-8 Coupe,Jaguar
+016022-9,XKR Conversível 4.2/5.0 32V,Jaguar
+016021-0,XKR Coupe 4.2/5.0 32V,Jaguar
+016037-7,XKR-S Coupe Supercharged 5.0 32V,Jaguar
+017009-7,Cherokee Country 4.0 V6 4x4,Jeep
+017031-3,Cherokee Limited 3.2 4x4 V6 Aut.,Jeep
+017022-4,Cherokee Limited 3.7 4x4 V6 12V Aut.,Jeep
+017032-1,Cherokee Longitude 3.2 4x4 V6 Aut.,Jeep
+017010-0,Cherokee Rubicon 4.0 V6 4x4,Jeep
+017004-6,Cherokee Sport 4.0 Mec./Aut.,Jeep
+017012-7,Cherokee Sport 2.5 4x4 Diesel,Jeep
+017015-1,Cherokee Sport 3.7 4x4 V6 12V Aut.,Jeep
+017039-9,Cherokee Trailhawk 3.2 4x4 V6 Aut.,Jeep
+017017-8,Commander Limited 5.7 326cv 5p,Jeep
+017081-0,Commander Limited T270 1.3 TB Flex Aut.,Jeep
+017080-1,Commander Limited TD380 2.0 4x4 Die.Aut.,Jeep
+017093-3,Commander Longitude T270 1.3 TB Flex Aut,Jeep
+017083-6,Commander Overl. TD380 2.0 4x4 Die. Aut.,Jeep
+017082-8,Commander Overland T270 1.3 TB Flex Aut.,Jeep
+017047-0,COMPASS LIMITED 2.0 4x2 Flex 16V Aut.,Jeep
+017051-8,COMPASS LIMITED 2.0 4x4 Diesel 16V Aut.,Jeep
+017070-4,COMPASS LIMITED T270 1.3 TB 4x2 Flex Aut,Jeep
+017077-1,COMPASS LIMITED TD 350 2.0 4x4 Die. Aut.,Jeep
+017071-2,COMPASS LONG. T270 1.3 TB 4x2 Flex Aut.,Jeep
+017075-5,COMPASS LONG. TD 350 2.0 4x4 Diesel Aut.,Jeep
+017046-1,COMPASS LONGITUDE 2.0 4x2 Flex 16V Aut.,Jeep
+017045-3,COMPASS LONGITUDE 2.0 4x4 Dies. 16V Aut.,Jeep
+017059-3,COMPASS Night Eagle 2.0 4x2 Flex 16V Aut,Jeep
+017060-7,COMPASS Night Eagle 2.0 4x4 TB Dies. Aut,Jeep
+017089-5,COMPASS S 1.3 TB 4XE Aut. (Híbrido),Jeep
+017066-6,COMPASS S 2.0 4x4 TB 16V Diesel Aut.,Jeep
+017074-7,COMPASS S T270 1.3 TB 4x2 Flex Aut.,Jeep
+017028-3,COMPASS SPORT 2.0 16V 156cv 5p,Jeep
+017048-8,COMPASS SPORT 2.0 4x2 Flex 16V Aut.,Jeep
+017058-5,COMPASS SPORT 2.0 4x4 flex 16V Aut.,Jeep
+017072-0,COMPASS SPORT T270 1.3 TB 4x2 Flex Aut.,Jeep
+017073-9,COMPASS T270 80 Anos 1.3 TB 4x2 Flex Aut,Jeep
+017076-3,COMPASS TD 350 80 Anos 2.0 4x4 Die. Aut.,Jeep
+017044-5,COMPASS TRAILHAWK 2.0 4x4 Dies. 16V Aut.,Jeep
+017078-0,COMPASS TRAILHAWK TD350 2.0 4x4 Die. Aut,Jeep
+017091-7,Gladiator Rubicon 3.6 V6 284 cv,Jeep
+017084-4,Grand Cherokee 80 Anos 3.0 TB Dies.Aut.,Jeep
+017014-3,Grand Cherokee Laredo 2.7 I-5 TB Dies.,Jeep
+017013-5,Grand Cherokee Laredo 3.1 TB Diesel Aut,Jeep
+017025-9,Grand Cherokee Laredo 3.6 4x4 V6 Aut.,Jeep
+017001-1,Grand Cherokee Laredo 4.0 Aut.,Jeep
+017050-0,Grand Cherokee Lim. 75 anos 3.6 4x4 Aut.,Jeep
+017011-9,Grand Cherokee Limit.4.7 Quad.Drive Aut.,Jeep
+017021-6,Grand Cherokee Limited 3.0 TB Dies. Aut,Jeep
+017024-0,Grand Cherokee Limited 3.6 4x4 V6 Aut.,Jeep
+017006-2,Grand Cherokee Limited 4.7 Aut.,Jeep
+017002-0,Grand Cherokee Limited 5.2 Aut.,Jeep
+017016-0,Grand Cherokee Limited 5.7 326cv,Jeep
+017005-4,Grand Cherokee Limited LX 5.9,Jeep
+017008-9,Grand Cherokee Nova Limited 4.7,Jeep
+017019-4,Grand Cherokee Overland 5.7 326cv,Jeep
+017018-6,Grand Cherokee SRT8 6.1 V8 16V 432cv Aut,Jeep
+017040-2,Renegade 1.8 4x2 Flex 16V Mec.,Jeep
+017043-7,Renegade 75 Anos 1.8 4X2 Flex 16V Aut.,Jeep
+017042-9,Renegade 75 Anos 2.0 4X4 TB Diesel Aut.,Jeep
+017054-2,Renegade Custom 1.8 4x2 Flex 16V Mec.,Jeep
+017057-7,Renegade Custom 2.0 4x4 TB Diesel Aut.,Jeep
+017041-0,Renegade Lim. Edit. 1.8 4x2 Flex 16V Aut,Jeep
+017053-4,Renegade Limited 1.8 4x2 Flex 16V Aut.,Jeep
+017052-6,Renegade Limited 2.0 4x4 TB Diesel Aut.,Jeep
+017088-7,Renegade Long. T270 1.3 TB 4x2 Flex Aut.,Jeep
+017035-6,Renegade Longitude 1.8 4x2 Flex 16V Aut.,Jeep
+017037-2,Renegade Longitude 2.0 4x4 TB Diesel Aut,Jeep
+017069-0,Renegade Moab 2.0 4x4 TB Diesel Aut.,Jeep
+017055-0,Renegade Night Eagle 1.8 4x2 Flex Aut.,Jeep
+017056-9,Renegade Night Eagle 2.0 4x4 TB Die. Aut,Jeep
+017087-9,Renegade S T270 1.3 TB 4x4 Flex Aut.,Jeep
+017034-8,Renegade Sport 1.8 4x2 Flex 16V Aut.,Jeep
+017033-0,Renegade Sport 1.8 4x2 Flex 16V Mec.,Jeep
+017036-4,Renegade Sport 2.0 4x4 TB Diesel Aut.,Jeep
+017085-2,Renegade Sport T270 1.3 TB 4x2 Flex Aut.,Jeep
+017067-4,Renegade STD 1.8 4x2 Flex 16v Aut.,Jeep
+017092-5,Renegade T270 1.3 TB 4x2 Flex Aut.,Jeep
+017038-0,Renegade Trailhawk 2.0 4x4 TB Diesel Aut,Jeep
+017086-0,Renegade Trailhawk T270 1.3 TB Flex Aut.,Jeep
+017065-8,Renegade Willys 2.0 4x4 TB Diesel Aut.,Jeep
+017062-3,Renegade1.8 4x2 Flex 16V Aut.,Jeep
+017003-8,Wrangler 4.0/Sport 4.0,Jeep
+017068-2,Wrangler RUBICON 2.0 Turbo 4x4 4p Aut.,Jeep
+017064-0,Wrangler SAHARA 2.0 4x4 271cv 2p Aut.,Jeep
+017026-7,Wrangler SAHARA 3.8 V6 199cv 2p,Jeep
+017063-1,Wrangler SAHARA Overland 2.0 4x4 4p Aut.,Jeep
+017029-1,Wrangler Sport 3.6 V6 284cv 2p,Jeep
+017020-8,Wrangler Sport 3.8 V6 199cv,Jeep
+017049-6,Wrangler Unlimited 75 Anos 3.6 V6 284cv,Jeep
+017079-8,Wrangler Unlimited 80 Anos 2.0 TB 4p,Jeep
+017090-9,Wrangler Unlimited SAHARA 2.0 TB 4p Aut,Jeep
+017061-5,Wrangler Unlimited SAHARA 3.6 V6 4p,Jeep
+017027-5,Wrangler Unlimited SAHARA 3.8 V6 4p,Jeep
+017030-5,Wrangler Unlimited Sport 3.6 V6 284cv 4p,Jeep
+017023-2,Wrangler Unlimited Sport 3.8 V6 199cv,Jeep
+070004-5,TOPIC ESCOLAR L 2.2 8V/ 2.0 16V 4p,Jinbei
+070005-3,TOPIC ESCOLAR SL 2.2 8V/ 2.0 16V 4p,Jinbei
+070001-0,TOPIC FURGAO L 2.2 8V/ 2.0 16V 4p,Jinbei
+070002-9,TOPIC VAN L 2.2 8V/ 2.0 16V 4p,Jinbei
+070007-0,TOPIC VAN Lon./GRAN TOPIC SL,Jinbei
+070003-7,TOPIC VAN SL 2.2 8V/ 2.0 16V 4p,Jinbei
+070006-1,TOPIC VAN STD 2.0 16V 4p,Jinbei
+070008-8,VKN VAN 2.0 16V 4p,Jinbei
+032001-3,Jipe Montez 4x4 CD Teto de Lona Diesel,JPX
+032002-1,Jipe Montez 4x4 CD Teto Rígido Diesel,JPX
+032004-8,Jipe Montez Std 4x4 Teto de Lona Diesel,JPX
+032005-6,Jipe Montez Std 4x4 Teto Rígido Diesel,JPX
+032003-0,Picape Montez 1.9 4x4 Diesel,JPX
+018002-5,Besta EST 2.7 Diesel (10/12lug.),Kia-Motors
+018003-3,Besta EST Full 2.7 Diesel (10/12lug.),Kia-Motors
+018004-1,Besta Furgão 2.2 Diesel,Kia-Motors
+018013-0,Besta Furgão 2.7 Diesel,Kia-Motors
+018042-4,Besta Furgão Grand 3.0 Diesel,Kia-Motors
+018014-9,Besta GS 2.7 8V 12L Diesel,Kia-Motors
+018015-7,Besta GS Full 2.7 Diesel,Kia-Motors
+018035-1,Besta GS Grand 3.0 8V 16L Diesel,Kia-Motors
+018001-7,Besta ST 2.2 Diesel (12lug.),Kia-Motors
+018027-0,Bongo K-2400 2.4 Diesel,Kia-Motors
+018065-3,Bongo K-2500 2.5 4x2 TB Diesel,Kia-Motors
+018101-3,Bongo K-2500 2.5 4x4 TB Diesel,Kia-Motors
+018028-9,Bongo K-2700 2.7 4x2/4x4 Diesel,Kia-Motors
+018058-0,Bongo K-2700 2.7 4x4 Basculante Diesel,Kia-Motors
+018048-3,Bongo K-2700 2.7 4x4 CD Diesel,Kia-Motors
+018029-7,Bongo K-3500/K-3600/110 3.6 Diesel,Kia-Motors
+018080-7,CADENZA EX 3.5 V6 24V Aut.,Kia-Motors
+018067-0,Carens EX 2.0 16V Aut.,Kia-Motors
+018045-9,Carens LS 1.8 16V 130cv Aut.,Kia-Motors
+018044-0,Carens LS 1.8 16V 130cv Mec.,Kia-Motors
+018016-5,Carnival 2.5 V6,Kia-Motors
+018081-5,Carnival EX 3.5 V6 24V 276cv Aut.,Kia-Motors
+018057-2,Carnival EX 3.8 V6 24V 242cv Aut.,Kia-Motors
+018043-2,Carnival GS 2.9 TDI 16V 125cv Diesel,Kia-Motors
+018084-0,Cerato 1.6 16 V Flex Mec.,Kia-Motors
+018085-8,Cerato 1.6 16V Flex Aut.,Kia-Motors
+018064-5,Cerato 1.6 16V Aut.,Kia-Motors
+018054-8,Cerato 1.6 16V Mec.,Kia-Motors
+018055-6,Cerato 2.0 16V Aut.,Kia-Motors
+018093-9,Cerato EX 2.0 16V Flex Aut.,Kia-Motors
+018082-3,Cerato KOUP 2.0 16V Aut.,Kia-Motors
+018092-0,Cerato SX 2.0 16V Flex Aut.,Kia-Motors
+018022-0,Ceres Pick-Up 2.2 Diesel,Kia-Motors
+018030-0,Clarus GLX 2.0 16V Aut.,Kia-Motors
+018010-6,Clarus GLX 2.0 16V Mec,Kia-Motors
+018031-9,Clarus Wagon GLX 2.0 16V Aut.,Kia-Motors
+018017-3,Clarus Wagon GLX 2.0 16V Mec.,Kia-Motors
+018089-0,Grand Carnival EX 3.3 V6 24V 270cv Aut.,Kia-Motors
+018039-4,Magentis EX 2.0 16V Aut.,Kia-Motors
+018062-9,Magentis LX 2.0 16V Aut,Kia-Motors
+018069-6,MOHAVE EX 3.0 V6 24V 256cv TB Dies. Aut.,Kia-Motors
+018068-8,MOHAVE EX 3.8 V6 24V 275cv 4x4 Aut.,Kia-Motors
+018072-6,MOHAVE EX 4.6 V8 32V 340cv 4x4 Aut.,Kia-Motors
+018099-8,Niro EX 1.6 GDI (Híbrido),Kia-Motors
+018100-5,Niro SX Prestige 1.6 GDI (Híbrido),Kia-Motors
+018052-1,Opirus GL 3.5 V6 24V 202cv Aut.,Kia-Motors
+018063-7,Opirus GL 3.8 V6 24V 267cv Aut.,Kia-Motors
+018086-6,OPTIMA 2.0 16V 165cv Aut.,Kia-Motors
+018083-1,OPTIMA 2.4 16V 180cv Aut.,Kia-Motors
+018060-2,Picanto EX 1.1/1.0/ 1.0 Flex Aut.,Kia-Motors
+018059-9,Picanto EX 1.1/1.0/ 1.0 Flex Mec.,Kia-Motors
+018090-4,Picanto GT 1.0 12V Flex Aut.,Kia-Motors
+018087-4,QUORIS EX 3.8 V6 24V 294cv Aut.,Kia-Motors
+018094-7,RIO EX 1.6 Flex Aut.,Kia-Motors
+018095-5,RIO LX 1.6 Flex Aut.,Kia-Motors
+018007-6,Sephia GTX 1.5 16V,Kia-Motors
+018008-4,Sephia GTX 1.6,Kia-Motors
+018019-0,Sephia LS 1.5 16V Aut.,Kia-Motors
+018018-1,Sephia LS 1.5 16V Mec.,Kia-Motors
+018011-4,Sephia SLX,Kia-Motors
+018032-7,Shuma LS 1.5 16V Aut.,Kia-Motors
+018023-8,Shuma LS 1.5 16V Mec.,Kia-Motors
+018073-4,Sorento 2.4 16V 4x2 Aut.,Kia-Motors
+018074-2,Sorento 2.4 16V 4x4 Aut.,Kia-Motors
+018088-2,Sorento 3.3 V6 24V 270cv 4x2 Aut.,Kia-Motors
+018075-0,Sorento 3.5 V6 24V 4x2 Aut.,Kia-Motors
+018076-9,Sorento 3.5 V6 24V 4x4 Aut.,Kia-Motors
+018047-5,Sorento EX 2.5 140/170cv 4x4 Aut.Diesel,Kia-Motors
+018056-4,Sorento EX 2.5 16V 4x4 Mec. Diesel,Kia-Motors
+018046-7,Sorento EX 3.5 V6 24V 197cv 4x4 Aut.,Kia-Motors
+018061-0,Sorento EX 3.8 V6 24V 267cv 4x4 Aut.,Kia-Motors
+018050-5,Sorento LX 2.5 16V 140cv 4x4 Aut. Diesel,Kia-Motors
+018051-3,Sorento LX 2.5 16V 140cv 4x4 Mec. Diesel,Kia-Motors
+018070-0,SOUL 1.6/ 1.6 16V FLEX Aut.,Kia-Motors
+018071-8,SOUL 1.6/ 1.6 16V FLEX Mec.,Kia-Motors
+018012-2,Sportage 2.0 16V Aut.,Kia-Motors
+018037-8,Sportage 2.0 8V TB-IC Diesel,Kia-Motors
+018033-5,Sportage DLX 2.0 16V Aut.,Kia-Motors
+018024-6,Sportage DLX 2.0 16V Mec.,Kia-Motors
+018009-2,Sportage DLX 2.2 Diesel Mec,Kia-Motors
+018098-0,Sportage EX 1.6 T-GDI (Híbrido),Kia-Motors
+018066-1,Sportage EX 2.0 16V Mec.,Kia-Motors
+018079-3,Sportage EX 2.0 16V/ 2.0 16V Flex Aut.,Kia-Motors
+018053-0,Sportage EX 2.7 V6 4x4 Aut.,Kia-Motors
+018097-1,Sportage EX Prestige 1.6 T-GDI (Híbrido),Kia-Motors
+018034-3,Sportage Grand 2.0 16V Aut.,Kia-Motors
+018020-3,Sportage Grand 2.0 16V Mec.,Kia-Motors
+018025-4,Sportage Grand 2.0 8V TB-IC Diesel,Kia-Motors
+018026-2,Sportage GTE 2.2 4x4 Diesel,Kia-Motors
+018049-1,Sportage LX 2.0 16V 142cv 5p,Kia-Motors
+018077-7,Sportage LX 2.0 16V/ 2.0 16V Flex Aut.,Kia-Motors
+018078-5,Sportage LX 2.0 16V/ 2.0 16V Flex Mec.,Kia-Motors
+018021-1,Sportage Targa 2.0 16V,Kia-Motors
+018091-2,Stinger GT 3.3 V6 Bi-Turbo 370cv Aut.,Kia-Motors
+018096-3,STONIC SX 1.0 TB Aut. (Híbrido),Kia-Motors
+019005-5,Laika 1.5,Lada
+019001-2,Laika 1.6,Lada
+019002-0,Laika SW 5p,Lada
+019003-9,Niva 1.6 RC/ Pantanal 4x4,Lada
+019007-1,Niva 1.6/ CD 4x4,Lada
+019006-3,Niva 1.7i 4x4,Lada
+019004-7,Samara 1.3/ 1.5,Lada
+078020-0,AVENTADOR 770-4 SVJ ROADSTER V12,Lamborghini
+078008-1,AVENTADOR LP 700-4,Lamborghini
+078009-0,AVENTADOR LP 700-4 ROADSTER,Lamborghini
+078017-0,AVENTADOR LP 770-4 SVJ,Lamborghini
+078012-0,AVENTADOR S LP 740-4,Lamborghini
+078016-2,AVENTADOR S LP 740-4 ROADSTER,Lamborghini
+078007-3,Gallardo Coupe LP550-2 Bicolore,Lamborghini
+078001-4,Gallardo Coupe LP560-4,Lamborghini
+078006-5,Gallardo Coupe LP570-4 Sup.Trof.Stradale,Lamborghini
+078004-9,Gallardo Coupe Superleggera LP570-4,Lamborghini
+078003-0,Gallardo Coupe Valentino Balboni LP550-2,Lamborghini
+078002-2,Gallardo Spyder LP560-4,Lamborghini
+078005-7,Gallardo Spyder Performante LP570-4,Lamborghini
+078010-3,HURACAN Coupe LP 610-4,Lamborghini
+078014-6,HURACAN Coupe Performante LP 640-4,Lamborghini
+078013-8,HURACAN Coupe RWD LP 580-2,Lamborghini
+078018-9,HURACAN EVO Coupe LP 640-4,Lamborghini
+078019-7,HURACAN EVO Spyder LP 640-4,Lamborghini
+078011-1,HURACAN Spyder LP 610-4,Lamborghini
+078021-9,HURACAN STO,Lamborghini
+078015-4,URUS LP-650-4,Lamborghini
+033226-7,Defe. 110 X-DY SE D300 Die Aut. (Hib.),Land-Rover
+033194-5,Defe. 110 X-DY.HSE D300 Die Aut. (Híb.),Land-Rover
+033179-1,Defender 110 2.0 Turbo HSE Si4 Aut.,Land-Rover
+033181-3,Defender 110 2.0 Turbo S Si4 Aut.,Land-Rover
+033180-5,Defender 110 2.0 Turbo SE Si4 Aut.,Land-Rover
+033048-5,Defender 110 2.4 122cv T.Diesel,Land-Rover
+033013-2,Defender 110 2.5 HCPU TDi CS Diesel,Land-Rover
+033018-3,Defender 110 2.5 TDi County Pers. Diesel,Land-Rover
+033014-0,Defender 110 2.5 TDi Hard Top Diesel,Land-Rover
+033015-9,Defender 110 2.5 TDi High Capacity Dies.,Land-Rover
+033016-7,Defender 110 2.5 TDi Personel Diesel,Land-Rover
+033220-8,Defender 110 75th 3.0 Diesel Aut. (Hib.),Land-Rover
+033195-3,Defender 110 HSE D300 Die. Aut.(Híb.),Land-Rover
+033052-3,Defender 110 LE FIRE & ICE 2.4 T. Diesel,Land-Rover
+033067-1,Defender 110 RAW 2.4 122cv T. Diesel,Land-Rover
+033050-7,Defender 110 SVX Lim.Edit. 2.4 T.Diesel,Land-Rover
+033036-1,Defender 110 TD5 2.5 4x4 Diesel,Land-Rover
+033001-9,Defender 110 TDI County SW Diesel,Land-Rover
+033004-3,Defender 110 TDI SW Diesel,Land-Rover
+033196-1,Defender 110 X D300 Die. Aut. (Híb.),Land-Rover
+033218-6,Defender 110 X-DY S D300 Die Aut. (Hib.),Land-Rover
+033010-8,Defender 130 Chassis CD Diesel,Land-Rover
+033011-6,Defender 130 High CAP Diesel,Land-Rover
+033012-4,Defender 130 TDI CD Diesel,Land-Rover
+033213-5,Defender 130 X 3.0 I6 Die.Aut.(Hibrido),Land-Rover
+033193-7,Defender 90 2.0 Turbo SE Si4 Aut.,Land-Rover
+033047-7,Defender 90 2.4 122cv T.Diesel,Land-Rover
+033017-5,Defender 90 2.5 TDi CS Diesel,Land-Rover
+033198-8,Defender 90 D300 HSE Diesel Aut.( Hibr.),Land-Rover
+033219-4,Defender 90 D300 S Diesel Aut. (Hibrido),Land-Rover
+033051-5,Defender 90 LE FIRE & ICE 2.4 T. Diesel,Land-Rover
+033066-3,Defender 90 RAW 2.4 122cv T.Diesel,Land-Rover
+033003-5,Defender 90 Soft Top Diesel,Land-Rover
+033049-3,Defender 90 SVX Lim.Edit. 2.4 T.Diesel,Land-Rover
+033006-0,Defender 90 TDI CSW Diesel,Land-Rover
+033002-7,Defender 90 TDI Hard Top Diesel,Land-Rover
+033005-1,Defender 90 TDI SW Diesel,Land-Rover
+033173-2,Disc. Sp. S 2.0 4x4 Dies. Aut. (Híb.),Land-Rover
+033154-6,Discov. Sp. HSE 2.0 TB 240cv Die. Aut,Land-Rover
+033008-6,Discovery ES 3.9 V8,Land-Rover
+033021-3,Discovery ES 4.0 V8 Aut.,Land-Rover
+033023-0,Discovery ES TD5 2.5 4x4 4p Diesel Aut.,Land-Rover
+033022-1,Discovery ES TD5 2.5 4x4 4p Diesel Mec.,Land-Rover
+033133-3,Discovery First Ed. 3.0 TD6 4x4 Die. Aut,Land-Rover
+033189-9,Discovery HSE 3.0 I6 Diesel Aut.,Land-Rover
+033158-9,Discovery HSE 3.0 V6 4x4 Aut.,Land-Rover
+033131-7,Discovery HSE 3.0 V6 4x4 TD6 Diesel Aut.,Land-Rover
+033132-5,Discovery HSE Lux. 3.0 TD6 4x4 Die. Aut.,Land-Rover
+033159-7,Discovery HSE Lux. 3.0 V6 4x4 Aut.,Land-Rover
+033197-0,Discovery Metrop. 3.0 4x4 Die. (Híb.),Land-Rover
+033217-8,Discovery R- Dyn HSE 3.0 4x4 Die. (Hib.),Land-Rover
+033216-0,Discovery R-Dynamic S 3.0 4x4 Die (Hib.),Land-Rover
+033106-6,Discovery RAW 3.0 4x4 TDV6 Diesel Aut.,Land-Rover
+033156-2,Discovery S 3.0 V6 4x4 Aut.,Land-Rover
+033155-4,Discovery S 3.0 V6 4x4 TD6 Diesel Aut.,Land-Rover
+033188-0,Discovery SE 3.0 I6 Diesel Aut.,Land-Rover
+033157-0,Discovery SE 3.0 V6 4x4 Aut.,Land-Rover
+033134-1,Discovery SE 3.0 V6 4x4 TD6 Diesel Aut.,Land-Rover
+033126-0,Discovery Sp. SE 2.0 4x4 Dies Aut.(Híb.),Land-Rover
+033171-6,Discovery Sp. SE R-Dyn 2.0 TB Die.(Híb.),Land-Rover
+057034-6,CT200h 1.8 16V Aut. (Híbrido),Lexus
+057035-4,CT200h F-Sport 1.8 16V Aut. (Híbrido),Lexus
+057020-6,ES-300 3.0,Lexus
+057027-3,ES-330 3.3 24V 228cv,Lexus
+057028-1,ES-350 3.5 24V 284cv,Lexus
+057047-8,ES300h 2.5 16V Aut. (Híbrido),Lexus
+057001-0,GS 300 3.0 V6 24V,Lexus
+057036-2,IS-250 2.5 24V 208cv Aut.,Lexus
+057037-0,IS-250 F Sport 2.5 24V 208cv Aut.,Lexus
+057030-3,IS-300 3.0 24V 231cv Aut.,Lexus
+057025-7,LS 400 4.0,Lexus
+057026-5,LS 430 4.3 32V 281cv,Lexus
+057029-0,LS 460 4.6 32V 347cv,Lexus
+057043-5,LS 500h 3.5 V6 24v Aut. (Híbrido),Lexus
+057031-1,LS-460L 4.6 V8 32v 347cv Aut.,Lexus
+057039-7,NX-200t F-Sport 2.0 16v 238cv Aut.,Lexus
+057038-9,NX-200t Luxury 2.0 16V 238cv Aut.,Lexus
+057042-7,NX-300 Dynamic 2.0 16V 238cv Aut.,Lexus
+057040-0,NX-300 F-Sport 2.0 16V 238cv Aut.,Lexus
+057041-9,NX-300 Luxury 2.0 16V 238cv Aut.,Lexus
+057045-1,NX-300h Dynamic 2.5 16V Aut. (Híbrido),Lexus
+057044-3,NX-300h F-Sport 2.5 16V Aut. (Híbrido),Lexus
+057046-0,NX-300h Luxury 2.5 16V Aut. (Híbrido),Lexus
+057054-0,NX-350h Dynamic 2.5 16V Aut. (Híbrido),Lexus
+057055-9,NX-350h F-Sport 2.5 16V Aut. (Híbrido),Lexus
+057053-2,NX-350h Luxury 2.5 16V Aut. (Híbrido),Lexus
+057002-8,RX 300 3.0 V6 24V,Lexus
+057032-0,RX-350 3.5 24V Aut.,Lexus
+057033-8,RX-350 F-Sport 3.5 24V Aut.,Lexus
+057052-4,RX-450h F-Sport 3.5 24V V6 Aut.(Híbrido),Lexus
+057051-6,RX-450h Luxury 3.5 24V V6 Aut. (Híbrido),Lexus
+057056-7,RX-500h F-Sport 2.4 16V Aut. (Híbrido),Lexus
+057003-6,SC 400 4.0 V8,Lexus
+057050-8,UX-250h Dynamic 2.0 16V Aut. (Híbrido),Lexus
+057048-6,UX-250h F-Sport 2.0 16V Aut. (Híbrido),Lexus
+057049-4,UX-250h Luxury 2.0 16V Aut. (Híbrido),Lexus
+077001-9,320 ELITE 1.3 16V 88cv 5p,Lifan
+077005-1,530 1.5 16V 103cv 4p,Lifan
+077006-0,530 TALENT 1.5 16V 103cv 4p,Lifan
+077002-7,620 TALENT 1.6 16V 106cv 4p,Lifan
+077004-3,FOISON 1.3 16V 85cv 2p,Lifan
+077003-5,X60 1.8 16V 128cv 5p Mec.,Lifan
+077007-8,X60 VIP 1.8 16V 128cv 5p Aut.,Lifan
+077008-6,X80 VIP 2.0 Turbo 184cv 5p Aut.,Lifan
+063001-2,H1 1.8 20V Turbo 180cv 2p,Lobini
+047001-5,Elan S-2 1.6 16V,Lotus
+047002-3,Esprit S-4 2.2 16V,Lotus
+065007-2,PIK-UP CD 2.2 4X2 (diesel) Mec.,Mahindra
+065005-6,PIK-UP CD 2.2 4X4 (diesel) Mec.,Mahindra
+065006-4,PIK-UP CS 2.2 4X2 (diesel) Mec.,Mahindra
+065004-8,PIK-UP CS 2.2 4X4 (diesel) Mec.,Mahindra
+065003-0,SCORPIO 2.6 CD TB Diesel CRDe 4x4,Mahindra
+065002-1,SCORPIO 2.6 CS/ Chassi TB Dies. CRDe 4x4,Mahindra
+065001-3,SCORPIO GLX SUV 2.6 TB Diesel CRDe 4WD,Mahindra
+065008-0,SUV 2.2 4x4 (diesel) Mec.,Mahindra
+034003-0,222 SE/SR 2.0 V6,Maserati
+034004-9,228,Maserati
+034001-4,3200 GT Cupê,Maserati
+034011-1,3200 GT Cupê Aut.,Maserati
+034005-7,430 2.0 V6,Maserati
+034006-5,430 II 2.0 V6,Maserati
+034012-0,Coupé CC 4.2 V8 32V 390cv,Maserati
+034007-3,Ghibli 2.0 V6,Maserati
+034027-8,Ghibli 3.0 V6 Aut.,Maserati
+034033-2,Ghibli GT 2.0 V6 (Híbrido),Maserati
+034026-0,Ghibli S Q4 3.0 V6 Aut.,Maserati
+034028-6,Gran Turismo Sport 4.7 V8 32V 460cv,Maserati
+034023-5,GranCabrio 4.7 V8 32V 440cv,Maserati
+034016-2,GranSport 4.2 V8 32V 400cv,Maserati
+034017-0,GranSport Spyder 4.2 V8 32V 400cv,Maserati
+034018-9,GranTurismo 4.2 V8 32V 405cv,Maserati
+034024-3,GranTurismo MC Stradale 4.7 V8 32V 450cv,Maserati
+034021-9,GranTurismo S 4.7 V8 32V/ MC Line,Maserati
+034029-4,Levante 3.0 V6 350cv Aut.,Maserati
+034032-4,Levante GT 2.0 330cv Aut. (Híb.),Maserati
+034030-8,Levante S 3.0 V6 430cv Aut.,Maserati
+034031-6,Levante Trofeo 3.8 V8 590cv Aut.,Maserati
+034019-7,Quattroporte Automatica 4.2 32V 400cv,Maserati
+034002-2,Quattroporte Evolucione Aut.,Maserati
+034010-3,Quattroporte Evolucione Mec.,Maserati
+034014-6,Quattroporte Executive 4.2 32V 400cv,Maserati
+034025-1,Quattroporte GTS 3.8 V8 32V 530cv,Maserati
+034020-0,Quattroporte S 4.7 V8 32V 430cv,Maserati
+034015-4,Quattroporte Sport 4.2 32V 400cv/430cv,Maserati
+034022-7,Quattroporte Sport GT-S 4.7 V8 32V 440cv,Maserati
+034008-1,Shamal 3.2 V8,Maserati
+034013-8,Spyder CC 4.2 V8 32V 390cv,Maserati
+034009-0,Spyder IE 2.0 V6,Maserati
+058001-5,Pick-Up 4x2 Curto/Longo 2.5 TDI Diesel,Matra
+058002-3,Pick-Up 4x4 Curto/Longo 2.5 TDI Diesel,Matra
+058003-1,Pick-Up CD 4x2 Curto/Longo 2.5 TDI Dies.,Matra
+058004-0,Pick-Up CD 4x4 Curto/Longo 2.5 TDI Dies.,Matra
+020018-2,323 1.6 16V,Mazda
+020001-8,626 GLX,Mazda
+020002-6,626 GT,Mazda
+020022-0,626 Sedan Aut.,Mazda
+020014-0,626 Sedan High,Mazda
+020013-1,626 Sedan Mec.,Mazda
+020015-8,626 Sedan Top,Mazda
+020016-6,626 SW,Mazda
+020017-4,626 SW High,Mazda
+020003-4,929 V6 Aut,Mazda
+020010-7,B-2500 Pick-Up 2.5 Diesel,Mazda
+020025-5,B-2500 Pick-Up 4x4 2.5 Diesel,Mazda
+020011-5,B-2500 Pick-Up CD 4x4 2.5 Diesel,Mazda
+020007-7,B2200 Pick-Up 2.2 Diesel,Mazda
+020008-5,B2200 Pick-Up CD 2.2 Diesel,Mazda
+020019-0,Millenia 3.0 V6 24V,Mazda
+020004-2,MPV Minivan Aut,Mazda
+020005-0,MX-3 1.6 16V,Mazda
+020020-4,MX-3 GS 1.8 V6 24V,Mazda
+020006-9,MX-5 Mec,Mazda
+020021-2,Navajo LX 3.0 V6,Mazda
+020023-9,Protegé Aut.,Mazda
+020024-7,Protegé High,Mazda
+020009-3,Protegé Mec.,Mazda
+020012-3,RX 7 2.6 Turbo,Mazda
+090001-0,540C Coupe 3.8 Bi-Turbo V8,Mclaren
+090005-2,570S Coupé 3.8 Bi-Turbo V8,Mclaren
+090003-6,570S GT Coupé 3.8 Bi-Turbo V8,Mclaren
+090002-8,570S Spider 3.8 Bi-Turbo V8,Mclaren
+090006-0,600LT Coupe 3.8 Bi-Turbo V8,Mclaren
+090010-9,600LT Spider 3.8 Bi-Turbo V8,Mclaren
+090004-4,720S Coupe 4.0 Bi-Turbo V8 2p,Mclaren
+090007-9,720S Spider 4.0 Bi-Turbo V8 2p,Mclaren
+090009-5,765LT Coupe 4.0 Bi-Turbo V8,Mclaren
+090012-5,765LT Spider 4.0 Bi-Turbo V8,Mclaren
+090011-7,Artura Coupe 3.0 V6 2p (Híbrido),Mclaren
+090008-7,GT Coupé 4.0 Bi-Turbo V8 2p,Mclaren
+021060-9,180-D Pick-Up/Furgão 2.4 Diesel,Mercedes-Benz
+021061-7,180-D Van 2.4 Diesel,Mercedes-Benz
+021062-5,190-E 2.3,Mercedes-Benz
+021063-3,230-E 2.3,Mercedes-Benz
+021067-6,260-E 2.6,Mercedes-Benz
+021068-4,300-D 3.0 Diesel,Mercedes-Benz
+021069-2,300-E 3.0,Mercedes-Benz
+021045-5,300-SE 3.0/3.2,Mercedes-Benz
+021070-6,300-SL 3.0,Mercedes-Benz
+021071-4,300-TE Wagon 3.0,Mercedes-Benz
+021072-2,500-E 5.0,Mercedes-Benz
+021047-1,500-SEC/ SL,Mercedes-Benz
+021074-9,500-SEL 5.0/ 5.6,Mercedes-Benz
+021075-7,560-SEL 5.6,Mercedes-Benz
+021408-6,A 200 1.3 TB Advance Aut.,Mercedes-Benz
+021417-5,A 200 1.3 TB Hatch Aut.,Mercedes-Benz
+021407-8,A 200 1.3 TB Style Aut.,Mercedes-Benz
+021509-0,A 200 AMG Line 1.3 TB Aut.,Mercedes-Benz
+021458-2,A 250 2.0 TB Hatch,Mercedes-Benz
+021402-7,A 250 2.0 TB Hatch Vision,Mercedes-Benz
+021401-9,A 250 2.0 TB Launch Edition,Mercedes-Benz
+021447-7,A-35 AMG 4MATIC 2.0 TB Aut.,Mercedes-Benz
+021448-5,A-35 AMG Sedan 4MATIC 2.0 TB Aut.,Mercedes-Benz
+021452-3,A-45 S AMG 4MATIC CGI 2.0 TB Aut.,Mercedes-Benz
+021414-0,A35 AMG Laun. Edition 4MATIC 2.0 TB Aut,Mercedes-Benz
+021331-4,C-180 1.6 Turbo 16V/Flex 16V Aut.,Mercedes-Benz
+021308-0,C-180 CGI Avant. 1.6/1.6 FlexTB 16V Aut.,Mercedes-Benz
+021239-3,C-180 CGI Classic 1.8 16V 156cv Aut.,Mercedes-Benz
+021246-6,C-180 CGI Coupe 1.8 16V 156cv Aut.,Mercedes-Benz
+021377-2,C-180 CGI Coupe Avant. 1.6 TB 16V Aut.,Mercedes-Benz
+021436-1,C-180 CGI Coupe Sport 1.5 TB 16V Aut.,Mercedes-Benz
+021281-4,C-180 CGI Coupe Sport 1.6 TB 16V Aut.,Mercedes-Benz
+021320-9,C-180 CGI Estate Avant. 1.6 TB 16V Aut.,Mercedes-Benz
+021307-1,C-180 CGI Exc. 1.6/1.6 Flex TB 16V Aut.,Mercedes-Benz
+021280-6,C-180 CGI Sport 1.6 TB 16V 156cv Aut.,Mercedes-Benz
+021255-5,C-180 CGI Touring 1.8 16V Aut.,Mercedes-Benz
+021282-2,C-180 CGI Touring Sport 1.6 TB Aut.,Mercedes-Benz
+021001-3,C-180 Classic/Classic Plus/Elegance,Mercedes-Benz
+021230-0,C-180 Kompressor Classic 1.6 16V Aut.,Mercedes-Benz
+021151-6,C-180 Kompressor Classic 1.8 16V 143cv,Mercedes-Benz
+021399-3,C-200 1.5 TB 16V 183cv Aut. (Híbrido),Mercedes-Benz
+021468-0,C-200 AMG Line EQ Boost 1.5 TB (Hib.),Mercedes-Benz
+021310-1,C-200 Avantgarde 2.0 TB 16V 184cv Aut.,Mercedes-Benz
+021233-4,C-200 CGI Avantgarde 1.8 16V 184cv Aut.,Mercedes-Benz
+021234-2,C-200 CGI Sport 1.8 TB 16V 184cv Aut.,Mercedes-Benz
+021237-7,C-200 CGI Touring Avantgarde 1.8 16V Aut,Mercedes-Benz
+021076-5,C-200 Classic/Sport,Mercedes-Benz
+021123-0,C-200 Kompressor 2.0 V6 16v 4p Aut.,Mercedes-Benz
+021193-1,C-200 Kompressor Avant.1.8 16V Aut,Mercedes-Benz
+021202-4,C-200 Kompressor Classic 1.8 16V Aut.,Mercedes-Benz
+021143-5,C-200 Sportcoupé Komp. 2.0 16V 163cv Aut,Mercedes-Benz
+021142-7,C-200 Touring Komp. 2.0 16V 163cv 5p Aut,Mercedes-Benz
+021210-5,C-200 Touring Komp. Avant. 1.8 16V Aut.,Mercedes-Benz
+021002-1,C-220 Classic/Elegance/Sport,Mercedes-Benz
+021181-8,C-230 Avantgarde 2.5 V6 24V 204cv Aut,Mercedes-Benz
+021132-0,C-230 Komp. Sportcoupé 2.3 16V 197cv Aut,Mercedes-Benz
+021003-0,C-230 Kompressor Avantgarde,Mercedes-Benz
+021077-3,C-230 Sport/ Eleg./Touring Eleg.Plus 2.3,Mercedes-Benz
+021192-3,C-230 Touring Avant. 2.5 24V 204cv Aut.,Mercedes-Benz
+021022-6,C-230 Touring Kompressor,Mercedes-Benz
+048001-0,Mystique GS 2.5 V6 Mec.,Mercury
+048002-9,Sable LS 3.0 V6,Mercury
+076001-3,550 1.8 16V Turbo 170cv Aut.,MG
+076002-1,MG6 1.8 16V Turbo 170cv Aut.,MG
+071029-6,COOPER 1.5 Turbo 12V 3p Aut.,MINI
+071033-4,COOPER 1.5 Turbo 12V 5p Aut.,MINI
+071002-4,COOPER 1.6 Aut.,MINI
+071001-6,COOPER 1.6 Mec.,MINI
+071043-1,COOPER CABRIO 1.5 Turbo 12V Aut.,MINI
+071005-9,COOPER CABRIO 1.6 Aut.,MINI
+071012-1,COOPER CABRIO John Works 1.6 Mec.,MINI
+071024-5,COOPER CABRIO John Works 1.6 Aut.,MINI
+071044-0,COOPER CABRIO John Works 2.0 Aut.,MINI
+071006-7,COOPER CABRIO S 1.6 Aut.,MINI
+071036-9,COOPER CABRIO S 2.0 16V Aut.,MINI
+071020-2,COOPER CABRIO S HIGHGATE 1.6 Aut.,MINI
+071015-6,COOPER Clubman 1.6 Aut.,MINI
+071046-6,COOPER Clubman John Work ALL4 2.0 Aut.,MINI
+071051-2,COOPER COU. SE SHAD. ED. ALL4 1.5 (Híb.),MINI
+071027-0,COOPER Country. John Works ALL4 1.6 Aut.,MINI
+071041-5,COOPER Country. John Works ALL4 2.0 Aut.,MINI
+071037-7,COOPER Countryman 1.5 Turbo Aut.,MINI
+071010-5,COOPER Countryman 1.6 Aut.,MINI
+071009-1,COOPER Countryman S 1.6 Aut.,MINI
+071038-5,COOPER Countryman S 2.0 Turbo Aut.,MINI
+071007-5,COOPER Countryman S ALL4 1.6 Aut.,MINI
+071039-3,COOPER Countryman S ALL4 2.0 Turbo Aut.,MINI
+071045-8,COOPER Countryman S E ALL4 1.5 (Híb.),MINI
+071013-0,COOPER COUPE 1.6 Aut.,MINI
+071022-9,COOPER COUPE John Works 1.6 Aut.,MINI
+071014-8,COOPER COUPE S 1.6 Aut.,MINI
+071021-0,COOPER John Works 1.6 Aut.,MINI
+071008-3,COOPER John Works 1.6 Mec.,MINI
+071034-2,COOPER John Works 2.0 Turbo 3p Aut.,MINI
+071056-3,COOPER John Works 25K Edit. 2.0 Turbo 3p,MINI
+071047-4,COOPER John Works GP3 2.0 Turbo 3p Aut.,MINI
+071053-9,COOPER John.W.Pat.Moss 2.0 Turbo 3p Aut.,MINI
+071019-9,COOPER PACEMAN S 1.6 16V 184cv Aut.,MINI
+071026-1,COOPER PACEMAN S ALL4 1.6 16V Aut.,MINI
+071028-8,COOPER PACEMAN S John Works ALL4 1.6 Aut,MINI
+071017-2,COOPER ROADSTER 1.6 Aut.,MINI
+071023-7,COOPER ROADSTER John Works 1.6 Aut.,MINI
+071018-0,COOPER ROADSTER S 1.6 Aut.,MINI
+071003-2,COOPER S 1.6 Aut.,MINI
+071030-0,COOPER S 2.0 Turbo 16v 3p Aut.,MINI
+071031-8,COOPER S 2.0 Turbo 16V 3p Mec.,MINI
+071032-6,COOPER S 2.0 Turbo 16V 5p Aut.,MINI
+071025-3,COOPER S BAYSWATER 1.6 Aut.,MINI
+071004-0,COOPER S Clubman 1.6 Aut.,MINI
+071035-0,COOPER S Clubman 2.0 Aut.,MINI
+071040-7,COOPER S SEVEN 2.0 TURBO 16V 3p Aut.,MINI
+071049-0,COOPER SE Exclusive 3p (Elétrico),MINI
+071055-5,COOPER SE Multitone Edit. 3p (Elétrico),MINI
+071052-0,COOPER SE Resolute Edition 3p (Elétrico),MINI
+071054-7,COOPER SE Sport 3p (Elétrico),MINI
+071048-2,COOPER SE Top 3p (Elétrico),MINI
+071050-4,COOPER SE Top Collection 3p (Elétrico),MINI
+071042-3,ONE 1.2 12V Turbo 2p Mec.,MINI
+071011-3,ONE 1.6 Mec.,MINI
+071016-4,ONE 1.6 Aut.,MINI
+022041-8,3000 GT SL 3.0,Mitsubishi
+022001-9,3000 GT VR-4,Mitsubishi
+022097-3,Airtrek 2.0 16V TB-IC 202cv 4x4 5p,Mitsubishi
+022077-9,Airtrek 2.4 16V 163cv/ 136cv 4x4 5p Aut.,Mitsubishi
+022140-6,ASX 2.0 16V 4x4 Aut.(By Armura-Blind.),Mitsubishi
+022113-9,ASX 2.0 16V 160cv Aut.,Mitsubishi
+022114-7,ASX 2.0 16V 160cv Mec.,Mitsubishi
+022142-2,ASX 2.0 16V 4x2 Aut.(By Amura-Blind.),Mitsubishi
+022162-7,ASX 2.0 16V 4x2 Flex Aut.,Mitsubishi
+022115-5,ASX 2.0 16V 4x4 160cv Aut.,Mitsubishi
+022163-5,ASX 2.0 16V 4x4 Flex Aut.,Mitsubishi
+022177-5,ASX GLS FWD 2.0 16V Flex Aut.,Mitsubishi
+022175-9,ASX HPE AWD 2.0 16V Flex Aut.,Mitsubishi
+022176-7,ASX HPE FWD 2.0 16V Flex Aut.,Mitsubishi
+022174-0,ASX HPE-S AWD Flex 2.0 16V Aut.,Mitsubishi
+022146-5,ASX O NEILL 2.0 16V 160cv Aut.,Mitsubishi
+022155-4,ASX OUTDOOR 2.0 4x2 16V 160cv Aut.,Mitsubishi
+022149-0,ASX OUTDOOR 2.0 4X4 16V 160 cv Mec.,Mitsubishi
+022156-2,ASX-S 2.0 16V 160cv Aut.,Mitsubishi
+022002-7,Colt GLXi,Mitsubishi
+022003-5,Colt GTi Mec,Mitsubishi
+022030-2,Diamant LS 3.0 V6,Mitsubishi
+022182-1,Eclipse Cross GLS 1.5 16V 165cv Aut.,Mitsubishi
+022181-3,Eclipse Cross HPE 1.5 16V 165cv Aut.,Mitsubishi
+022170-8,Eclipse Cross HPE-S 1.5 16V 165cv Aut.,Mitsubishi
+022169-4,Eclipse Cross HPE-S 1.5 AWC 165cv Aut.,Mitsubishi
+022193-7,Eclipse Cross HPE-S Outdoor 1.5 AWC Aut.,Mitsubishi
+022197-0,Eclipse Cross HPE-S Sport 1.5 16V Aut.,Mitsubishi
+022194-5,Eclipse Cross HPE-S Sport 1.5 AWC Aut.,Mitsubishi
+022004-3,Eclipse GS/ GS Turbo Mec,Mitsubishi
+022032-9,Eclipse GST 2.0 16V Turbo,Mitsubishi
+022031-0,Eclipse GSX 2.0 16V Turbo,Mitsubishi
+022059-0,Eclipse GT 3.0 V6 24V,Mitsubishi
+022096-5,Eclipse GT 3.8 V6 267cv,Mitsubishi
+022042-6,Expo LRV Sport 2.3 16V,Mitsubishi
+022005-1,Expo SP Van 2.3 16V,Mitsubishi
+022025-6,Galant 2.0,Mitsubishi
+022026-4,Galant 2.5 V6,Mitsubishi
+022006-0,Galant ES,Mitsubishi
+022056-6,Galant GS 2.0 V6,Mitsubishi
+022085-0,GRANDIS 2.4 16V 163cv 5p Aut.,Mitsubishi
+022070-1,L200 2.5 4x2 CD Turbo Diesel,Mitsubishi
+022008-6,L200 2.5 4x2 Turbo Diesel,Mitsubishi
+022009-4,L200 2.5 4x4 CD Turbo Diesel,Mitsubishi
+022069-8,L200 Evolution 3.2 4x4 TB Int. Diesel,Mitsubishi
+022028-0,L200 GL 2.5 4X4 CD Diesel,Mitsubishi
+022029-9,L200 GLS 2.5 4X4 CD Diesel,Mitsubishi
+022080-9,L200 GLS Sport 2.5 4x4 121cv CD DTI Dies,Mitsubishi
+022071-0,L200 HPE 2.5 8V 95cv/118cv TB-IC Diesel,Mitsubishi
+022060-4,L200 L 2.5 4X4 CD Turbo Diesel,Mitsubishi
+022092-2,L200 OUTDOOR GLS 2.5 4X4 CD TDI Diesel,Mitsubishi
+022094-9,L200 OUTDOOR HPE 2.5 4x4 CD T.Dies. Aut.,Mitsubishi
+022093-0,L200 OUTDOOR HPE 2.5 4x4 CD T.Dies. Mec.,Mitsubishi
+022076-0,L200 RI/ RII/ RIII CD 2.5 TB Int. Diesel,Mitsubishi
+022081-7,L200 Savana 2.5 4x4 121cv CD DTI Dies.,Mitsubishi
+022043-4,L200 Sport 2.5 4x4 CD Turbo Diesel,Mitsubishi
+022078-7,L200 Sport HPE 2.5 4x4 CD DTI Dies. Aut.,Mitsubishi
+022079-5,L200 Sport HPE 2.5 4x4 CD DTI Dies. Mec.,Mitsubishi
+022084-1,L200 Sport RS 2.5 CD DTI (passeio) Dies.,Mitsubishi
+022153-8,L200 T. OUTDOOR 3.2 CD TB Int.Dies. Mec.,Mitsubishi
+049001-6,Picape BG-Truck CD Turbo Diesel,Miura
+023051-0,350Z 3.5 V6 280cv/ 312cv 2p,Nissan
+023020-0,Altima GXE 2.4 16V,Nissan
+023021-9,Altima SE 2.4 16V,Nissan
+023124-0,ALTIMA SL 2.5 16V 4p Aut.,Nissan
+023022-7,AX 6.5D Turbo Diesel,Nissan
+023024-3,D-21 Pick-Up CD 4x2/4x4 2.7 Diesel,Nissan
+023023-5,D-21 Pick-Up CS 4x2/4x4 2.7 Diesel,Nissan
+023160-6,Frontier ATTAC.CD 4x4 2.3 Bi-TB Die. Aut,Nissan
+023012-0,Frontier AX 3.2 CD Diesel,Nissan
+023041-3,Frontier AX CD 4x4 2.5 TB Interc. Diesel,Nissan
+023011-1,Frontier DX 3.2 CD Diesel,Nissan
+023102-9,Frontier LE ATTACK CD 4x4 2.5 TB Die.Aut,Nissan
+023153-3,Frontier LE CD 4x4 2.3 Bi-TB Diesel Aut.,Nissan
+023059-6,Frontier LE CD 4x4 2.5 TB dies.(Import.),Nissan
+023080-4,Frontier LE CD 4x4 2.5 TB Diesel Aut.,Nissan
+023079-0,Frontier LE CD 4x4 2.5 TB Diesel Mec.,Nissan
+023185-1,Frontier PLATI. CD 2.3 Bi-TB Dies.Aut.,Nissan
+023125-8,Frontier PLATINUM CD 4x4 2.5 TB Diesel,Nissan
+023184-3,Frontier PRO4X CD 4x4 2.3 Bi-TB Die. Aut,Nissan
+023121-5,Frontier S CD 4x2 2.5 TB Diesel,Nissan
+023161-4,Frontier S CD 4x4 2.3 TB Diesel Mec.,Nissan
+023122-3,Frontier S CD 4x4 2.5 TB Diesel,Nissan
+023100-2,Frontier SE ATTACK CD 4x2 2.5 TB Diesel,Nissan
+023101-0,Frontier SE ATTACK CD 4x4 2.5 TB Diesel,Nissan
+023157-6,Frontier SE CD 4x4 2.3 Bi-TB Diesel Aut.,Nissan
+023052-9,Frontier SE Serrana CD 4x4 2.8 TB Dies,Nissan
+023069-3,Frontier SE Vibe CD 2.8 TDI Dies.,Nissan
+023046-4,Frontier SE/ SE ONE CD 4x2 2.8 TDI Dies,Nissan
+023077-4,Frontier SE/SE Strik CD 4x2 2.5 TB Dies.,Nissan
+023078-2,Frontier SE/SE Strik CD 4x4 2.5 TB Dies.,Nissan
+023047-2,Frontier SE/SE Strik/ONE CD 4x4 2.8 Dies,Nissan
+023070-7,Frontier SEL CD 4x4 2.5 TB Diesel,Nissan
+023071-5,Frontier SEL CD 4x4 2.5 TB Diesel Aut.,Nissan
+023118-5,Frontier SL CD 4x4 2.5TB Diesel Aut,Nissan
+023128-2,Frontier SV AT. CD 4x4 2.5 TB Dies. Aut.,Nissan
+023117-7,Frontier SV AT.CD 4x4 2.5 TB Diesel Mec.,Nissan
+023116-9,Frontier SV ATTACK CD 4x2 2.5 TB Diesel,Nissan
+023183-5,Frontier X-GEAR CD 4x4 2.3 Bi-TB Die.Aut,Nissan
+023081-2,Frontier XE CD 4x4 2.5 TB Diesel,Nissan
+023056-1,Frontier XE ATTACK CD 2.8 TDI Diesel,Nissan
+023076-6,Frontier XE CD 4x2 2.5 TB Diesel,Nissan
+023159-2,Frontier XE CD 4x4 2.3 Bi-TB Diesel Aut.,Nissan
+023048-0,Frontier XE CS 4x2 2.8 TB Interc. Dies.,Nissan
+023044-8,Frontier XE/ XE TIT. CD 4x2 2.8 TDI Dies,Nissan
+023045-6,Frontier XE/ XE TIT. CD 4x4 2.8 TDI Dies,Nissan
+023151-7,GT-R 3.8 V6 BiTurbo Aut.,Nissan
+023025-1,Infinit 3.0,Nissan
+023186-0,KICKS Active 1.6 16V Flex Aut.,Nissan
+023173-8,KICKS Active S 1.6 16V Flex Aut.,Nissan
+023180-0,KICKS Advance 1.6 16V Flex Aut.,Nissan
+023181-9,KICKS Exclusive 1.6 16V Flex Aut.,Nissan
+023148-7,KICKS Rio 2016 1.6 16V FlexStar 5p Aut.,Nissan
+023156-8,KICKS S 1.6 16V Flex 5p Aut.,Nissan
+023155-0,KICKS S 1.6 16V FlexStar 5p Mec.,Nissan
+023158-4,KICKS S Direct 1.6 16V Flex 5p Aut.,Nissan
+023178-9,KICKS Sense 1.6 16V Flex Aut.,Nissan
+023179-7,KICKS Sense 1.6 16V Flex Mec.,Nissan
+023149-5,KICKS SL 1.6 16V FlexStar 5p Aut.,Nissan
+023165-7,KICKS Special Ed. 1.6 16V Flex 5p Aut.,Nissan
+023166-5,KICKS Special Ed.1.6 16V Flex 5p Mec.,Nissan
+024042-7,106 KID 1.0,Peugeot
+024028-1,106 Passion 1.0 3p,Peugeot
+024066-4,106 Passion 1.0 5p,Peugeot
+024078-8,106 Quiksilver 1.0 3p,Peugeot
+024026-5,106 Selection 1.0 3p,Peugeot
+024067-2,106 Selection 1.0 5p,Peugeot
+024027-3,106 Soleil 1.0 3p,Peugeot
+024068-0,106 Soleil 1.0 5p,Peugeot
+024001-0,106 XN 3p e 5p,Peugeot
+024002-8,106 XT,Peugeot
+024211-0,2008 Allure 1.6 Flex 16V 5p Aut.,Peugeot
+024210-1,2008 Allure 1.6 Flex 16V 5p Mec.,Peugeot
+024240-3,2008 Allure Bus. 1.6 Flex 5p Aut.,Peugeot
+024257-8,2008 Allure Essencial 1.6 Flex 16V Aut.,Peugeot
+024245-4,2008 Allure Pack 1.6 Flex 16V Aut.,Peugeot
+024248-9,2008 Allure Pack Bus. 1.6 Flex Aut.,Peugeot
+024227-6,2008 Crossway 1.6 Flex 16V 5p Aut.,Peugeot
+024213-6,2008 Griffe 1.6 Flex 16V 5p Aut.,Peugeot
+024212-8,2008 Griffe 1.6 Flex 16V 5p Mec.,Peugeot
+024246-2,2008 Griffe 1.6 Turbo Flex 16V 5p Aut.,Peugeot
+024214-4,2008 Griffe 1.6 Turbo Flex 16V 5p Mec.,Peugeot
+024270-5,2008 Roadtrip 1.6 Flex 16V 5p Aut.,Peugeot
+024252-7,2008 SKYWALKER 1.6 Turbo Flex 16V Aut.,Peugeot
+024242-0,2008 Style 1.6 Flex 16V 5p Aut.,Peugeot
+024266-7,2008 Style 1.6 Turbo Flex 16V 5p Aut.,Peugeot
+024064-8,205 CJ Cabriolet,Peugeot
+024065-6,205 CTi Cabriolet 1.4,Peugeot
+024055-9,205 GTi 1.4,Peugeot
+024003-6,205 XSi/ Junior 1.4 3p,Peugeot
+024132-6,206 Allure 1.6 Flex 16V 3p,Peugeot
+024133-4,206 Allure 1.6 Flex 16V 5p,Peugeot
+024134-2,206 Automatic (feline)1.6 Flex 16V 5p,Peugeot
+024080-0,206 CC 1.6 16V 2p,Peugeot
+024104-0,206 Feline 1.4/ 1.4 Flex 8V 5p,Peugeot
+024119-9,206 Holiday 1.4 8V 75cv 3p,Peugeot
+024120-2,206 Holiday 1.4 8V 75cv 5p,Peugeot
+024121-0,206 Holiday 1.6 Flex 16V 3p,Peugeot
+024122-9,206 Holiday 1.6 Flex 16V 5p,Peugeot
+024130-0,206 Moonlight 1.4 Flex 8V 3p,Peugeot
+024131-8,206 Moonlight 1.4 Flex 8V 5p,Peugeot
+024030-3,206 Passion 1.6,Peugeot
+024088-5,206 Passion 1.6 16v 110cv 5p,Peugeot
+024102-4,206 Presence 1.4/ 1.4 Flex 8V 3p,Peugeot
+024103-2,206 Presence 1.4/ 1.4 Flex 8V 5p,Peugeot
+024031-1,206 Rallye 1.6,Peugeot
+024089-3,206 Rallye 1.6/ 1.6 Flex 16v 110cv 3p,Peugeot
+024096-6,206 Select./Presence 1.6/1.6 Flex 16V 5p,Peugeot
+024095-8,206 Selection 1.6 16V 110cv 3p,Peugeot
+024082-6,206 Selection/ Sensation 1.0 16v 3p,Peugeot
+024084-2,206 Selection/ Sensation 1.0 16v 5p,Peugeot
+024123-7,206 Sensation 1.4 Flex 8V 3p,Peugeot
+024124-5,206 Sensation 1.4 Flex 8V 5p,Peugeot
+024085-0,206 Soleil 1.0 16v 5p,Peugeot
+024087-7,206 Soleil 1.6 16v 110cv 5p,Peugeot
+024029-0,206 Soleil 1.6 3p,Peugeot
+024069-9,206 Soleil 1.6 5p,Peugeot
+024081-8,206 Soleil/Quiksilver 1.0 16V 3p,Peugeot
+024086-9,206 Soleil/Quiksilver 1.6 16V 110cv 3p,Peugeot
+024135-0,206 SW Automatic (feline)1.6 Flex 16V 5p,Peugeot
+024129-6,206 SW ESCAPADE 1.6 16V Flex 5p,Peugeot
+050001-1,Gran Voyager LE 2.5,Plymouth
+050002-0,Sundance 2.5,Plymouth
+051001-7,Trans-AM 5.7 V8,Pontiac
+051002-5,Trans-Sport SE 3.1,Pontiac
+035069-9,718 Boxster 2.0 300cv,Porsche
+035139-3,718 Boxster 25Anos 4.0 400cv,Porsche
+035103-2,718 Boxster GTS 2.5 365cv,Porsche
+035127-0,718 Boxster GTS 4.0 400cv,Porsche
+035070-2,718 Boxster S 2.5 350cv,Porsche
+035138-5,718 Boxster Spyder 4.0 420cv,Porsche
+035147-4,718 Boxster Style Edition 2.0 300cv,Porsche
+035137-7,718 Boxster T 2.0 300cv,Porsche
+035084-2,718 Cayman 2.0 300cv,Porsche
+035129-6,718 Cayman GT4 4.0 420cv,Porsche
+035146-6,718 Cayman GT4 RS 4.0 500cv,Porsche
+035101-6,718 Cayman GTS 2.5 365cv,Porsche
+035133-4,718 Cayman GTS 4.0 400cv,Porsche
+035086-9,718 Cayman S 2.5 350cv,Porsche
+035149-0,718 Cayman Style Edition 2.0 300cv,Porsche
+035140-7,718 Cayman T 2.0 300cv,Porsche
+035148-2,718 Spyder 4.0 420cv,Porsche
+035155-5,718 Spyder RS 4.0 500cv,Porsche
+035094-0,911 4 GTS Targa 3.0 24V (991),Porsche
+035073-7,911 Carrera 4 Cabriolet 3.0 (991),Porsche
+035075-3,911 Carrera 4 Coupe 3.0 (991),Porsche
+035113-0,911 Carrera 4 GTS Cabri. 3.0 24V (992),Porsche
+035093-1,911 Carrera 4 GTS Coupe 3.0 24V (992),Porsche
+035066-4,911 Carrera 4 GTS Coupe 3.8 24V (991),Porsche
+035068-0,911 Carrera 4 GTS Targa 3.8 24V (991),Porsche
+035080-0,911 Carrera 4S Cabriolet 3.0 (991/992),Porsche
+035026-5,911 Carrera 4S Cabriolet-4 3.6/3.8,Porsche
+035078-8,911 Carrera 4S Coupe 3.0 (991/992),Porsche
+035023-0,911 Carrera 4S Coupe-4 3.6/3.8,Porsche
+035074-5,911 Carrera Cabriolet 3.0 (991/992),Porsche
+035003-6,911 Carrera Cabriolet 3.4/ 3.6 Mec.,Porsche
+035008-7,911 Carrera Cabriolet 3.4/ 3.6 Tiptronic,Porsche
+035004-4,911 Carrera Cabriolet-4 3.4 Mec.,Porsche
+035018-4,911 Carrera Cabriolet-4 3.4 Tiptronic,Porsche
+035001-0,911 Carrera Coupe,Porsche
+035076-1,911 Carrera Coupe 3.0 (991/992),Porsche
+035047-8,911 Carrera Coupe Black Edi. 3.6/3.4 24V,Porsche
+035046-0,911 Carrera Coupe GTS 3.8 24V 408cv,Porsche
+035006-0,911 Carrera Coupe Tiptronic,Porsche
+035002-8,911 Carrera Coupe-4 3.4/ 3.6,Porsche
+035007-9,911 Carrera Coupe-4 3.4/ 3.6 Tiptronic,Porsche
+035020-6,911 Carrera Evo Cabriolet,Porsche
+035022-2,911 Carrera Evo Cabriolet-4,Porsche
+035019-2,911 Carrera Evo Coupe,Porsche
+035021-4,911 Carrera Evo Coupe-4,Porsche
+035095-8,911 Carrera GTS Cabriolet 3.0 (992),Porsche
+035065-6,911 Carrera GTS Cabriolet 3.8 24V (991),Porsche
+035091-5,911 Carrera GTS Coupe 3.0 (992),Porsche
+035064-8,911 Carrera GTS Coupe 3.8 24V (991),Porsche
+035059-1,911 Carrera S 50th Coupe 3.8 24V(991),Porsche
+035072-9,911 Carrera S Cabriolet 3.0 (991/992),Porsche
+035032-0,911 Carrera S Cabriolet 3.8 24V,Porsche
+035050-8,911 Carrera S Cabriolet 3.8 24V (991),Porsche
+035077-0,911 Carrera S Coupe 3.0 (991/992),Porsche
+035028-1,911 Carrera S Coupe 3.8 24V,Porsche
+035049-4,911 Carrera S Coupe 3.8 24V (991),Porsche
+035106-7,911 Carrera T 3.0,Porsche
+035115-6,911 GT2 RS 3.8 V6 700cv (991),Porsche
+035099-0,911 GT3 4.0 500cv/510cv (991),Porsche
+035082-6,911 GT3 RS,Porsche
+083014-3,1500 LIMITED 5.7 CD 4x4 Aut.,RAM
+083013-5,1500 LIMITED NIGHT EDITION 5.7 4x4 Aut.,RAM
+083004-6,1500 REBEL 5.7 HEMI CD V8 4x4 Aut.,RAM
+083006-2,2500 LARAM. 6.7 Ed. ABQM TB CD 4X4 Die.,RAM
+083003-8,2500 LARAM. 6.7 NIGHT ED. TB CD 4x4 Die.,RAM
+083005-4,2500 LARAM. 6.7 RODEO ED. TB CD 4x4 Die.,RAM
+083001-1,2500 LARAMIE 6.7 TDI CD 4x4 Diesel,RAM
+083002-0,2500 LARAMIE TROPIV. 6.7 4x4 Diesel,RAM
+083009-7,3500 LARAM.6.7 NIGHT ED.TB CD 4X4 Die.,RAM
+083007-0,3500 LARAMIE 6.7 TB CD 4x4 Diesel,RAM
+083008-9,3500 LIMITED LONGHORN 6.7 TB CD Diesel,RAM
+083012-7,3500 YELLOWSTONE EDITION 6.7 TB CD Die.,RAM
+083010-0,CLASSIC LARAMIE 5.7 CD V8 4X4 Aut.,RAM
+083011-9,CLASSIC LARAMIE NIGHT ED. 5.7 4X4 Aut.,RAM
+083018-6,RAMPAGE LAR. HURR. 4 2.0 TB CD 4X4 Aut.,RAM
+083017-8,RAMPAGE LARAMIE 2.0 TB CD 4X4 Die. Aut.,RAM
+083019-4,RAMPAGE R/T HURRIC. 4 2.0 TB CD 4X4 Aut.,RAM
+083015-1,RAMPAGE REBEL 2.0 TB CD 4X4 Diesel Aut.,RAM
+083016-0,RAMPAGE REBEL HURR.4 2.0 TB CD 4X4 Aut.,RAM
+084003-3,LINK 1.3 16V 5p,Rely
+084001-7,PICK-UP Q22B CS 1.0 2p,Rely
+084004-1,PICK-UP Q22D CS 1.0 2p,Rely
+084005-0,PICK-UP Q22E CD 1.0 4p,Rely
+084002-5,VAN Q22 1.0 5p,Rely
+025001-5,19 16S/ RT 16V,Renault
+025002-3,19 RN,Renault
+025003-1,19 RT 1.8/ 1.8i,Renault
+025031-7,19 RT 1.8/ 1.8i Conv.,Renault
+025020-1,21 GTX 2.0,Renault
+025033-3,21 Nevada GTX 2.2,Renault
+025008-2,21 Nevada TXE 2.2,Renault
+025034-1,21 TXE/ TXi 2.2,Renault
+025306-5,CAPTUR Iconic 1.3 TB 16V Flex 5p Aut.,Renault
+025307-3,CAPTUR Intense 1.3 TB 16V Flex 5p Aut.,Renault
+025262-0,CAPTUR Intense 1.6 16V Flex 5p Aut.,Renault
+025258-1,CAPTUR Intense 2.0 16V Flex 5p Aut.,Renault
+025298-0,CAPTUR Intense Bose 1.6 16V Flex 5p Aut.,Renault
+025299-9,CAPTUR Intense Bose 2.0 16V Flex 5p Aut.,Renault
+025273-5,CAPTUR Life 1.6 16V Flex 5p Aut.,Renault
+025308-1,CAPTUR Zen 1.3 TB 16V Flex 5p Aut.,Renault
+025261-1,CAPTUR Zen 1.6 16V Flex 5p Aut.,Renault
+025257-3,CAPTUR Zen 1.6 16V Flex 5p Mec.,Renault
+025099-6,Clio Auth. /AIR Hi-Flex 1.6 16V 5p,Renault
+025081-3,Clio Authentique 1.0 8V 3p,Renault
+025082-1,Clio Authentique 1.0/1.0 Hi-Power 16V 3p,Renault
+025111-9,Clio Authentique Hi-Flex 1.0 16V 3p,Renault
+025112-7,Clio Authentique Hi-Flex 1.0 16V 5p,Renault
+025109-7,Clio Authentique Hi-Flex 1.6 16V 3p,Renault
+025150-0,Clio Campus Hi-Flex 1.0 16V 3p,Renault
+025151-8,Clio Campus Hi-Flex 1.0 16V 5p,Renault
+025090-2,Clio Dynamique 1.0/ 1.0 Hi-Power 16V 3p,Renault
+025091-0,Clio Dynamique 1.6 16V 110cv 3p,Renault
+025098-8,Clio Dynamique Hi-Flex 1.6 16V 3p,Renault
+025085-6,Clio Expression 1.0 8V 60cv 3p,Renault
+025086-4,Clio Expression 1.0/1.0 Hi-Power 16V 3p,Renault
+025113-5,Clio Expression Hi-Flex 1.0 16V 3p,Renault
+025114-3,Clio Expression Hi-Flex 1.0 16V 5p,Renault
+025121-6,Clio GetUp Hi-Flex 1.0 16V 3p,Renault
+025122-4,Clio GetUp Hi-Flex 1.0 16V 5p,Renault
+025169-0,Clio Hi-Flex 1.0 16V 3p,Renault
+025170-4,Clio Hi-Flex 1.0 16V 5p,Renault
+025095-3,Clio Hi-Flex/ Expres. Hi-Flex 1.6 16V 3p,Renault
+025096-1,Clio Hi-Flex/ Expres. Hi-Flex 1.6 16V 5p,Renault
+025115-1,Clio Privilège Hi-Flex 1.0 16V 5p,Renault
+025100-3,Clio Privilège Hi-Flex 1.6 16V 5p,Renault
+025026-0,Clio RL / Yahoo/ Authent. 1.0 8V 5p,Renault
+025004-0,Clio RL 1.6 3p/5p,Renault
+025075-9,Clio RL Alizé/ Authent. 1.6 16V 110cv 5p,Renault
+025061-9,Clio RL/ JP/Auth.1.0/1.0 Hi-Power 16V 5p,Renault
+025021-0,Clio RN 1.6 3p (importado),Renault
+025028-7,Clio RN 1.6 5p,Renault
+025027-9,Clio RN/ Expression 1.0 5p,Renault
+025048-1,Clio RN/ Expression 1.6 16V 5p,Renault
+025054-6,Clio RN/Alizé/Expr./1.0 Hi-Power 16V 5p,Renault
+025005-8,Clio RT 1.6 5p,Renault
+025056-2,Clio RT/ Privil. 1.0/1.0 Hi-Power 16V 5p,Renault
+025049-0,Clio RT/ Privilège 1.6 16V 5p,Renault
+025051-1,Clio Sed RT/ Privilège/ Botic 1.6 16V 4p,Renault
+025076-7,Clio Sed. Alizé 1.6/ 1.6 Hi-Flex 16v 4p,Renault
+025116-0,Clio Sed. Authentique Hi-Flex 1.0 16V 4p,Renault
+025102-0,Clio Sed. Authentique Hi-Flex 1.6 16V 4p,Renault
+025117-8,Clio Sed. Expression Hi-Flex 1.0 16V 4p,Renault
+025097-0,Clio Sed. Hi-Flex/Exp.Hi-Flex 1.6 16V 4p,Renault
+025118-6,Clio Sed. Privilège Hi-Flex 1.0 16V 4p,Renault
+087006-4,Cullinan 6.7 V12 Aut.,Rolls-Royce
+087007-2,Cullinan Black Badge 6.7 V12 Aut.,Rolls-Royce
+087005-6,Dawn 6.6 V12 Aut.,Rolls-Royce
+087001-3,Ghost 6.6 V12 Aut.,Rolls-Royce
+087008-0,Ghost 6.7 V12 Aut.,Rolls-Royce
+087003-0,Ghost ll 6.6 V12 Aut.,Rolls-Royce
+087002-1,Phantom 6.7 V12 Aut.,Rolls-Royce
+087004-8,Wraith 6.6 V12 Aut.,Rolls-Royce
+052001-2,Mini Cooper 1.3,Rover
+053001-8,9000 CD 2.3 Turbo,Saab
+054001-3,SL-2 1.9,Saturn
+026003-7,Cordoba 1.6L,Seat
+026001-0,Cordoba SXE 1.8 / GLX 1.8 4p,Seat
+026004-5,Cordoba Vario 1.6L,Seat
+026008-8,Ibiza 1.0 16V 4p,Seat
+026005-3,Ibiza 1.0i 8V,Seat
+026006-1,Ibiza 1.6L,Seat
+026002-9,Ibiza SXE/GLX 1.8,Seat
+026007-0,Inca 1.6L,Seat
+082005-9,SY1020 T 20 TRUCKS BAU,Shineray
+082004-0,SY1020 T 22 TRUCKS CD,Shineray
+082003-2,SY1020 T20 TRUCKS,Shineray
+082006-7,SY6370 A7 PVAN,Shineray
+082001-6,SY6390 A9 CARGOV,Shineray
+082002-4,SY6390 A9 PVANS,Shineray
+082007-5,X30 VAN 1.3 16V Mec.,Shineray
+072005-4,fortwo BRABUS cabrio 1.0 72kw,smart
+072003-8,fortwo BRABUS Coupe 1.0 72kw,smart
+072004-6,fortwo coupé/Brasil.Edition 1.0 mhd 71cv,smart
+072002-0,fortwo passion cabrio 1.0 62kw/Tritop,smart
+072001-1,fortwo passion coupé 1.0 62kw,smart
+055025-6,ACTYON 2.0 16V 141cv Diesel,Ssangyong
+055027-2,ACTYON 2.3 16V 150cv Aut.,Ssangyong
+055033-7,ACTYON SP DLX 2.2 7 4x4 178cv Dies. Aut.,Ssangyong
+055024-8,ACTYON SPORTS 2.0 16V 141cv Diesel,Ssangyong
+055030-2,ACTYON SPORTS 2.0 16V 155cv Diesel,Ssangyong
+055034-5,ACTYON SPORTS 2.2 4x4 178cv TB Dies Aut.,Ssangyong
+055013-2,Chairman 3.2 V6 220cv Aut.,Ssangyong
+055014-0,Istana 2.9 95cv TB Diesel Int. 16Lug.,Ssangyong
+055029-9,Korando 2.0 16V T.Diesel AWD Aut.,Ssangyong
+055028-0,Korando 2.0 16V T.Diesel AWD Mec.,Ssangyong
+055035-3,Korando 2.2 AWD 178cv TB Diesel Aut.,Ssangyong
+055007-8,Korando Canvas 2.9 TB Diesel Int. Aut.,Ssangyong
+055006-0,Korando Canvas 2.9 TB Diesel Int. Mec.,Ssangyong
+055032-9,Korando DLX 2.2 AWD 178cv TB Diesel Aut.,Ssangyong
+055003-5,Korando GL 2.9 TB Diesel Int. 120cv,Ssangyong
+055005-1,Korando GLX 2.9 TB Diesel Int. 120cv Aut,Ssangyong
+055004-3,Korando GLX 2.9 TB Diesel Int. 120cv Mec,Ssangyong
+055026-4,Kyron 2.0 16V 141cv TDI Diesel Aut.,Ssangyong
+055022-1,Kyron 2.7 20V 165cv TDI Dies. Aut.,Ssangyong
+055001-9,Musso DX 2.9 Diesel,Ssangyong
+055008-6,Musso GL 2.9 TB Diesel Int. 120cv,Ssangyong
+055011-6,Musso GLS 2.9 TB Diesel Int. 120cv Aut,Ssangyong
+055012-4,Musso GLS 3.2 V6 220cv 4x4 Aut.,Ssangyong
+055010-8,Musso GLX 2.9 TB Diesel Int. 120cv Aut,Ssangyong
+055009-4,Musso GLX 2.9 TB Diesel Int. 120cv Mec,Ssangyong
+055019-1,Musso Pick-Up GLX 2.9 4x4 CD TB Int.Dies,Ssangyong
+055018-3,Musso Pick-Up LX 2.9 4x4 CD TB Int.Dies.,Ssangyong
+055002-7,Musso SX 2.9 Diesel,Ssangyong
+055021-3,Rexton II 2.7 20V 165/186cv TDI Dies.Aut,Ssangyong
+055023-0,Rexton II 3.2 V6 24V 220cv Aut.,Ssangyong
+055020-5,Rexton RX 270 2.7 165cv Xdi Diesel Aut.,Ssangyong
+055016-7,Rexton RX 290 2.9 120cv TB Int. Dies.Aut,Ssangyong
+055015-9,Rexton RX 290 2.9 120cv TB Int. Dies.Mec,Ssangyong
+055017-5,Rexton RX 320 3.2 V6 235cv Aut.,Ssangyong
+055031-0,Rexton W 2.7 20V XDI Diesel Aut.,Ssangyong
+055039-6,TIVOLI 1.6 16V 128cv Aut.,Ssangyong
+055037-0,TIVOLI DLX 1.6 16V 128cv Aut.,Ssangyong
+055038-8,XLV 1.6 16V 128cv Aut.,Ssangyong
+055036-1,XLV DLX 1.6 16V 128cv Aut.,Ssangyong
+027073-3,Forester 2.0 -S e-BOXER 16V Aut. (Híb.),Subaru
+027039-3,Forester 2.0 16v 4x4 Turbo Aut.,Subaru
+027013-0,Forester 2.0 4x4 Mec.,Subaru
+027037-7,Forester 2.0 4x4 Turbo,Subaru
+027070-9,Forester 2.0 L 16V 4x4 Aut.,Subaru
+027024-5,Forester 2.0/2.0 S/2.0 ES 4x4 Aut.,Subaru
+027067-9,Forester XT 2.0 16V 4x4 Turbo Aut.,Subaru
+027047-4,Forester XT 2.5 16V 4x4 Turbo Aut.,Subaru
+027064-4,Forester XT S-EDITION 2.5 16V 4x4 TB Aut,Subaru
+027053-9,Impreza 1.5 16V 115cv Aut.,Subaru
+027054-7,Impreza 1.5 16V 115cv Mec.,Subaru
+027051-2,Impreza 2.0 16V 160cv Aut.,Subaru
+027052-0,Impreza 2.0 16V 160cv Mec.,Subaru
+027020-2,Impreza GL 1.6/1.8 16V,Subaru
+027032-6,Impreza GL 2.0 4x2 Aut.,Subaru
+027014-8,Impreza GL 2.0 4x2 Mec.,Subaru
+027025-3,Impreza GL 2.0 4x4 Aut.,Subaru
+027015-6,Impreza GL 2.0 4x4 Mec.,Subaru
+027022-9,Impreza GL 4x4 1.8 16V,Subaru
+027021-0,Impreza GL 4x4 2.0 16V,Subaru
+027010-5,Impreza GT 2.0 Turbo,Subaru
+027057-1,Impreza SD 2.0 16V 160cv Aut.,Subaru
+027066-0,Impreza SD 2.0/2.0i-S AWD Aut.,Subaru
+027040-7,Impreza SD GX 2.0 16v 4x4 4p Aut.,Subaru
+027038-5,Impreza SD RX 2.0 4x4,Subaru
+027043-1,Impreza SD WRX 2.0 16V TB 4x4,Subaru
+027068-7,Impreza SD WRX 2.0 16V TB 4x4 Aut.,Subaru
+027048-2,Impreza SD WRX 2.5 16V TB 4x4 4p,Subaru
+027063-6,Impreza SD WRX STI 2.5 16V TB 4x4,Subaru
+027016-4,Impreza SW GL 1.6/1.8/2.0 4x4 16V,Subaru
+027041-5,Impreza SW GT 2.0 16V 4x4 Turbo Mec.,Subaru
+027042-3,Impreza SW GX 2.0 16v 4x4 Aut.,Subaru
+027044-0,Impreza SW WRX 2.0 16v 4x4 TB,Subaru
+027049-0,Impreza SW WRX 2.5 16V TB 4x4 5p,Subaru
+027050-4,Impreza WRX 2.5 16V TB 4x4 5p,Subaru
+027056-3,Impreza WRX STI 2.5 16V TB 4x4,Subaru
+027061-0,Impreza XV 2.0 16V 160cv Aut.,Subaru
+027062-8,Impreza XV 2.0 16V 160cv Mec.,Subaru
+027058-0,Legacy 2.0 16V 160cv Aut.,Subaru
+027046-6,Legacy 3.0 R H6 245cv Aut.,Subaru
+027069-5,Legacy 3.6 4x4 256cv Aut.,Subaru
+027023-7,Legacy GL 1.8,Subaru
+027004-0,Legacy GL 2.0/ GLS Mec,Subaru
+027006-7,Legacy GL TW 2.0 4x2 Mec./Aut.,Subaru
+027034-2,Legacy GL TW 2.0 4x4 Aut.,Subaru
+027033-4,Legacy GL TW 2.0 4x4 Mec.,Subaru
+027026-1,Legacy GL/ GLS 2.0 Aut.,Subaru
+027059-8,Legacy GT 2.5 16V 280cv Aut.,Subaru
+027005-9,Legacy GX 2.2 4x4,Subaru
+027017-2,Legacy GX 2.5 4x4 Aut.,Subaru
+027031-8,Legacy GX 2.5 4x4 Mec.,Subaru
+027030-0,Legacy GX TW 2.2 4x4 Aut.,Subaru
+027029-6,Legacy GX TW 2.2 4x4 Mec.,Subaru
+027027-0,Legacy GX TW 2.5 4x4 Aut.,Subaru
+027007-5,Legacy GX TW 2.5 4x4 Mec,Subaru
+027019-9,Legacy SW 2.2,Subaru
+027028-8,Outback 2.5 4x4 Aut.,Subaru
+027018-0,Outback 2.5 4x4 Mec.,Subaru
+027045-8,Outback 3.0 H6 SW 245cv Aut.,Subaru
+027060-1,Outback 3.6 H6 SW Aut.,Subaru
+027008-3,SVX Cupê 3.3 4x4 Aut,Subaru
+027055-5,TRIBECA 3.6 24V 270cv 5p Aut.,Subaru
+027009-1,Vivio SD GLI 3p Mec.,Subaru
+027071-7,XV 2.0 L 16V 4x4 Aut.,Subaru
+027072-5,XV 2.0 S e-Boxer 16V 4x4 Aut.,Subaru
+027065-2,XV 2.0/2.0 S/2.0 ES 16V 4x4 Aut.,Subaru
+028023-2,Baleno 1.6 16V Aut.,Suzuki
+028009-7,Baleno 1.6 16V Mec.,Suzuki
+028010-0,Baleno Wagon 1.6 16V Aut.,Suzuki
+028025-9,Grand Vitara 1.6 16V Aut.,Suzuki
+028011-9,Grand Vitara 1.6 16V Mec.,Suzuki
+028012-7,Grand Vitara 2.0 16V 3p,Suzuki
+028026-7,Grand Vitara 2.0 16V 4x2/4x4 5p Aut.,Suzuki
+028013-5,Grand Vitara 2.0 16V 4x2/4x4 5p Mec.,Suzuki
+028038-0,Grand Vitara 2.0 16V 5p/Gold Aut. (Arg.),Suzuki
+028037-2,Grand Vitara 2.0 16V 5p/Gold Mec. (Arg.),Suzuki
+028034-8,Grand Vitara 2.0 16V Ed. Special 5p Aut.,Suzuki
+028033-0,Grand Vitara 2.0 16V Ed. Special 5p Mec.,Suzuki
+028036-4,Grand Vitara 2.0 TB-IC Diesel 4p,Suzuki
+028027-5,Grand Vitara 2.5 V6 5p Aut.,Suzuki
+028014-3,Grand Vitara 2.5 V6 5p Mec.,Suzuki
+028044-5,Grand Vitara 3.2 24V 4WD 5p Aut.,Suzuki
+028061-5,Grand Vitara 4SPORT 2.0 16V 4x2 5P Aut.,Suzuki
+028059-3,Grand Vitara 4SPORT 2.0 16V 4x4 5p Aut.,Suzuki
+028060-7,Grand Vitara 4SPORT 2.0 16V 4x4 5p Mec.,Suzuki
+028051-8,Grand Vitara L.EDI. 2.0 16V 4x2/4x4 Aut.,Suzuki
+028054-2,Grand Vitara S. EDITI. 2.0 16V 4x2 Aut.,Suzuki
+028028-3,Grand Vitara Sport 2.0 16V Aut.,Suzuki
+028019-4,Grand Vitara Sport 2.0 16V Mec.,Suzuki
+028040-2,Grand Vitara XL_7 2.7 24V 173cv 4p Aut.,Suzuki
+028039-9,Grand Vitara XL_7 2.7 24V 173cv 4p Mec.,Suzuki
+028042-9,Ignis 1.3 16V 82cv 4p Aut.,Suzuki
+028041-0,Ignis 1.3 16V 82cv 4p Mec.,Suzuki
+028043-7,Ignis WRS 1.3 16V 82cv 4x4 4p,Suzuki
+028049-6,Jimny 4S 1.3 16V,Suzuki
+028075-5,Jimny 4SPORT DESERT 1.3 16V,Suzuki
+028080-1,Jimny 4SPORT FOREST 1.3 16V,Suzuki
+028047-0,Jimny 4SPORT/ 4WORK 1.3 16V,Suzuki
+028048-8,Jimny 4STREET 1.3 16V,Suzuki
+028050-0,Jimny 4SUN 1.3 16V,Suzuki
+028062-3,Jimny 4WORK OFF ROAD 1.3 16V,Suzuki
+028072-0,Jimny CANVAS 4ALL 1.3 16V,Suzuki
+028073-9,Jimny CANVAS 4SPORT 1.3 16V,Suzuki
+028082-8,Jimny Sierra 4EXPEDITION ALLGRIP 1.5 Aut,Suzuki
+028081-0,Jimny Sierra 4SPORT ALLGRIP 1.5 16V Aut.,Suzuki
+028079-8,Jimny Sierra 4STYLE ALLGRIP 1.5 16V Aut.,Suzuki
+028078-0,Jimny Sierra 4YOU ALLGRIP 1.5 16V Aut.,Suzuki
+028077-1,Jimny Sierra 4YOU ALLGRIP 1.5 16V Mec.,Suzuki
+028015-1,Jimny Wide/ Jimny/4ALL 1.3 16V,Suzuki
+028069-0,S-CROSS 4STYLE 1.4 TB 16V Aut.,Suzuki
+028071-2,S-CROSS 4STYLE ALLGRIP 1.4 TB 16V Aut.,Suzuki
+028074-7,S-CROSS 4STYLE-S ALLGRIP 1.4 TB 16V Aut.,Suzuki
+028070-4,S-CROSS 4YOU 1.6 16V Aut.,Suzuki
+028001-1,Samurai JX Canvas 1.3,Suzuki
+028002-0,Samurai JX Metal 1.3,Suzuki
+028031-3,Sidekick Canvas,Suzuki
+028003-8,Sidekick Metal,Suzuki
+028020-8,Super Carry Van/ Furgão 1.0,Suzuki
+028004-6,Swift GL,Suzuki
+028005-4,Swift GTi 1.3 3p,Suzuki
+028018-6,Swift GTI Convers. 16V,Suzuki
+028006-2,Swift Hatch 1.0 3p e 5p,Suzuki
+028021-6,Swift Hatch/ Sedan 1.3,Suzuki
+028032-1,Swift Sedan 1.6 16V,Suzuki
+028052-6,Swift Sport 1.6 16V 5p Mec.,Suzuki
+028053-4,Swift Sport R 1.6 16V 5p Mec.,Suzuki
+028046-1,SX4 2.0 16V 145cv 4WD 5p Aut.,Suzuki
+028045-3,SX4 2.0 16V 145cv 4WD 5p Mec.,Suzuki
+028056-9,SX4 S-CROSS ALLGRIP GLS 1.6 16V Aut.,Suzuki
+028058-5,SX4 S-CROSS ALLGRIP GLX 1.6 16V Aut.,Suzuki
+028055-0,SX4 S-CROSS GL 1.6 16V Mec.,Suzuki
+028057-7,SX4 S-CROSS GLX 1.6 16V Aut.,Suzuki
+028064-0,Vitara 4ALL 1.6 16V Aut.,Suzuki
+028063-1,Vitara 4ALL 1.6 16V Mec.,Suzuki
+028067-4,Vitara 4SPORT 1.4 TB 16V Aut.,Suzuki
+028068-2,Vitara 4SPORT ALLGRIP 1.4 TB 16V Aut.,Suzuki
+028076-3,Vitara 4STYLE ALLGRIP 1.4 TB 16V Aut.,Suzuki
+028065-8,Vitara 4YOU 1.6 16V Aut.,Suzuki
+028066-6,Vitara 4YOU ALLGRIP 1.6 16V Aut.,Suzuki
+028035-6,Vitara JLX 1.6 16V 4x4 4p Aut.,Suzuki
+028022-4,Vitara JLX 1.6 16V 4x4 4p Mec.,Suzuki
+028017-8,Vitara JLX 2.0 V6 4x4,Suzuki
+028007-0,Vitara JLX Canvas 1.6 8V 2p,Suzuki
+028008-9,Vitara JLX Metal 1.6 8V 2p,Suzuki
+028016-0,Wagon R+ 1.0 Mec.,Suzuki
+075001-8,Stark 2.3 4WD 127cv TDI Diesel 3p,TAC
+002038-9,Avalon XLS 3.0,Toyota
+002050-8,Band. Jipe 4x4 Sport 3.7 Diesel,Toyota
+002002-8,Band.Jipe Cap.de Aço Chas. Curto Diesel,Toyota
+002003-6,Band.Jipe Cap.de Aço Chas. Longo Diesel,Toyota
+002001-0,Band.Jipe Capota de Lona Diesel,Toyota
+002006-0,Band.Picape CD 2p Chassi Longo Diesel,Toyota
+002059-1,Band.Picape CD 4p Chassi Longo Diesel,Toyota
+002005-2,Band.Picape Chassi Curto Diesel,Toyota
+002008-7,Band.Picape Chassi Longo Diesel,Toyota
+002009-5,Camry LE,Toyota
+002042-7,Camry SW LE 2.2 16V,Toyota
+002043-5,Camry SW XLE 3.0 24V,Toyota
+002209-8,Camry XLE 2.5 16V Aut. (Híbrido),Toyota
+002010-9,Camry XLE 3.0 24V 186cv,Toyota
+002098-2,Camry XLE 3.5 24V Aut.,Toyota
+002044-3,Celica GT 2.2 16V,Toyota
+002036-2,Celica ST 1.8,Toyota
+002182-2,Corolla Altis 1.8 16V Aut. (Híbrido),Toyota
+002183-0,Corolla Altis Prem. 1.8 Aut. (Híbrido),Toyota
+002112-1,Corolla ALTIS/A.Premiu. 2.0 Flex 16V Aut,Toyota
+002208-0,Corolla Cross GR-S 2.0 16V Flex Aut.,Toyota
+002202-0,Corolla Cross SE 1.8 16V Aut. (Híbrido),Toyota
+002201-2,Corolla Cross XR 2.0 16V Flex Aut.,Toyota
+002203-9,Corolla Cross XRE 2.0 16V Flex Aut.,Toyota
+002200-4,Corolla Cross XRV 1.8 16V Aut. (Híbrido),Toyota
+002204-7,Corolla Cross XRX 1.8 16V Aut. (Híbrido),Toyota
+002011-7,Corolla DX/ SW DX 1.6 16V,Toyota
+002158-0,Corolla Dynamic 2.0 Flex 16V Aut.,Toyota
+002084-2,Corolla Fielder SW 1.8/1.8 XEi Flex Aut.,Toyota
+002083-4,Corolla Fielder SW 1.8/1.8 XEi Flex Mec,Toyota
+002102-4,Corolla Fielder SW S 1.8 16V 136cv Aut,Toyota
+002101-6,Corolla Fielder SW S 1.8 16V 136cv Mec,Toyota
+002103-2,Corolla Fielder SW SE-G 1.8 Flex 16V Aut,Toyota
+002046-0,Corolla GLi 1.6 16V,Toyota
+002109-1,Corolla GLi 1.8 Flex 16V Aut.,Toyota
+002108-3,Corolla GLi 1.8 Flex 16V Mec.,Toyota
+002181-4,Corolla GLi 2.0 16V Flex Aut.,Toyota
+002139-3,Corolla GLi Upper 1.8 Flex 16V Aut.,Toyota
+002155-5,Corolla GLi Upper Black P. 1.8 Flex Aut.,Toyota
+002213-6,Corolla GR Circuit 1.6 Turbo 4x4 Mec,Toyota
+002212-8,Corolla GR Core 1.6 Turbo 4x4 Mec,Toyota
+002199-7,Corolla GR-Sport 2.0 Flex 16V Aut.,Toyota
+002012-5,Corolla LE 1.8,Toyota
+002045-1,Corolla LE 2.2 16V,Toyota
+002100-8,Corolla S 1.8 16V 136cv Aut,Toyota
+002099-0,Corolla S 1.8 16V 136cv Mec,Toyota
+002029-0,Corolla SE-G 1.8 16V Mec.,Toyota
+002060-5,Corolla SE-G 1.8/1.8 Flex 16V Aut.,Toyota
+002037-0,Corolla SW LE 1.8/ XLi 1.6 16V,Toyota
+002013-3,Corolla WG,Toyota
+002061-3,Corolla XEi 1.8/1.8 Flex 16V Aut.,Toyota
+002028-1,Corolla XEi 1.8/1.8 Flex 16V Mec.,Toyota
+002111-3,Corolla XEi 2.0 Flex 16V Aut.,Toyota
+002080-0,Corolla XLi 1.6 16V 110cv Aut.,Toyota
+002079-6,Corolla XLi 1.6 16V 110cv Mec.,Toyota
+002062-1,Corolla XLi 1.8/1.8 Flex 16V Aut.,Toyota
+002027-3,Corolla XLi 1.8/1.8 Flex 16V Mec.,Toyota
+002115-6,Corolla XRS 2.0 Flex 16V Aut.,Toyota
+002063-0,Corona Aut.,Toyota
+002024-9,Corona GLi Mec,Toyota
+056008-1,PANTANAL 3.0 TDI Elet. 4x2 CS Diesel,Troller
+056009-0,PANTANAL 3.0 TDI Elet. 4x4 CS Diesel,Troller
+056001-4,RF Esport 4x4 2.0,Troller
+056002-2,RF Esport T-4 4x4 2.0 Cap. Lona,Troller
+056003-0,RF Esport T-4 4x4 2.0 Cap. Rígida,Troller
+056004-9,T-4 4x4 2.8 TB Int. Cap. Lona Diesel,Troller
+056005-7,T-4 4x4 2.8 TB Int. Cap. Rígida Diesel,Troller
+056006-5,T-4 4x4 3.0 TB Int. Cap. Lona Diesel,Troller
+056007-3,T-4 4x4 3.0 TB Int. Cap. Rígida Diesel,Troller
+056012-0,T-4 4x4 3.2 20V Tdi Cap. Rígida Diesel,Troller
+056016-2,T-4 4x4 3.2 Tdi Cap.Rígida Die. Aut.,Troller
+056011-1,T-4 4x4 3.2 TGV tdi Cap. Rígida Diesel,Troller
+056013-8,T-4 BOLD 4x4 3.2 Tdi Cap. Rígida Diesel,Troller
+056021-9,T-4 Connect 4x4 3.2 Tdi Cap.Rig. Diesel,Troller
+056018-9,T-4 Connect 4x4 3.2 Tdi Cap.Rig.Die.Aut.,Troller
+056010-3,T-4 DESERT STORM 4x4 3.0 TB Int Diesel,Troller
+056014-6,T-4 TRAIL 4x4 3.2 Tdi Cap. Ríg. Diesel,Troller
+056017-0,T-4 TX4 4x4 3.2 20V Cap. Rígido Diesel,Troller
+056015-4,T-4 TX4 4x4 3.2 20V Cap.Ríg Diesel Aut.,Troller
+056019-7,T-4 TX4 Connect 4x4 3.2 Cap.Ríg.Die.Aut.,Troller
+056020-0,T-4 TX4 Connect 4x4 3.2 Cap.Ríg.Die.Mec.,Troller
+005329-5,AMAROK CD2.0 16V/S CD2.0 16V TDI 4x2 Die,VW---VOLKSWAGEN
+005330-9,AMAROK CD2.0 16V/S CD2.0 16V TDI 4x4 Die,VW---VOLKSWAGEN
+005532-8,AMAROK Comfor. 3.0 V6 TDI 4x4 Dies. Aut.,VW---VOLKSWAGEN
+005505-0,AMAROK Comfor. CD 2.0 TDI 4x4 Dies. Aut.,VW---VOLKSWAGEN
+005337-6,AMAROK CS2.0 16V/S2.0 16V TDI 4x2 Diesel,VW---VOLKSWAGEN
+005338-4,AMAROK CS2.0 16V/S2.0 16V TDI 4x4 Diesel,VW---VOLKSWAGEN
+005506-9,AMAROK Extreme CD 3.0 4x4 TB Dies. Aut.,VW---VOLKSWAGEN
+005470-4,AMAROK Hig. Extreme CD 2.0 4x4 Dies. Aut,VW---VOLKSWAGEN
+005464-0,AMAROK Hig.ULTIMATE CD 2.0 4x4 Dies. Aut,VW---VOLKSWAGEN
+005340-6,AMAROK High.CD 2.0 16V TDI 4x4 Dies. Aut,VW---VOLKSWAGEN
+005320-1,AMAROK Highline CD 2.0 16V TDI 4x4 Dies.,VW---VOLKSWAGEN
+005483-6,AMAROK Highline CD 3.0 4x4 TB Dies. Aut.,VW---VOLKSWAGEN
+005325-2,AMAROK SE CD 2.0 16V TDI 4x4 Diesel,VW---VOLKSWAGEN
+005443-7,AMAROK T. Dark Label CD 2.0 4x4 Dies Aut,VW---VOLKSWAGEN
+005323-6,AMAROK Trendline CD 2.0 16V TDI 4x4 Dies,VW---VOLKSWAGEN
+005349-0,AMAROK Trendline CD 2.0 TDI 4X4 Dies Aut,VW---VOLKSWAGEN
+005025-3,Apolo GL 1.8,VW---VOLKSWAGEN
+005026-1,Apolo GLS/ Vip 1.8,VW---VOLKSWAGEN
+005156-0,Bora 2.0 8v Comfortline Aut.,VW---VOLKSWAGEN
+005155-1,Bora 2.0 8v Comfortline Mec.,VW---VOLKSWAGEN
+005154-3,Bora 2.0/ 2.0 Flex 8v Aut.,VW---VOLKSWAGEN
+005153-5,Bora 2.0/ 2.0 Flex 8v Mec.,VW---VOLKSWAGEN
+005083-0,Caravelle 2.4 Diesel,VW---VOLKSWAGEN
+005118-7,Corrado 2.0 Turbo,VW---VOLKSWAGEN
+005117-9,Corrado G-60 2.8,VW---VOLKSWAGEN
+005418-6,CROSSFOX 1.6 T. Flex 16V 5p,VW---VOLKSWAGEN
+005419-4,CROSSFOX I MOTION 1.6 T. Flex 16V 5p,VW---VOLKSWAGEN
+005225-6,CROSSFOX 1.6 Mi Total Flex 8V 5p,VW---VOLKSWAGEN
+005342-2,CROSSFOX I MOTION 1.6 Mi T. Flex 8V 5p,VW---VOLKSWAGEN
+005541-7,Delivery Express Turbo Diesel (E6),VW---VOLKSWAGEN
+005530-1,Delivery Express+ Turbo Diesel,VW---VOLKSWAGEN
+005287-6,EOS Cab. 2.0 Turbo FSI Tiptronic,VW---VOLKSWAGEN
+005084-9,Eurovan 2.4 Diesel,VW---VOLKSWAGEN
+005307-4,Fox 1.0 Mi Total Flex 8V 3p,VW---VOLKSWAGEN
+005308-2,Fox 1.0 Mi Total Flex 8V 5p,VW---VOLKSWAGEN
+005305-8,Fox 1.6 Mi I MOTION Total Flex 8V 5p,VW---VOLKSWAGEN
+005306-6,Fox 1.6 Mi Total Flex 8V 5p,VW---VOLKSWAGEN
+005352-0,Fox BLUEMOTION 1.0 Mi Total Flex 12V 3p,VW---VOLKSWAGEN
+005353-8,Fox BLUEMOTION 1.0 Mi Total Flex 12V 5p,VW---VOLKSWAGEN
+005343-0,Fox BlueMotion 1.6 Mi Total Flex 3p.,VW---VOLKSWAGEN
+005344-9,Fox BlueMotion 1.6 Mi Total Flex 5p.,VW---VOLKSWAGEN
+005205-1,Fox City 1.0 Mi/ 1.0Mi Total Flex 8V 5p,VW---VOLKSWAGEN
+005198-5,Fox City 1.0Mi/ 1.0Mi Total Flex 8V 3p,VW---VOLKSWAGEN
+005433-0,Fox Comfortline 1.0 Flex 12V 5p,VW---VOLKSWAGEN
+005407-0,Fox Comfortline 1.0 Flex 8V 5p,VW---VOLKSWAGEN
+005405-4,Fox Comfortline 1.6 Flex 8V 5p,VW---VOLKSWAGEN
+005404-6,Fox Comfortline I Motion 1.6 Flex 8V 5p,VW---VOLKSWAGEN
+005481-0,Fox Connect 1.6 Flex 8V 5p,VW---VOLKSWAGEN
+005482-8,Fox Connect I Motion 1.6 Flex 8V 5p,VW---VOLKSWAGEN
+005274-4,Fox extreme 1.6 Mi Total Flex 8V 5p,VW---VOLKSWAGEN
+005402-0,Fox Highline I MOTION 1.6 Flex 16V 5p,VW---VOLKSWAGEN
+005403-8,Fox Highline1.6 Flex 16V 5p,VW---VOLKSWAGEN
+005421-6,Fox PEPPER 1.6 Flex 16V 5p,VW---VOLKSWAGEN
+005422-4,Fox PEPPER I MOTION 1.6 Flex 16V 5p,VW---VOLKSWAGEN
+005199-3,Fox Plus 1.0Mi/ 1.0Mi Total Flex 8V 3p,VW---VOLKSWAGEN
+005206-0,Fox Plus 1.0Mi/ 1.0Mi Total Flex 8V 4p,VW---VOLKSWAGEN
+005200-0,Fox Plus 1.6Mi/ 1.6Mi Total Flex 8V 3p,VW---VOLKSWAGEN
+005207-8,Fox Plus 1.6Mi/ 1.6Mi Total Flex 8V 4p,VW---VOLKSWAGEN
+005304-0,Fox PRIME/Hghi. IMOTION 1.6 T.Flex 8V 5p,VW---VOLKSWAGEN
+005303-1,Fox PRIME/Higli. 1.6 Total Flex 8V 5p,VW---VOLKSWAGEN
+029029-7,440 Turbo 1.8,Volvo
+029001-7,460 GLT 2.0/ Turbo 1.8,Volvo
+029023-8,850 GLE 2.5 20V,Volvo
+029024-6,850 GLE SW 20V,Volvo
+029025-4,850 GLT 2.5 20V,Volvo
+029031-9,850 GLT SW 2.5 20V,Volvo
+029032-7,850 R SW 2.3 Turbo,Volvo
+029002-5,850 Sedan,Volvo
+029003-3,850 T-5 SW 2.5 BI-Turbo/ 2.3 Turbo,Volvo
+029026-2,850 TURBO 20V/ R Turbo 2.3,Volvo
+029033-5,940 Turbo/ SW Turbo 3.0,Volvo
+029004-1,960 Sedan,Volvo
+029072-6,C30 2.0 145cv,Volvo
+029073-4,C30 2.4 170cv Aut,Volvo
+029074-2,C30 T-5 2.5 220/ 230cv Aut.,Volvo
+029075-0,C30 T-5 2.5 230cv Mec.,Volvo
+029080-7,C30 T-5 R-DESIGN 2.5 230cv Aut.,Volvo
+029152-8,C40 Pure (Elétrico),Volvo
+029160-9,C40 Twin Ultimate (Elétrico),Volvo
+029027-0,C70 Cabriolet,Volvo
+029007-6,C70 Cupê,Volvo
+029005-0,S40 1.8 Aut.,Volvo
+029034-3,S40 1.8 Mec.,Volvo
+029043-2,S40 2.0 Aut.,Volvo
+029011-4,S40 2.0 Mec.,Volvo
+029012-2,S40 2.0 T,Volvo
+029069-6,S40 2.4 140cv Aut.,Volvo
+029065-3,S40 2.4 170cv Aut.,Volvo
+029042-4,S40 T 2.0 Turbo Aut.,Volvo
+029013-0,S40 T-4,Volvo
+029048-3,S40 T-4 ARM Aut.,Volvo
+029050-5,S40 T-4 ARM Mec.,Volvo
+029061-0,S40 T-5 2.5 220/230cv Aut.,Volvo
+029060-2,S60 R 2.5 300cv Aut.,Volvo
+029063-7,S60 R 2.5 300cv Mec.,Volvo
+029057-2,S60 T 2.0 4p,Volvo
+029054-8,S60 T 2.4/ 2.5,Volvo
+029082-3,S60 T-4 1.6 180cv 4p,Volvo
+029114-5,S60 T-4 KINETIC 2.0 190cv 4p,Volvo
+029115-3,S60 T-4 MOMENTUM 2.0 190cv 4p,Volvo
+029083-1,S60 T-5 2.0 240cv 4p,Volvo
+029053-0,S60 T-5 2.3,Volvo
+029136-6,S60 T-5 INSCRIPTION 2.0 254cv 4p,Volvo
+029094-7,S60 T-5 KINETIC 2.0 245cv 4p,Volvo
+029093-9,S60 T-5 MOMENTUM 2.0 245cv 4p,Volvo
+029090-4,S60 T-5 R-DESIGN 2.0 240cv 4p,Volvo
+029084-0,S60 T-6 3.0 304cv AWD 4p,Volvo
+029105-6,S60 T-6 R-DESIGN 2.0 306cv FWD 4p,Volvo
+029086-6,S60 T-6 R-DESIGN 3.0 AWD 4p,Volvo
+029135-8,S60 T-8 R-DESIGN 2.0 407cv (Híbrido),Volvo
+029138-2,S60 T8 POLESTAR 2.0 (Híbrido),Volvo
+029014-9,S70 2.5,Volvo
+029037-8,S70 2.5 Aut.,Volvo
+029008-4,S70 R,Volvo
+029038-6,S70 R Aut.,Volvo
+029015-7,S70 T-5 2.3,Volvo
+029016-5,S80 2.9,Volvo
+029046-7,S80 2.9 ARM,Volvo
+029070-0,S80 3.2 238cv Aut.,Volvo
+029071-8,S80 4.4 V8 315cv AWD Aut.,Volvo
+074003-9,Cross TSI 1.0 TB 12V Flex Mec.,Wake
+074004-7,Street TSI 1.0 TB 12V Flex Mec.,Wake
+074001-2,Way 1.6 Total Flex 8V Mec.,Wake
+074002-0,Way 1.8 Total Flex 8V Mec.,Wake
+061001-1,Buggy Walk Sport 1.6 8V 58cv,Walk

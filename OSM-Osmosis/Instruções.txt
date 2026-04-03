@@ -1,0 +1,28 @@
+Como consegui extrair somente os pedágios do OSM:
+1-No site OSM, ir Exportar e escolher Baixar do Geofabrik. Escolhi o osm.pbf da região sudeste
+2-Baixar o osmosis. A ultima versão nao deu certo, havia uma questão com o Java instalado (que era atualizado). Peguei umas duas versões para trás da mais recente.
+3-O prompt do osmosis: osmosis --read-pbf sudeste-latest.osm.pbf --tf accept-nodes barrier=toll_booth --tf reject-ways --tf reject-relations --write-xml dd1.osm
+4-Nao sei por que, mas o campo "note" não aparece no QGis, então abri o arquivo .osm de saída e troquei todos os "note" por "DDnote", aí importei para o Qgis (arrastar o arquivo para o QGis.
+5-O campo "DDnotes" fica junto com outros no campo "other_tags", para extraílo para um novo campo, no caso o "name"
+		if("name" is NULL, regexp_substr("other_tags" , '"DDnote"=>"([^"]*)".*'), "name")
+
+
+
+Para postos de polícia:
+osmosis --read-pbf sul-latest.osm.pbf --tf accept-nodes police=traffic_police --tf reject-ways --tf reject-relations --write-xml dd1.osm
+
+
+https://github.com/openstreetmap/osmosis/releases
+
+Para pegar as vias principais:
+osmosis --read-pbf sudeste-latest.osm.pbf --way-key-value keyValueList="highway.motorway,highway.primary" --write-xml dd1.osm 
+
+osmosis --read-pbf sudeste-latest.osm.pbf --way-key-value keyValueList="highway.motorway,highway.primary" --bounding-box top=-22.624 left=-50.146 bottom=-24.199 right=-47.046 --write-xml dd1.osm 
+
+O QGis lê o arquivo .osm gerado e lá se pode converter para shapefile.
+
+No arquivo gerado vieram alguns campos e um "other_tags" contendo algumas chaves combinadas em uma string só, ex ("lanes"=>"2","maxspeed"=>"120","oneway"=>"yes","ref"=>"SP-348","surface"=>"paved").
+
+Para extrair só o valor da chave "lanes", fiz esse cálculo para um novo campo no qgis:
+	regexp_substr("other_tags" , '"*lanes"=>"(\\d*.\\d*)".*')
+	

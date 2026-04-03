@@ -1,0 +1,29 @@
+BUSCA:
+a matrix=ms(..?),'ms'                                    ,  0\.0,'@lportico(.*)=(...)'.*\r\n.*all,.*all, +(.*)$
+TROCA:
+\3, \1, \4
+
+BUSCA:
+^[ct].*\r\n
+TROCA:
+nada
+
+--------------------
+EXEMPLO DE ENTRADA:
+a matrix=ms1,'ms'                                    ,  0.0,'@lportico=408'                                                                 
+    all,   all, 119264.9
+a matrix=ms8,'ms'                                    ,  0.0,'@lportico_alt=564'                                                             
+    all,   all, 241.7684
+
+EXEMPLO DE SAÍDA
+451, 1, 1147197
+451, 2, 1182797
+451, 3, 947624.3
+451, 4, 981654.8
+451, 5, 135032.5
+451, 6, 136140.1
+451, 7, 34126.73
+451, 8, 34377.71
+451, 9, 30413.6
+
+
