@@ -1,0 +1,299 @@
+# encoding: utf-8
+#
+# Script para obter latitudes e longitudes de uma lista de endereços em CSV
+# via scraping do Google Maps (sem API key).
+#
+# Estratégia:
+#   1. Abre a URL do Google Maps com o endereço buscado.
+#   2. Aguarda o redirecionamento — o Maps resolve o endereço e reescreve a URL.
+#   3. Detecta se o resultado é lugar único (/maps/place/...) ou lista (/maps/search/...):
+#      - Lugar único  → extrai coordenadas diretamente da URL (confiável ✅)
+#      - Lista        → clica no 1º resultado para navegar ao lugar único (confiável ✅)
+#                       Sem esse passo, a URL teria o centroide do zoom, não o endereço ❌
+#   4. Valida se as coordenadas estão dentro da região metropolitana de SP + Sorocaba.
+#   5. Se estiver fora da região (ou não encontrar), faz nova tentativa acrescentando
+#      ", São Paulo, SP, Brasil" ao endereço.
+#   6. Salva o resultado em CSV com status de cada geocodificação.
+
+import re
+import asyncio
+import logging
+import pandas as pd
+from pathlib import Path
+from playwright.async_api import async_playwright
+from playwright_stealth import Stealth
+
+
+# ---------------------------------------------------------------------------
+# CONFIGURAÇÕES
+# ---------------------------------------------------------------------------
+
+# Intervalo de linhas do CSV a processar (base 0, inclui inicial, exclui final)
+EXEC_RANGE = [0, 9999]
+
+# Pastas e arquivos — ajuste para o seu ambiente
+PASTA = Path(r"D:/DATA/OneDrive/Git/my_tools/Python/WebScraping/Endereco2Coord/GoogleMapsFree/")
+ARQUIVO_IN  = PASTA / "ListaDeEstacoes_peq.csv"
+ARQUIVO_OUT = PASTA / "ListaDeEstacoes_Coord.csv"
+ARQUIVO_LOG = PASTA / "end2coord.log"
+
+# Coluna do CSV que contém os endereços
+COLUNA_ENDERECO = "nome_estacao"
+
+# Sufixo adicionado na segunda tentativa quando as coordenadas estão fora da região
+SUFIXO_RETRY = ", Sorocaba, SP, Brasil"
+
+# Bounding box aproximada: Grande SP + Sorocaba (com margem generosa)
+# Lat: -24.5 a -22.5 | Lon: -48.5 a -45.5
+REGIAO = {
+    "lat_min": -24.2,
+    "lat_max": -22.8,
+    "lon_min": -48.4,
+    "lon_max": -46.0,
+}
+
+# Tempo máximo (ms) para aguardar a URL mudar após navegação
+TIMEOUT_REDIRECT_MS = 15_000
+
+# Pausa entre requisições para não sobrecarregar o servidor (segundos)
+PAUSA_ENTRE_REQ = 2.0
+
+# ---------------------------------------------------------------------------
+# LOGGING
+# ---------------------------------------------------------------------------
+
+logging.basicConfig(
+    filename=ARQUIVO_LOG,
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+)
+console = logging.StreamHandler()
+console.setLevel(logging.INFO)
+console.setFormatter(logging.Formatter("%(asctime)s - %(levelname)s - %(message)s"))
+logging.getLogger().addHandler(console)
+
+# ---------------------------------------------------------------------------
+# FUNÇÕES AUXILIARES
+# ---------------------------------------------------------------------------
+
+def coords_na_regiao(lat: float, lon: float) -> bool:
+    """Verifica se as coordenadas estão dentro da bounding box da região alvo."""
+    return (
+        REGIAO["lat_min"] <= lat <= REGIAO["lat_max"]
+        and REGIAO["lon_min"] <= lon <= REGIAO["lon_max"]
+    )
+
+
+def extrair_coords_da_url(url: str) -> tuple[float, float] | None:
+    """
+    Extrai latitude e longitude da URL do Google Maps.
+
+    O Maps usa dois formatos possíveis:
+      - /@LAT,LONG,zoom          (lugar específico)
+      - /search/.../@LAT,LONG,zoom  (resultado de busca)
+    """
+    match = re.search(r"/@(-?\d+\.\d+),(-?\d+\.\d+)", url)
+    if match:
+        lat = float(match.group(1))
+        lon = float(match.group(2))
+        return lat, lon
+    return None
+
+
+def montar_url(endereco: str) -> str:
+    """Monta a URL de busca no Google Maps para um endereço."""
+    endereco_encoded = endereco.strip().replace(" ", "+").replace(",", "%2C")
+    return f"https://www.google.com.br/maps/search/{endereco_encoded}"
+
+
+# ---------------------------------------------------------------------------
+# SCRAPING
+# ---------------------------------------------------------------------------
+
+def eh_lista_de_resultados(url: str) -> bool:
+    """
+    Retorna True se o Maps mostrou uma lista de resultados (múltiplos pins),
+    False se navegou direto para um lugar único.
+
+    Lugar único  → URL contém /maps/place/
+    Lista        → URL contém /maps/search/
+    """
+    return "/maps/search/" in url
+
+
+async def buscar_coords(page, endereco: str) -> tuple[tuple[float, float] | None, str]:
+    """
+    Navega até o Google Maps com o endereço dado e extrai as coordenadas
+    do lugar único encontrado.
+
+    Quando há múltiplos resultados, o Maps exibe uma lista e faz zoom para
+    caber todos os pins — a URL nesse caso contém o centroide do zoom, não
+    um endereço real. Para contornar isso, clicamos no primeiro resultado
+    da lista, forçando a navegação para um lugar único com coordenada precisa.
+
+    Retorna: ((lat, lon) ou None, tipo: 'lugar_unico' | 'primeiro_da_lista' | 'sem_resultado')
+    """
+    url = montar_url(endereco)
+    logging.info(f"Acessando: {url}")
+
+    try:
+        await page.goto(url, wait_until="domcontentloaded", timeout=TIMEOUT_REDIRECT_MS)
+    except Exception as e:
+        logging.warning(f"Erro ao carregar página: {e}")
+        return None, "sem_resultado"
+
+    # Aguarda a URL ter coordenadas
+    try:
+        await page.wait_for_url(re.compile(r"/@-?\d+\.\d+,-?\d+\.\d+"), timeout=TIMEOUT_REDIRECT_MS)
+    except Exception:
+        await asyncio.sleep(3)
+
+    url_apos_load = page.url
+    logging.info(f"URL após load: {url_apos_load}")
+
+    # --- Lugar único: coordenada direta, confiável ---
+    if not eh_lista_de_resultados(url_apos_load):
+        coords = extrair_coords_da_url(url_apos_load)
+        return coords, "lugar_unico"
+
+    # --- Lista de resultados: clica no primeiro item ---
+    logging.info("Lista de resultados detectada — clicando no 1º resultado...")
+    try:
+        # Seletor do primeiro card de resultado na lista lateral do Maps
+        primeiro = page.locator("a[href*='/maps/place/']").first
+        await primeiro.wait_for(timeout=5_000)
+        await primeiro.click()
+        await page.wait_for_url(re.compile(r"/maps/place/"), timeout=TIMEOUT_REDIRECT_MS)
+    except Exception as e:
+        logging.warning(f"Não foi possível clicar no 1º resultado: {e}")
+        # Retorna o centroide do zoom como fallback (menos confiável)
+        coords = extrair_coords_da_url(url_apos_load)
+        return coords, "centroide_zoom"
+
+    url_final = page.url
+    logging.info(f"URL após clicar no 1º resultado: {url_final}")
+    coords = extrair_coords_da_url(url_final)
+    return coords, "primeiro_da_lista"
+
+
+async def geocodificar_endereco(page, endereco: str) -> dict:
+    """
+    Tenta geocodificar um endereço com até duas tentativas:
+      1ª: endereço original
+      2ª: endereço + sufixo da região (se fora da bbox, resultado ambíguo ou sem resultado)
+
+    Retorna dict com: endereco_original, endereco_usado, lat, lon, tipo, status
+    """
+    resultado = {
+        "endereco_original": endereco,
+        "endereco_usado": endereco,
+        "lat": None,
+        "lon": None,
+        "tipo": None,       # lugar_unico | primeiro_da_lista | centroide_zoom | sem_resultado
+        "status": "nao_encontrado",
+    }
+
+    # --- 1ª tentativa: endereço original ---
+    coords, tipo = await buscar_coords(page, endereco)
+
+    if coords:
+        lat, lon = coords
+        if coords_na_regiao(lat, lon):
+            resultado.update(lat=lat, lon=lon, tipo=tipo, status="ok")
+            logging.info(f"✅ OK ({tipo}): {endereco} → ({lat}, {lon})")
+            return resultado
+        else:
+            logging.warning(f"⚠️  Fora da região ({tipo}): {endereco} → ({lat}, {lon}). Tentando com sufixo...")
+    else:
+        logging.warning(f"⚠️  Sem resultado: {endereco}. Tentando com sufixo...")
+
+    await asyncio.sleep(PAUSA_ENTRE_REQ)
+
+    # --- 2ª tentativa: adiciona sufixo da região ---
+    endereco_retry = endereco + SUFIXO_RETRY
+    coords2, tipo2 = await buscar_coords(page, endereco_retry)
+
+    if coords2:
+        lat2, lon2 = coords2
+        if coords_na_regiao(lat2, lon2):
+            resultado.update(endereco_usado=endereco_retry, lat=lat2, lon=lon2, tipo=tipo2, status="ok_retry")
+            logging.info(f"✅ OK retry ({tipo2}): {endereco_retry} → ({lat2}, {lon2})")
+        else:
+            resultado.update(endereco_usado=endereco_retry, lat=lat2, lon=lon2, tipo=tipo2, status="fora_da_regiao")
+            logging.error(f"❌ Fora da região mesmo no retry ({tipo2}): {endereco_retry} → ({lat2}, {lon2})")
+    else:
+        resultado.update(endereco_usado=endereco_retry, tipo="sem_resultado", status="nao_encontrado")
+        logging.error(f"❌ Não encontrado mesmo no retry: {endereco_retry}")
+
+    return resultado
+
+
+
+
+
+# ---------------------------------------------------------------------------
+# MAIN
+# ---------------------------------------------------------------------------
+
+async def main():
+    # Lê o CSV de entrada
+    df = pd.read_csv(ARQUIVO_IN, sep=",", encoding="utf-8")
+    enderecos = df[COLUNA_ENDERECO].iloc[EXEC_RANGE[0]:EXEC_RANGE[1]].tolist()
+
+    logging.info(f"Total de endereços a processar: {len(enderecos)}")
+
+    resultados = []
+
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        context = await browser.new_context(
+            user_agent=(
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/122.0.0.0 Safari/537.36"
+            ),
+            viewport={"width": 1280, "height": 720},
+            locale="pt-BR",
+        )
+        page = await context.new_page()
+
+        # Aplica stealth para reduzir detecção de bot
+        stealth = Stealth()
+        await stealth.apply_stealth_async(page)
+
+        for i, endereco in enumerate(enderecos):
+            logging.info(f"[{i+1}/{len(enderecos)}] Processando: {endereco}")
+            resultado = await geocodificar_endereco(page, str(endereco))
+            resultados.append(resultado)
+            await asyncio.sleep(PAUSA_ENTRE_REQ)
+
+        await browser.close()
+
+    # Salva resultado
+    df_resultado = pd.DataFrame(resultados)
+    df_resultado.to_csv(ARQUIVO_OUT, index=False, encoding="utf-8")
+    logging.info(f"Resultado salvo em: {ARQUIVO_OUT}")
+
+    # Resumo no console
+    total = len(df_resultado)
+    ok      = df_resultado["status"].isin(["ok", "ok_retry"]).sum()
+    fora    = (df_resultado["status"] == "fora_da_regiao").sum()
+    nao_enc = (df_resultado["status"] == "nao_encontrado").sum()
+    unicos  = (df_resultado["tipo"] == "lugar_unico").sum()
+    listas  = (df_resultado["tipo"] == "primeiro_da_lista").sum()
+    zoom    = (df_resultado["tipo"] == "centroide_zoom").sum()
+    print(f"\n{'='*50}")
+    print(f"Resumo final:")
+    print(f"  Total processado      : {total}")
+    print(f"  Encontrados (OK)      : {ok}")
+    print(f"    → lugar único       : {unicos}")
+    print(f"    → 1º da lista       : {listas}")
+    print(f"    → centroide zoom ⚠️  : {zoom}  (menos confiável)")
+    print(f"  Fora da região        : {fora}")
+    print(f"  Não encontrados       : {nao_enc}")
+    print(f"{'='*50}")
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
