@@ -1,0 +1,1624 @@
+{
+    "resource": "MODELLER",
+    "namespace": "inro.emme.traffic_assignment.sola_traffic_assignment",
+    "value": {
+        "chart_log_interval": 10,
+        "specification": {
+            "type": "SOLA_TRAFFIC_ASSIGNMENT",
+            "classes": [
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 3.5616
+                    },
+                    "results": {
+                        "link_volumes": "@c1",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 3.2659
+                    },
+                    "results": {
+                        "link_volumes": "@c2",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 3.1016
+                    },
+                    "results": {
+                        "link_volumes": "@c3",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.9789
+                    },
+                    "results": {
+                        "link_volumes": "@c4",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.8757
+                    },
+                    "results": {
+                        "link_volumes": "@c5",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.7822
+                    },
+                    "results": {
+                        "link_volumes": "@c6",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.692
+                    },
+                    "results": {
+                        "link_volumes": "@c7",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.5991
+                    },
+                    "results": {
+                        "link_volumes": "@c8",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.4939
+                    },
+                    "results": {
+                        "link_volumes": "@c9",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf10",
+                    "generalized_cost": {
+                        "link_costs": "@custo1",
+                        "perception_factor": 2.3452
+                    },
+                    "results": {
+                        "link_volumes": "@c10",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 3.1537
+                    },
+                    "results": {
+                        "link_volumes": "@c11",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.8077
+                    },
+                    "results": {
+                        "link_volumes": "@c12",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.624
+                    },
+                    "results": {
+                        "link_volumes": "@c13",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.4906
+                    },
+                    "results": {
+                        "link_volumes": "@c14",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.3809
+                    },
+                    "results": {
+                        "link_volumes": "@c15",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.2832
+                    },
+                    "results": {
+                        "link_volumes": "@c16",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.1906
+                    },
+                    "results": {
+                        "link_volumes": "@c17",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 2.0969
+                    },
+                    "results": {
+                        "link_volumes": "@c18",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 1.9927
+                    },
+                    "results": {
+                        "link_volumes": "@c19",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf11",
+                    "generalized_cost": {
+                        "link_costs": "@custo2",
+                        "perception_factor": 1.8487
+                    },
+                    "results": {
+                        "link_volumes": "@c20",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 2.349
+                    },
+                    "results": {
+                        "link_volumes": "@c21",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 2.0837
+                    },
+                    "results": {
+                        "link_volumes": "@c22",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.9437
+                    },
+                    "results": {
+                        "link_volumes": "@c23",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.8423
+                    },
+                    "results": {
+                        "link_volumes": "@c24",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.7591
+                    },
+                    "results": {
+                        "link_volumes": "@c25",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.6853
+                    },
+                    "results": {
+                        "link_volumes": "@c26",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.6154
+                    },
+                    "results": {
+                        "link_volumes": "@c27",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.5448
+                    },
+                    "results": {
+                        "link_volumes": "@c28",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.4665
+                    },
+                    "results": {
+                        "link_volumes": "@c29",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf12",
+                    "generalized_cost": {
+                        "link_costs": "@custo3",
+                        "perception_factor": 1.3585
+                    },
+                    "results": {
+                        "link_volumes": "@c30",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.5788
+                    },
+                    "results": {
+                        "link_volumes": "@c31",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.3702
+                    },
+                    "results": {
+                        "link_volumes": "@c32",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.2539
+                    },
+                    "results": {
+                        "link_volumes": "@c33",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.1669
+                    },
+                    "results": {
+                        "link_volumes": "@c34",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.0936
+                    },
+                    "results": {
+                        "link_volumes": "@c35",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 2.027
+                    },
+                    "results": {
+                        "link_volumes": "@c36",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 1.9627
+                    },
+                    "results": {
+                        "link_volumes": "@c37",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 1.8964
+                    },
+                    "results": {
+                        "link_volumes": "@c38",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 1.8212
+                    },
+                    "results": {
+                        "link_volumes": "@c39",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "c",
+                    "demand": "mf13",
+                    "generalized_cost": {
+                        "link_costs": "@custo4",
+                        "perception_factor": 1.7146
+                    },
+                    "results": {
+                        "link_volumes": "@c40",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 1.0122
+                    },
+                    "results": {
+                        "link_volumes": "@c41",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.8819
+                    },
+                    "results": {
+                        "link_volumes": "@c42",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.8149
+                    },
+                    "results": {
+                        "link_volumes": "@c43",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.7672
+                    },
+                    "results": {
+                        "link_volumes": "@c44",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.7285
+                    },
+                    "results": {
+                        "link_volumes": "@c45",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.6946
+                    },
+                    "results": {
+                        "link_volumes": "@c46",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.6627
+                    },
+                    "results": {
+                        "link_volumes": "@c47",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.6308
+                    },
+                    "results": {
+                        "link_volumes": "@c48",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.5958
+                    },
+                    "results": {
+                        "link_volumes": "@c49",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf14",
+                    "generalized_cost": {
+                        "link_costs": "@custo5",
+                        "perception_factor": 0.5481
+                    },
+                    "results": {
+                        "link_volumes": "@c50",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 2.6129
+                    },
+                    "results": {
+                        "link_volumes": "@c51",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 2.0755
+                    },
+                    "results": {
+                        "link_volumes": "@c52",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.8347
+                    },
+                    "results": {
+                        "link_volumes": "@c53",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.6756
+                    },
+                    "results": {
+                        "link_volumes": "@c54",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.5535
+                    },
+                    "results": {
+                        "link_volumes": "@c55",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.4508
+                    },
+                    "results": {
+                        "link_volumes": "@c56",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.3583
+                    },
+                    "results": {
+                        "link_volumes": "@c57",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.2691
+                    },
+                    "results": {
+                        "link_volumes": "@c58",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.1748
+                    },
+                    "results": {
+                        "link_volumes": "@c59",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "k",
+                    "demand": "mf15",
+                    "generalized_cost": {
+                        "link_costs": "@custo6",
+                        "perception_factor": 1.0523
+                    },
+                    "results": {
+                        "link_volumes": "@c60",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.8883
+                    },
+                    "results": {
+                        "link_volumes": "@c61",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.7721
+                    },
+                    "results": {
+                        "link_volumes": "@c62",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.7126
+                    },
+                    "results": {
+                        "link_volumes": "@c63",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.6704
+                    },
+                    "results": {
+                        "link_volumes": "@c64",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.6361
+                    },
+                    "results": {
+                        "link_volumes": "@c65",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.6061
+                    },
+                    "results": {
+                        "link_volumes": "@c66",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.578
+                    },
+                    "results": {
+                        "link_volumes": "@c67",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.5499
+                    },
+                    "results": {
+                        "link_volumes": "@c68",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.519
+                    },
+                    "results": {
+                        "link_volumes": "@c69",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf16",
+                    "generalized_cost": {
+                        "link_costs": "@custo7",
+                        "perception_factor": 0.4771
+                    },
+                    "results": {
+                        "link_volumes": "@c70",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 2.0165
+                    },
+                    "results": {
+                        "link_volumes": "@c71",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.595
+                    },
+                    "results": {
+                        "link_volumes": "@c72",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.4073
+                    },
+                    "results": {
+                        "link_volumes": "@c73",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.2836
+                    },
+                    "results": {
+                        "link_volumes": "@c74",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.1889
+                    },
+                    "results": {
+                        "link_volumes": "@c75",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.1094
+                    },
+                    "results": {
+                        "link_volumes": "@c76",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 1.0379
+                    },
+                    "results": {
+                        "link_volumes": "@c77",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 0.9691
+                    },
+                    "results": {
+                        "link_volumes": "@c78",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 0.8964
+                    },
+                    "results": {
+                        "link_volumes": "@c79",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf17",
+                    "generalized_cost": {
+                        "link_costs": "@custo8",
+                        "perception_factor": 0.8022
+                    },
+                    "results": {
+                        "link_volumes": "@c80",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.7131
+                    },
+                    "results": {
+                        "link_volumes": "@c81",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.6326
+                    },
+                    "results": {
+                        "link_volumes": "@c82",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.5901
+                    },
+                    "results": {
+                        "link_volumes": "@c83",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.5593
+                    },
+                    "results": {
+                        "link_volumes": "@c84",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.5341
+                    },
+                    "results": {
+                        "link_volumes": "@c85",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.5117
+                    },
+                    "results": {
+                        "link_volumes": "@c86",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.4905
+                    },
+                    "results": {
+                        "link_volumes": "@c87",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.469
+                    },
+                    "results": {
+                        "link_volumes": "@c88",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.4453
+                    },
+                    "results": {
+                        "link_volumes": "@c89",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf18",
+                    "generalized_cost": {
+                        "link_costs": "@custo9",
+                        "perception_factor": 0.4125
+                    },
+                    "results": {
+                        "link_volumes": "@c90",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 1.3067
+                    },
+                    "results": {
+                        "link_volumes": "@c91",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 1.1014
+                    },
+                    "results": {
+                        "link_volumes": "@c92",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 1.0011
+                    },
+                    "results": {
+                        "link_volumes": "@c93",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.9317
+                    },
+                    "results": {
+                        "link_volumes": "@c94",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.8765
+                    },
+                    "results": {
+                        "link_volumes": "@c95",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.8289
+                    },
+                    "results": {
+                        "link_volumes": "@c96",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.7849
+                    },
+                    "results": {
+                        "link_volumes": "@c97",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.7416
+                    },
+                    "results": {
+                        "link_volumes": "@c98",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.6947
+                    },
+                    "results": {
+                        "link_volumes": "@c99",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                },
+                {
+                    "mode": "r",
+                    "demand": "mf19",
+                    "generalized_cost": {
+                        "link_costs": "@custo10",
+                        "perception_factor": 0.6321
+                    },
+                    "results": {
+                        "link_volumes": "@c100",
+                        "turn_volumes": null,
+                        "od_travel_times": {
+                            "shortest_paths": null
+                        }
+                    },
+                    "path_analyses": []
+                }
+            ],
+            "performance_settings": {
+                "number_of_processors": "max",
+                "network_acceleration": true,
+                "u_turns_allowed": true
+            },
+            "background_traffic": null,
+            "stopping_criteria": {
+                "max_iterations": 100,
+                "relative_gap": 0.0001,
+                "best_relative_gap": 0.01,
+                "normalized_gap": 0.005
+            }
+        }
+    }
+}

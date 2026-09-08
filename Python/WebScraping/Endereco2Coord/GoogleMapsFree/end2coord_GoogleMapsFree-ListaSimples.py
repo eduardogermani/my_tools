@@ -32,8 +32,8 @@ from playwright_stealth import Stealth
 EXEC_RANGE = [0, 9999999]
 
 # Pastas e arquivos — ajuste para o seu ambiente
-PASTA = Path("D:/DATA/TTC Engenharia/ET - Equipe - General/GEPR_04_ET_2deJulho/TEC/Tabelas/OD/")
-ARQUIVO_IN  = PASTA / "End.EPR.OD.txt"
+PASTA = Path("D:/TTC/ProjetosAtivos/IFCO03/Tecnica/end2coord/")
+ARQUIVO_IN  = PASTA / "Enderecos.csv"
 ARQUIVO_OUT = PASTA / "End.EPR.OD_saida.txt"
 ARQUIVO_OUT_TMP = PASTA / "End.EPR.OD_saida_tmp.txt"
 ARQUIVO_LOG = PASTA / "end2coord3.log"
